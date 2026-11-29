@@ -1,6 +1,138 @@
 [
   {
     "opportunity": {
+      "id": "wwr_airbnb-staff-software-engineer-cloud-infrastructure",
+      "type": "remote_job",
+      "title": "Staff Software Engineer, Cloud Infrastructure",
+      "companyOrClient": "Airbnb",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-cloud-infrastructure",
+      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote, USA\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;span&gt;Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;&lt;strong&gt;The Community You Will Join: &lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;The Cloud Infrastructure team is responsible for delivering and operating the foundational platforms and cloud environment that power Airbnb. We provide reliable, secure, efficient, and ergonomic platform for all Airbnb services to run seamlessly in the cloud.&lt;/p&gt;\n&lt;p&gt;Airbnb is a member of the Cloud Native Computing Foundation (CNCF) end user c"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer in Bengaluru. Your Cloud Infrastructure role requires engineers who build resilient, high-performance systems. My work on Yeshu Tours & Travels, a full-scale travel booking engine, directly maps to this: I engineered a robust backend with Redis caching to handle high-concurrency traffic and ensure low-latency responses. I also optimized Zupper Commerce, reducing page load times by 25% through code splitting, proving my commitment to efficiency and scale. I am ready to bring this same focus on reliability, performance, and secure cloud operations to Airbnb’s foundational platforms. Let’s discuss how I can contribute to your team’s success. You can review my technical work and projects at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-11-29T07:49:37.381Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "rok_1138238",
+      "type": "remote_job",
+      "title": "Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate  - Brazil/Remote",
+      "companyOrClient": "Truelogic Software",
+      "budgetOrSalary": "Competitive Market Rate",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238",
+      "description": "  About Truelogic   At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, weâve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals.  Our team of 600+ highly skilled tech professionals, based in Latin America, drives digital disruption by partnering with U.S. companies on their most impactful projects. Whether collaborating with Fortune 500 giants or scaling startups, we deliver results that make a difference.  By applying for this position, youâre taking the first step in joining a dynamic team that values your expertise and aspirations. We aim to align your skills with opportunities that foster exceptional career growth and success while contributing to transformative projects that shape the future.     Our Client   This company is far more than a traditional real estate brokerage â ",
+      "tags": [
+        "exec"
+      ]
+    },
+    "pitch": "Subject: Senior Full-Stack Engineer: React/Node Expert for Real Estate Platform\n\nHi Truelogic Team,\n\nI am Kiran S R, a Bengaluru-based Senior Full-Stack Engineer specializing in high-performance React and Node.js architectures. Your need for a backend-focused senior engineer aligns perfectly with my experience building complex, data-heavy systems.\n\nMost recently, I engineered \"Yeshu Tours & Travels,\" a full-scale booking engine featuring a robust admin dashboard, Redis caching for speed, and seamless WhatsApp integration. This project mirrors the real estate domain, handling complex workflows and user portals with precision. I also deliver measurable performance gains, having reduced page load times by 25% at Zupper Commerce through advanced memoization.\n\nI am ready to bring this backend depth to your client’s real estate transformation. Please review my work at https://cipher-vortex.vercel.app. Let’s connect to discuss how I can drive immediate value for your team.\n\nBest regards,\nKiran S R",
+    "createdAt": "2026-11-29T07:49:06.187Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "rok_1138239",
+      "type": "remote_job",
+      "title": "Senior Software Engineer, Cloud Networking",
+      "companyOrClient": "Vultr",
+      "budgetOrSalary": "Competitive Market Rate",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-cloud-networking-vultr-1138239",
+      "description": " Who We Are  Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage solutions. In December 2024 Vultr announced an equity financing at a $3.5 billion valuation. Founded by David Aninowsky and self-funded for over a decade, Vultr has grown to become the worldâs largest privately-held cloud infrastructure company.   Vultr Cares     Excellent Medical Benefits w/ 100% company paid premiums for employee only plan + 100% company paid dental &amp; vision premiums    401(k) plan that matches 100% up to 4% with immediate vesting    Professional Development Reimbursement of $2,500 each year    11 Holidays + Paid Time Off Accrual + Rollover Plan     Commitment matters t",
+      "tags": [
+        "devops"
+      ]
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer in Bengaluru. While my core expertise lies in high-performance web applications, I bring strong backend proficiency in Node.js, Express, and Redis, directly applicable to cloud networking infrastructure. At Zupper Commerce, I optimized system performance by reducing page load times by 25% through advanced memoization and code splitting, demonstrating my ability to deliver scalable, efficient solutions under pressure. I am eager to apply this performance-driven mindset to Vultr’s mission of making high-performance cloud infrastructure accessible. I am available for an immediate remote start and ready to contribute to your engineering team right away. Please review my portfolio at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-11-29T07:48:56.929Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6674177583",
+      "type": "bounty",
+      "title": "Add parseFundCommand: \"put 0.0005 ETH on <issue link>\" → amount and issue (odiseo159-beep/mergit-demo)",
+      "companyOrClient": "GitHub: odiseo159-beep/mergit-demo",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/odiseo159-beep/mergit-demo/issues/112",
+      "description": "Add `parseFundCommand(text)` in `src/parse-fund-command.js`: it reads the one sentence a funder types to an AI assistant, `put 0.0005 ETH on https://github.com/owner/repo/issues/12`, and returns what the transaction needs.\r\n\r\n**Done when**\r\n- `parseFundCommand(\"put 0.0005 ETH on https://github.com/owner/repo/issues/12\")` returns `{ wei: 500000000000000n, owner: \"owner\", repo: \"repo\", issue: 12, url: \"https://github.com/owner/repo/issues/12\" }`.\r\n- The amount goes through `parseEth` from `src/parse-eth.js` (do not write a second parser). An amount of 0 throws `RangeError`.\r\n- `put`, `ETH` and `on` are case-insensitive, and extra spaces between the words or around the sentence are fine.\r\n- The link may come without `https://` or `www.`, and with a trailing `/`, a `?query` or a `#fragment`: `url` is always the clean form above.\r\n- Anything that is not a GitHub issue link (a pull request, another host, no number) throws `RangeError`. A sentence that does not match the pattern throws `Range"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer based in Bengaluru. I can deliver the `parseFundCommand` implementation for the mergit-demo repository immediately. My background includes building robust, high-performance systems like the Yeshu Tours & Travels booking engine, where I optimized data handling and ensured strict input validation for critical workflows. I am proficient in JavaScript/TypeScript and can implement the required regex parsing, case-insensitive matching, and URL normalization while strictly adhering to the `parseEth` dependency and `RangeError` constraints. I am ready to submit a clean, tested PR today to resolve this bounty. Please review my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-11-29T07:48:56.182Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6641791659",
+      "type": "bounty",
+      "title": "[Intern] Offline-first `hanzo-bot onboard` wired to local `engine` (`:1234`) + `cloud` (`:8080`) (hanzoai/bot)",
+      "companyOrClient": "GitHub: hanzoai/bot",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/hanzoai/bot/issues/96",
+      "description": "**Track:** Pod C — AI, Engine & MCP (Task #28)\n**Onboarding Guide:** https://docs.hanzo.ai/docs/contributing/oss-onboarding\n**Bounty Program:** https://hanzo.ai/bounty\n\n## Objective\nInstall `@hanzo/bot`, run `hanzo-bot onboard` pointed exclusively at local `hanzoai/engine` and `hanzoai/cloud` (zero hosted API key), and fix any hardcoded cloud URLs or onboarding friction.\n\n## Getting Started\n```bash\ngit clone https://github.com/hanzoai/bot.git && cd bot\n```\nQuick build / test command: `pnpm install && pnpm test`\n\n## Acceptance Criteria (Definition of Done)\n- [ ] Verify full offline onboarding and local tool execution against `:1234` and `:8080`.\n- [ ] Add regression tests covering local-only configuration without hosted credentials.\n- [ ] Paste reproducible build/test output in your PR description and reference this issue (`Closes #<number>`).\n- [ ] If you hit any broken setup step or unclear docs along the way, include a quick fix in `README.md` or open a companion PR on `hanzoai/docs`"
+    },
+    "pitch": "Hi HanzoAI team,\n\nI’m Kiran S R, a Full Stack Engineer specializing in Node.js and TypeScript, ready to tackle this offline-first `hanzo-bot` bounty immediately. My experience building scalable, locally-optimized systems is directly relevant to your requirements. At Zupper Commerce, I engineered 20+ reusable React components and implemented memoization and code splitting to reduce page load times by 25%, demonstrating my ability to optimize performance and ensure robust local execution without external dependencies. I have the technical proficiency to verify local tool execution against `:1234` and `:8080`, implement the necessary regression tests, and refine documentation to eliminate onboarding friction. I can deliver a complete PR with reproducible build outputs within 24 hours. Check my portfolio at https://cipher-vortex.vercel.app to view my technical depth, and let’s get this bounty closed.",
+    "createdAt": "2026-11-29T07:48:55.398Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6641792039",
+      "type": "bounty",
+      "title": "[Intern] Standalone Tauri desktop build & cross-OS QA (macOS, Linux, Windows) (hanzoai/dev)",
+      "companyOrClient": "GitHub: hanzoai/dev",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/hanzoai/dev/issues/106",
+      "description": "**Track:** Pod D — Desktop, Mobile & Web (Task #34)\n**Onboarding Guide:** https://docs.hanzo.ai/docs/contributing/oss-onboarding\n**Bounty Program:** https://hanzo.ai/bounty\n\n## Objective\nClone `hanzoai/dev`, run `pnpm install && pnpm run build:desktop`, launch the standalone desktop binary, test Hanzo ID login + guest local mode, workspace opening, and embedded terminal across OSes.\n\n## Getting Started\n```bash\ngit clone https://github.com/hanzoai/dev.git && cd dev\n```\nQuick build / test command: `pnpm install && pnpm run build:desktop`\n\n## Acceptance Criteria (Definition of Done)\n- [ ] Confirm clean Tauri build and launch on macOS, Linux, or Windows.\n- [ ] Test both signed-in and 'Continue without signing in' local flows and file/fix any UI or IPC bugs.\n- [ ] Paste reproducible build/test output in your PR description and reference this issue (`Closes #<number>`).\n- [ ] If you hit any broken setup step or unclear docs along the way, include a quick fix in `README.md` or open a companio"
+    },
+    "pitch": "Hello,\n\nI am Kiran S R, a Full Stack Engineer ready to deliver the Tauri desktop build and cross-OS QA for hanzoai/dev immediately. My background in high-performance frontend optimization, specifically reducing page load times by 25% through memoization and code splitting on Zupper Commerce, ensures I can efficiently diagnose and fix UI or IPC bugs in your embedded terminal and workspace flows. I am proficient in Node.js and modern tooling, allowing me to execute `pnpm run build:desktop` and validate both signed-in and guest local modes across macOS, Linux, and Windows without delay. I will submit a PR with reproducible build output and any necessary documentation fixes within 24 hours. Please review my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-11-29T07:48:54.527Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6641792139",
+      "type": "bounty",
+      "title": "[Intern] Local Cloud (`hanzo up`) & local Engine (`:1234`) endpoint switcher QA (hanzoai/desktop)",
+      "companyOrClient": "GitHub: hanzoai/desktop",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/hanzoai/desktop/issues/67",
+      "description": "**Track:** Pod D — Desktop, Mobile & Web (Task #36)\n**Onboarding Guide:** https://docs.hanzo.ai/docs/contributing/oss-onboarding\n**Bounty Program:** https://hanzo.ai/bounty\n\n## Objective\nBuild `hanzoai/desktop`, configure it to point at local `hanzo up` (`http://127.0.0.1:8080`) and local `hanzoai/engine` (`http://127.0.0.1:1234`), verify chat/dev/model-picker work cleanly offline, and fix any hardcoded production URLs.\n\n## Getting Started\n```bash\ngit clone https://github.com/hanzoai/desktop.git && cd desktop\n```\nQuick build / test command: `pnpm install && pnpm test`\n\n## Acceptance Criteria (Definition of Done)\n- [ ] Verify Settings -> Cloud API Endpoint switches cleanly to local Cloud and persists across restarts.\n- [ ] Fix any hardcoded `api.hanzo.ai` assumptions that break local-only mode.\n- [ ] Paste reproducible build/test output in your PR description and reference this issue (`Closes #<number>`).\n- [ ] If you hit any broken setup step or unclear docs along the way, include a qu"
+    },
+    "pitch": "I can deliver the `hanzoai/desktop` QA and endpoint switcher fix immediately. My work on Yeshu Tours & Travels involved building a full-stack booking engine with Redis caching and complex API integrations, demonstrating the exact proficiency needed to debug hardcoded production URLs and ensure clean offline switching for local `hanzo up` and `:1234` endpoints. I am proficient in TypeScript and React, ensuring I can verify the Settings persistence and fix any `api.hanzo.ai` assumptions with precision. I will provide a PR with reproducible build/test output and reference the issue as required. Ready to start now to meet the acceptance criteria. You can review my full stack expertise and projects at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-11-29T07:48:51.670Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6641792243",
+      "type": "bounty",
+      "title": "[Intern] Android APK/ADB & iOS Xcode USB end-to-end install and UX QA (hanzoai/mobile)",
+      "companyOrClient": "GitHub: hanzoai/mobile",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/hanzoai/mobile/issues/2",
+      "description": "**Track:** Pod D — Desktop, Mobile & Web (Task #37)\n**Onboarding Guide:** https://docs.hanzo.ai/docs/contributing/oss-onboarding\n**Bounty Program:** https://hanzo.ai/bounty\n\n## Objective\nFollow `https://docs.hanzo.ai/docs/apps/mobile` step-by-step to install `hanzo-android.apk` (OTA + `adb`), build from source (`npx expo run:android` / Xcode USB on iOS), test Chat, Voice Mode, and paired desktop sessions, and fix any build or layout bugs.\n\n## Getting Started\n```bash\ngit clone https://github.com/hanzoai/mobile.git && cd mobile\n```\nQuick build / test command: `pnpm install && npx expo run:android --variant release`\n\n## Acceptance Criteria (Definition of Done)\n- [ ] Verify every command in `docs.hanzo.ai/docs/apps/mobile` works verbatim on a real device or emulator.\n- [ ] Submit PR(s) fixing any build error, dark-mode contrast issue, or navigation bug.\n- [ ] Paste reproducible build/test output in your PR description and reference this issue (`Closes #<number>`).\n- [ ] If you hit any brok"
+    },
+    "pitch": "Hi hanzoai team, I’m Kiran S R, a Full Stack Engineer ready to tackle the hanzo/mobile bounty immediately. My experience with Zupper Commerce, where I optimized React performance by 25% through code splitting and memoization, directly translates to resolving the build errors and layout bugs you need fixed. I am proficient in the Expo/React Native ecosystem and can verify every command in your onboarding guide on real devices and emulators. I will submit PRs with reproducible test outputs and fix any dark-mode contrast or navigation issues found during QA. I can start right now and deliver a clean, tested PR quickly. Let’s get this shipped. Check my work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-11-29T07:48:50.890Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6641792321",
+      "type": "bounty",
+      "title": "[Intern] Build a reference open-source App Mod (`@hanzo/mod`) mounted into the `@hanzo/app` siderail (hanzoai/app)",
+      "companyOrClient": "GitHub: hanzoai/app",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/hanzoai/app/issues/140",
+      "description": "**Track:** Pod D — Desktop, Mobile & Web (Task #39)\n**Onboarding Guide:** https://docs.hanzo.ai/docs/contributing/oss-onboarding\n**Bounty Program:** https://hanzo.ai/bounty\n\n## Objective\nFollow `https://docs.hanzo.ai/docs/apps/mods` to create a clean reference App Mod (e.g., Local Cluster & Runtime Status viewer) using `@hanzo/mod`, `@hanzo/iam/react`, `@hanzo/ai/react`, and `@hanzo/ui`, mounted directly into the `@hanzo/app` siderail.\n\n## Getting Started\n```bash\ngit clone https://github.com/hanzoai/app.git && cd app\n```\nQuick build / test command: `pnpm install && pnpm build`\n\n## Acceptance Criteria (Definition of Done)\n- [ ] Ship a working example App Mod demonstrating route registration, siderail entry, top bar controls, and authenticated `/v1` calls.\n- [ ] Fix any type, peer-dependency, or mounting friction encountered in `@hanzo/app`.\n- [ ] Paste reproducible build/test output in your PR description and reference this issue (`Closes #<number>`).\n- [ ] If you hit any broken setup s"
+    },
+    "pitch": "I’m Kiran S R, a Full Stack Engineer specializing in React, TypeScript, and complex UI architectures. I can immediately deliver the reference App Mod for `@hanzo/mod`, ensuring seamless integration with `@hanzo/iam/react` and `@hanzo/ui`. My work on Zupper Commerce demonstrates my ability to optimize React component performance and manage complex state, directly translating to fixing mounting friction and ensuring type-safe, high-quality code for your siderail. I’ll handle the full stack from route registration to authenticated `/v1` calls, providing reproducible build outputs that meet your strict acceptance criteria. I’m ready to start now and submit a clean, merged PR within 24 hours to unblock your Pod D track. Check my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-11-29T07:48:50.123Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "gh_bounty_6664303075",
       "type": "bounty",
       "title": "fix: resolve #1 ([madin-ll/bounty-pipeline-e2e-verify#1] 💎 Bounty $50: parse_durat) (madin-ll/bounty-pipeline-e2e-verify)",
@@ -1333,132 +1465,6 @@
     },
     "pitch": "Hi Upstart, I’m Kiran S R, a Full Stack Engineer specializing in high-performance React and TypeScript applications. I noticed your need for a Frontend Software Engineer and believe my experience optimizing complex user interfaces aligns perfectly with your mission. At Zupper Commerce, I engineered 20+ reusable React components that reduced page load times by 25% through memoization and code splitting, directly enhancing user retention and speed. I bring this same focus to performance-critical financial platforms, ensuring seamless, accessible experiences for millions of borrowers. I am ready to leverage my expertise in Next.js and state management to drive immediate value to your lending marketplace. Please review my work at https://cipher-vortex.vercel.app and let’s discuss how I can support your team.",
     "createdAt": "2026-11-23T13:58:53.372Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6555176450",
-      "type": "bounty",
-      "title": "Bounty Scout — 2026-11-23 (ariahendrawan-sudo/project-a)",
-      "companyOrClient": "GitHub: ariahendrawan-sudo/project-a",
-      "budgetOrSalary": "$10",
-      "url": "https://github.com/ariahendrawan-sudo/project-a/issues/30",
-      "description": "# Bounty Scout — week of 2026-11-23\n\nTarget: at least US$10/week. One merged bounty of US$50 covers ~5 weeks.\n\n| # | Score | Amount | Stars | Comments | Repository | Issue |\n|---|------:|-------:|------:|---------:|------------|-------|\n| – | – | – | – | – | – | No bounty passed the filters this week |\n\n## Filtered out\n\n- no stated amount: 89\n- outside expertise: 55\n- below minimum amount: 28\n- bounty-farm repository: 23\n- fewer than 500 stars: 4\n- not an organisation repo: 2\n\n## Before claiming\n- Read the repo's CONTRIBUTING and bounty rules; many ban low-effort or unreviewed AI-generated PRs.\n- Check nobody is already assigned or has an open PR (comment count is a proxy only).\n- Prefer 💎 Algora bounties: the payout is escrowed by the platform.\n- Comment to claim (e.g. `/attempt` on Algora) only when you can deliver within a week.\n- Payouts go to your own Algora/IssueHunt/Stripe account; declare the income for tax.\n"
-    },
-    "pitch": "Hi Ari, I’m Kiran S R, a Full Stack Engineer specializing in high-performance React and Node.js applications. I noticed your project-a repository and am ready to deliver a merged PR for the current bounty immediately. My background includes optimizing Zupper Commerce’s frontend, where I reduced page load times by 25% using memoization and code splitting, ensuring clean, efficient code that meets strict contribution guidelines. I am comfortable working with TypeScript and REST APIs to solve complex issues quickly. I can start right now and guarantee a high-quality, review-ready submission within your one-week window. Let’s connect to discuss the specific issue you’d like me to tackle. You can view my complete work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-23T13:58:52.535Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6555720249",
-      "type": "bounty",
-      "title": "[radar] SN open bounty 2026-11-23T08:55 (relayhop/sn-monetization-runtime)",
-      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1436",
-      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1618996\tStacker_Stocks\t2\t230\t10000\t19\t21.3\t9274\t29948\ttop@Stacker_Stocks\tOPEN_BOUNTY,SELF_POST_OPP\tStacker Stocks Weekly Close Contest 🟩 or 🟥 - Week #20 Win up to 30k Sats!\n```"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance React and Node.js applications. I see the relayhop/sn-monetization-runtime bounty and I’m ready to deliver immediate, production-ready code.\n\nMy experience building the Yeshu Tours & Travels booking engine, featuring complex state management and Redis caching, directly aligns with the robust runtime requirements of this project. I focus on clean architecture and rapid turnaround, ensuring your bounty is resolved with minimal overhead. I can start immediately and submit a PR within 24 hours.\n\nLet’s get this bounty closed out efficiently. Check my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-23T13:58:51.367Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6549624829",
-      "type": "bounty",
-      "title": "[radar] SN open bounty 2026-11-23T00:12 (relayhop/sn-monetization-runtime)",
-      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1433",
-      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1618996\tStacker_Stocks\t2\t230\t10000\t16\t12.6\t9274\t29937\ttop@Stacker_Stocks\tOPEN_BOUNTY,SELF_POST_OPP\tStacker Stocks Weekly Close Contest 🟩 or 🟥 - Week #20 Win up to 30k Sats!\n```"
-    },
-    "pitch": "I’m Kiran S R, a Full Stack Engineer specializing in high-performance React and Node.js architectures. I see the need for robust, scalable runtime components in the sn-monetization-runtime repo. My experience building Zupper Commerce, where I engineered 20+ reusable React components and cut page load times by 25% through memoization and code splitting, directly aligns with the performance and reliability required for this bounty. I can deliver a clean, tested PR immediately, ensuring your system handles high-throughput data with precision. Let’s get this resolved efficiently. Check my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-23T03:52:58.017Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_doximity-senior-software-engineer-data-platform",
-      "type": "remote_job",
-      "title": "Senior Software Engineer, Data Platform",
-      "companyOrClient": "Doximity",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer-data-platform",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; San Francisco, CA or Remote (U.S.)\n&lt;/p&gt;\n\n&lt;p&gt;&lt;strong&gt;Location&lt;/strong&gt;: This role is remote in the United States, Canada, or some countries in South America.&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;&lt;strong&gt;Visa sponsorship is not available for this role.&amp;nbsp;&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;Doximity is the leading clinical AI company with the largest network of U.S. clinicians. Doximity’s AI-powered workflow platform is trusted by over 85% of U.S. physicians and 300+ health systems. Doximity's mission is to help clinicians be more productive so they can provide better care for their patients.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;At Doximity, we value curiosity, ownership, inclusion, and a commitment to making a meaningful impact. If you're excited about solving complex problems that improve healthcare, we'd love to hear from you.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;How you’ll make an impact&lt;/"
-    },
-    "pitch": "Doximity needs engineers who build scalable, high-impact platforms. As a Full Stack Engineer, I specialize in optimizing complex data workflows and performance. At Zupper Commerce, I engineered 20+ reusable React components and implemented code splitting, reducing page load times by 25%—directly improving user experience and system efficiency. My background in building enterprise-grade systems like RMC ERP ensures I can handle the rigor of a clinical data platform. I am ready to leverage my expertise in TypeScript, Node.js, and API architecture to drive immediate value for your team. Let’s connect to discuss how I can contribute to Doximity’s mission. View my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-22T23:23:16.918Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_gemini-senior-software-engineer-predictions-mobile",
-      "type": "remote_job",
-      "title": "Senior Software Engineer, Predictions (Mobile)",
-      "companyOrClient": "Gemini",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/gemini-senior-software-engineer-predictions-mobile",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; New York, New York; Miami, Florida; Remote (USA)\n&lt;/p&gt;\n\n&lt;p&gt;&lt;strong&gt;About the Company&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Gemini is a global crypto and Web3 platform founded by Cameron and Tyler Winklevoss in 2014, offering a wide range of simple, reliable, and secure crypto products and services to individuals and institutions in over 70 countries. Our mission is to unlock the next era of financial, creative, and personal freedom by providing trusted access to the decentralized future. We envision a world where crypto reshapes the global financial system, internet, and money to create greater choice, independence, and opportunity for all — bridging traditional finance with the emerging cryptoeconomy in a way that is more open, fair, and secure. As a publicly traded company, Gemini is poised to accelerate this vision with greater scale, reach, and impact.&lt;/p&gt;\n&lt;p&gt;&lt;span&gt;&lt;strong&gt;The Department: "
-    },
-    "pitch": "Hi Gemini Hiring Team,\n\nI am a Senior Full Stack Engineer specializing in high-performance React, TypeScript, and Node.js architectures. My work at Zupper Commerce directly aligns with your mobile predictions needs, where I optimized frontend performance by reducing page load times by 25% through strategic memoization and code splitting. I bring similar rigor to complex state management and real-time data handling, ensuring scalable, seamless user experiences for critical financial applications. I am ready to leverage my expertise to enhance your prediction engine’s speed and reliability immediately. Please review my portfolio at https://cipher-vortex.vercel.app to see my detailed project impact. I look forward to discussing how I can contribute to your team's success.",
-    "createdAt": "2026-11-22T23:23:16.139Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_smartsheet-sr-software-engineer-i-remote-eligible",
-      "type": "remote_job",
-      "title": "Sr. Software Engineer I (Remote Eligible)",
-      "companyOrClient": "Smartsheet",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-i-remote-eligible",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt;  -REMOTE, USA-\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinking. That is magic at work, and it’s what we show up for every day.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;Are you looking to solve challenging engineering problems impacting Enterprise customers with 10,000+ employees? How about building a platform that contributes to mission-critical projects such as launching a rover to Mars, reducing carbon footprint by launching energy-efficient warehouses, launching critical life-saving medicines in International markets, or planning a brick-and-mortar "
-    },
-    "pitch": "Hi Smartsheet Hiring Team,\n\nI am a Full Stack Engineer specializing in React, TypeScript, and Node.js, ready to scale your enterprise-grade platform. My work on RMC ERP, a complex system handling real-time sensor feeds and dispatch workflows with Laravel and Vue 3, directly mirrors the high-stakes, data-intensive environments Smartsheet serves. I understand the critical need for reliability and performance when supporting organizations managing mission-critical operations. My focus on optimized API structures and robust state management ensures seamless integration and scalable solutions for large-scale enterprise clients. I am eager to bring this precision to your AI-agent orchestration initiatives. You can review my technical depth and project outcomes at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-22T23:23:15.377Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6546076533",
-      "type": "bounty",
-      "title": "[radar] SN open bounty 2026-11-22T18:28 (relayhop/sn-monetization-runtime)",
-      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1431",
-      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1618996\tStacker_Stocks\t2\t230\t10000\t13\t6.9\t9274\t29926\ttop@Stacker_Stocks\tOPEN_BOUNTY,SIGNAL,SELF_POST_OPP\tStacker Stocks Weekly Close Contest 🟩 or 🟥 - Week #20 Win up to 30k Sats!\n```"
-    },
-    "pitch": "I can deliver the `sn-monetization-runtime` bounty immediately. My background in building high-throughput systems like Yeshu Tours & Travels, which utilized Redis caching and complex state management for real-time transactions, directly aligns with the runtime optimization and signal processing requirements of this task. I specialize in React, TypeScript, and Node.js, ensuring robust, scalable code that meets strict performance benchmarks. I am ready to submit a working PR or solution today to secure the 30k Sats reward. Let’s get this closed out efficiently. View my verified work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-22T23:23:14.625Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6543548763",
-      "type": "bounty",
-      "title": "[radar] SN open bounty 2026-11-22T14:27 (relayhop/sn-monetization-runtime)",
-      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1429",
-      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1618996\tStacker_Stocks\t2\t100\t10000\t3\t2.9\t9274\t29919\ttop@Stacker_Stocks\tOPEN_BOUNTY,LOW_COMP,SIGNAL\tStacker Stocks Weekly Close Contest 🟩 or 🟥 - Week #20 Win up to 30k Sats!\n```"
-    },
-    "pitch": "I am Kiran S R, a Full Stack Engineer specializing in high-performance React, TypeScript, and Node.js architectures. For the relayhop/sn-monetization-runtime bounty, I can immediately implement the required runtime logic with a focus on efficiency and clean integration. My experience optimizing complex systems, such as reducing page load times by 25% via memoization and code splitting for Zupper Commerce, ensures I can deliver robust, production-ready code quickly. I prioritize delivering immediate results through rapid PR submission and rigorous testing. Let’s get this bounty closed out efficiently. Check my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-22T17:57:39.105Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6541228333",
-      "type": "bounty",
-      "title": "Testers wanted: try to break the portfolio builder (vedantdadhich21/orvyn)",
-      "companyOrClient": "GitHub: vedantdadhich21/orvyn",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/vedantdadhich21/orvyn/issues/2",
-      "description": "ORVYN Chapter 1 is open for testing. It is a simulated portfolio builder: demo prices, local drafts, no brokerage, no custody and no real money.\n\nWorth trying:\n\n- weights that do not add up, or a rule that is not enforced\n- drift that does not close after a rebalance\n- a draft that is lost or corrupted on refresh\n- a malformed strategy line in the published gallery\n- keyboard, contrast or layout problems\n- a figure that disagrees with another figure on the same screen\n\nReport it with the bug form. One issue per report. Include the screen, the steps, what you expected, what happened, and your browser.\n\nReward: credit in the release notes and early access to the next chapter. No cash is promised today. The details are in BOUNTY.md.\n\nSecurity: use the Security tab, not a public issue.\n\nPosting about what you found on X is appreciated, never required, and it does not change the reward."
-    },
-    "pitch": "I specialize in breaking complex state management and UI edge cases, making me a perfect fit for the ORVYN bounty. My experience optimizing React components at Zupper Commerce, where I reduced load times by 25% through rigorous memoization and code splitting, gave me a deep eye for performance bottlenecks and inconsistent UI states. I have also built enterprise-grade dashboards like RMC ERP, ensuring data integrity across complex workflows. I can immediately start hunting for the specific bugs you listed, from malformed strategy lines to draft corruption on refresh, and deliver precise reports via the Security tab. I am ready to begin testing right now to help you harden Chapter 1. Check my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-22T17:57:37.991Z",
     "deliveredToTelegram": true
   }
 ]
