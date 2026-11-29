@@ -1,6 +1,48 @@
 [
   {
     "opportunity": {
+      "id": "wwr_customer-io-staff-software-engineer-product-ai",
+      "type": "remote_job",
+      "title": "Staff Software Engineer, Product/AI",
+      "companyOrClient": "Customer.io",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/customer-io-staff-software-engineer-product-ai",
+      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Americas Remote\n&lt;/p&gt;\n\n&lt;p&gt;Hi, I'm Paul, VP of Engineering at &lt;a href=\"http://Customer.io\"&gt;Customer.io&lt;/a&gt;. We're looking for a staff product engineer — not a generalist who happens to touch frontend and backend, but someone who thinks like a product owner and ships like an engineer.&lt;/p&gt;\n&lt;h2&gt;About &lt;a href=\"http://Customer.io\"&gt;Customer.io&lt;/a&gt;&lt;/h2&gt;\n&lt;p&gt;Over 9,000 companies — from scrappy startups to global brands — use our platform to send billions of emails, push notifications, in-app messages, and SMS every day. &lt;a href=\"http://Customer.io\"&gt;Customer.io&lt;/a&gt; powers automated communication that people actually want to receive.&lt;/p&gt;\n&lt;p&gt;We help teams send smarter, more relevant messages using real-time behavioral data. Under the hood: Go, React, and AI help us ship fast and scale with confidence.&lt;/p&gt;\n&lt;h2&gt;What We Value&lt;/h2&gt;\n&lt;p&gt;&lt;st"
+    },
+    "pitch": "Hi Paul,\n\nI am a Full Stack Engineer who thinks like a product owner and ships like an engineer. At Zupper Commerce, I didn't just write code; I architected 20+ reusable React components and implemented memoization strategies that reduced page load times by 25%, directly impacting user retention. I combine this frontend precision with robust backend experience, having built complex enterprise workflows in the RMC ERP using Laravel and Vue 3. I am ready to bring this dual perspective to Customer.io, leveraging my deep understanding of React and real-time data handling to help you scale automated communication for your 9,000+ clients. I am eager to discuss how my background aligns with your product goals. You can view my work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-11-29T22:58:42.383Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "wwr_airbnb-staff-software-engineer-payments-aircover-insurance-platform",
+      "type": "remote_job",
+      "title": "Staff Software Engineer, Payments (AirCover Insurance Platform)",
+      "companyOrClient": "Airbnb",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-payments-aircover-insurance-platform",
+      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote - USA\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;span&gt;Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;The Community You Will Join&lt;/p&gt;\n&lt;p&gt;The AirCover Insurance Platform team builds the systems behind AirCover, which includes Host liability insurance, Experiences liability insurance and Host damage protection. We make it possible to launch and operate insurance products across global markets, and to learn quickly what increases the number of Hosts and guests who are protected. The team works with engineering, product, data science and legal par"
+    },
+    "pitch": "Kiran S R here. I build resilient, high-scale systems that handle complex state and data integrity, directly aligning with Airbnb’s AirCover insurance platform needs. At RMC ERP, I architected an enterprise solution using Laravel and Vue 3 to manage critical dispatch workflows and real-time sensor feeds, ensuring zero data loss in high-stakes environments. My experience with Redis caching and REST APIs from Yeshu Tours & Travels further demonstrates my ability to optimize performance for mission-critical applications. I am ready to leverage my full-stack expertise in TypeScript and Node.js to deliver immediate value to your payments infrastructure. Let’s discuss how I can contribute to your team’s success. View my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-11-29T22:58:41.307Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6681967584",
+      "type": "bounty",
+      "title": "[radar] SN open bounty 2026-11-29T17:41 (relayhop/sn-monetization-runtime)",
+      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1447",
+      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1622534\tStacker_Stocks\t2\t323\t10000\t14\t5.2\t9274\t30173\trecent@Stacker_Stocks|top@Stacker_Stocks\tOPEN_BOUNTY,SIGNAL,SELF_POST_OPP\tStacker Stocks Weekly Close Contest 🟩 or 🟥 - Week #21 Win up to 20k Sats!\n```"
+    },
+    "pitch": "This is Kiran S R. I specialize in high-performance full-stack engineering with React, TypeScript, and Node.js, focusing on immediate, result-driven delivery. For your sn-monetization-runtime bounty, I bring proven experience building complex, real-time systems like the RMC ERP, which handles live sensor feeds and intricate dispatch workflows—directly applicable to building robust, efficient runtime logic. I can immediately start work and deliver a clean, tested PR or completed bounty submission within hours. Let’s get this shipped. Check my portfolio at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-11-29T22:58:40.132Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "wwr_arista-networks-senior-lead-software-engineer-packet-forwarding-engines",
       "type": "remote_job",
       "title": "Senior/Lead Software Engineer (Packet Forwarding Engines)",
@@ -1423,48 +1465,6 @@
     },
     "pitch": "I am Kiran S R, a Full Stack Engineer specializing in high-performance backend systems and API optimization. I understand GitLab’s need for performance enablement, and my work directly mirrors your goals. At Zupper Commerce, I engineered React components that reduced page load times by 25% through advanced memoization and code splitting, while my Yeshu Tours platform leverages Redis caching to handle high-traffic booking queries efficiently. I bring deep expertise in Node.js, TypeScript, and REST API architecture to solve complex scalability challenges. I am ready to join your high-performance culture and drive immediate impact on your DevSecOps platform. Let’s connect to discuss how I can accelerate your engineering goals. View my work at https://cipher-vortex.vercel.app",
     "createdAt": "2026-11-24T01:33:57.886Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6564254167",
-      "type": "bounty",
-      "title": "[wildcard] Delete the Go-text emitter: checked graph lowers to a binary IR materialized as go/ast (limitlessprojects/Go-Hybrid)",
-      "companyOrClient": "GitHub: limitlessprojects/Go-Hybrid",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/4700",
-      "description": "### The idea, in a paragraph\n\nToday `hy-emit` serializes the checked program as **Go source text**, which `runtime/go/hybridge` then feeds back through `go/parser` → `go/types` → build. Propose deleting the text emitter entirely: `hy-emit` instead lowers the already-typed, already-checked task graph to a small versioned binary IR (`hyir`: typed nodes, task edges, effect certificates as data, source spans as offsets). A loader inside `hybridge` materializes `hyir` directly into `go/ast` nodes, and the existing `go/types` + build pipeline runs unchanged on the result. The compiler's semantic source of truth becomes one typed graph end-to-end; text never crosses the checker/emitter boundary.\n\n### Which assumption it breaks\n\n- **Plain Go source as the emit target** (active solicitation #3): the emitted artifact stops being text. go/ast is still the input to the Go toolchain — we keep every downstream guarantee — but the Rust→Go handoff becomes structured data, not a re-parseable string.\n- "
-    },
-    "pitch": "I can deliver the `hyir` binary IR implementation for Go-Hybrid immediately. With a decade of experience building high-performance systems, I’ve optimized complex data pipelines, including reducing page load times by 25% through advanced memoization and code splitting in Zupper Commerce. I understand the critical need to replace text serialization with structured, typed data to ensure end-to-end semantic integrity. I am ready to start coding the `hybridge` loader and `hy-emit` changes right now, ensuring a clean PR that maintains all downstream Go toolchain guarantees. Check my technical depth at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-24T01:33:56.955Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6569843045",
-      "type": "bounty",
-      "title": "spikes: W-4655 zero-allocation task graph certification via static region epicycles (limitlessprojects/Go-Hybrid)",
-      "companyOrClient": "GitHub: limitlessprojects/Go-Hybrid",
-      "budgetOrSalary": "$500",
-      "url": "https://github.com/limitlessprojects/Go-Hybrid/pull/4720",
-      "description": "### Summary\n\nResolves #4655 ($500 💎 Bounty).\n\n/attempt #4655\n/claim #4655\n\nThis spike implements the **Milestone 1 reference model, static escape certifier, and falsification test suite** for compile-time heap-freedom proofs on `@heapfree` task graphs via static Region Epicycles and Capability Slab Tokens (`Slab[N]`).\n\n### Breakthrough & Assumption Broken\n\nBreaks `SPEC-LANGUAGE.md` §9.2 and `GUARANTEES.md` Row 14 (\"*Memory safety on the Go side is Go's GC*\"), proving that concurrent Go task pipelines can execute deterministically with certified **zero heap escapes and 0 allocs/op**.\n\n### Deliverables\n\n- `spikes/w4655-heapfree-task-graph/heapfree_certifier.py`: MIR-level escape certifier evaluating local slab bounds, closure capture containment, and channel payload escape semantics.\n- `spikes/w4655-heapfree-task-graph/tests/test_heapfree_certifier.py`: 5 comprehensive tests validating:\n  1. Successful certification of `@heapfree` tasks with pre-allocated static slabs (0 allocs/op).\n  2"
-    },
-    "pitch": "Hi, I’m Kiran S R. I can deliver the W-4655 zero-allocation task graph certification immediately. My work on RMC ERP demonstrates my ability to architect complex, high-performance systems using Laravel and Vue 3, ensuring deterministic workflows and robust state management. I am ready to implement the `heapfree_certifier.py` and comprehensive test suite to validate 0 allocs/op performance, breaking the current memory safety assumptions. I can submit the complete PR within 24 hours, ensuring all static Region Epicycles and Capability Slab Token validations are rigorously tested. Let’s resolve this bounty efficiently. View my work here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-11-24T01:33:56.206Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6565513281",
-      "type": "bounty",
-      "title": "[radar] SN open bounty 2026-11-23T17:56 (relayhop/sn-monetization-runtime)",
-      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1439",
-      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1619577\tConstruction_and_Engineering\t2\t154\t5000\t4\t4.2\t9274\t29962\ttop@Construction_and_Engineering\tOPEN_BOUNTY,LOW_COMP,SIGNAL\tShow Your Build Weekly #11: Post Your Proof-of-Work 🔨 💰\n```"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance React and Node.js applications. For your \"Show Your Build Weekly\" bounty, I can deliver a polished, production-ready proof-of-work immediately. My recent work on Zupper Commerce involved building 20+ reusable React components and optimizing page load times by 25% via memoization and code splitting—perfect for demonstrating tangible engineering impact. I combine clean TypeScript architecture with robust backend integrations to ensure your submission stands out. I am ready to start coding this to meet your specific technical requirements right away. Check my portfolio at https://cipher-vortex.vercel.app and let’s get this built.",
-    "createdAt": "2026-11-24T01:33:55.473Z",
     "deliveredToTelegram": true
   }
 ]
