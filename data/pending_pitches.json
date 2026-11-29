@@ -1,6 +1,20 @@
 [
   {
     "opportunity": {
+      "id": "gh_bounty_6664303075",
+      "type": "bounty",
+      "title": "fix: resolve #1 ([madin-ll/bounty-pipeline-e2e-verify#1] 💎 Bounty $50: parse_durat) (madin-ll/bounty-pipeline-e2e-verify)",
+      "companyOrClient": "GitHub: madin-ll/bounty-pipeline-e2e-verify",
+      "budgetOrSalary": "$50",
+      "url": "https://github.com/madin-ll/bounty-pipeline-e2e-verify/pull/12",
+      "description": "Closes #1\n\n/claim #1\n\n### Summary\n1. **Files to modify**\n   - Required: `duration_utils.py`\n   - Recommended regression coverage: `tests/test_duration_utils.py`\n\n2. **Root cause**\n   - In `duration_utils.py`, `_UNITS` (lines 8–13) is missing the `\"d\"` mapping.\n   - `parse_duration` already matches `d` via regex `(\\d+)([wdhms])`, but line 19’s `if unit in _UNITS` silently drops it because `\"d\"` is absent.\n\n3. **Fix**\n   - Add `\"d\": 86400` to `_UNITS` and update the supported-units comment.\n   - Existing `w`, `h`, `m`, `s` behavior is unchanged.\n   - `parse_duration(\"1d\")` becomes `86400`; `parse_duration(\"2d4h\")` becomes `187200`.\n\n```diff\n--- a/duration_utils.py\n+++ b/duration_utils.py\n@@ -7,7 +7,8 @@\n-# Seconds per unit. Supported: weeks, hours, minutes, seconds.\n+# Seconds per unit. Supported: weeks, days, hours, minutes, seconds.\n _UNITS = {\n     \"w\": 604800,\n+    \"d\": 86400,\n     \"h\": 3600,\n     \"m\": 60,\n     \"s\": 1,\n }\n```\n\nOptional regression tests:\n\n```diff\n--- a/tests/test_dura"
+    },
+    "pitch": "Hi, I can resolve this bounty immediately. The issue is a missing `\"d\"` mapping in `duration_utils.py` causing day-based durations to be silently dropped. I will add the `86400` constant, update the documentation, and implement the requested regression tests to ensure `parse_duration(\"1d\")` returns the correct value without breaking existing logic.\n\nAs a Full Stack Engineer, I prioritize precise, tested code. For example, in my recent work optimizing Zupper Commerce, I implemented rigorous performance and regression testing that reduced page load times by 25% while maintaining stability. I am ready to submit a clean, verified PR for this fix today.\n\nPlease let me know if you would like me to proceed with the claim. You can view my recent work and technical approach at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-11-29T00:12:46.135Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "wwr_airbnb-software-engineer-payments",
       "type": "remote_job",
       "title": "Software Engineer, Payments",
@@ -1445,20 +1459,6 @@
     },
     "pitch": "I specialize in breaking complex state management and UI edge cases, making me a perfect fit for the ORVYN bounty. My experience optimizing React components at Zupper Commerce, where I reduced load times by 25% through rigorous memoization and code splitting, gave me a deep eye for performance bottlenecks and inconsistent UI states. I have also built enterprise-grade dashboards like RMC ERP, ensuring data integrity across complex workflows. I can immediately start hunting for the specific bugs you listed, from malformed strategy lines to draft corruption on refresh, and deliver precise reports via the Security tab. I am ready to begin testing right now to help you harden Chapter 1. Check my work at https://cipher-vortex.vercel.app.",
     "createdAt": "2026-11-22T17:57:37.991Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_circleci-staff-software-engineer-on-prem",
-      "type": "remote_job",
-      "title": "Staff Software Engineer, On-Prem",
-      "companyOrClient": "CircleCI",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer-on-prem",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Canada (Remote) or United States (Remote) or  Mexico City, Mexico (Hybrid)\n&lt;/p&gt;\n\n\n&lt;h2&gt;About CircleCI Engineering&lt;/h2&gt;\n&lt;p&gt;CI/CD has been solved. Now it's being reinvented. AI agents don't just run pipelines. They write code, trigger builds, interpret failures, and propose fixes. The interfaces that developers use to understand and trust that work don't exist yet. We're building them.&lt;/p&gt;\n&lt;p&gt;At CircleCI, our guiding principles aren't posters on a wall. We learn fast: we run experiments, accept failure, and scale what works. We think like the customer: every decision connects back to the developer sitting in front of a failing build at 2 am. We own the outcome: not just our slice of it, but the whole thing. If that's how you already work, you'll fit here.&lt;/p&gt;\n&lt;h2&gt;About the On-Prem Team&lt;/h2&gt;\n&lt;p&gt;The On-Prem team ships CircleCI Server, our self-hosted CI/CD platform for custom"
-    },
-    "pitch": "Kiran S R here. CircleCI’s mission to build interfaces for AI-driven CI/CD resonates with my experience engineering complex, high-performance developer tools. At RMC ERP, I built enterprise-grade workflows using Laravel and Vue 3, handling real-time sensor feeds and complex state management—skills directly transferable to building the trusted interfaces developers need for autonomous builds. I specialize in React, TypeScript, and Node.js, with a track record of reducing page load times by 25% through rigorous performance optimization. I am ready to ship reliable, scalable frontend solutions that help developers trust their pipelines. Let’s discuss how I can contribute to the On-Prem team’s next release. View my work: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-11-22T10:03:32.415Z",
     "deliveredToTelegram": true
   }
 ]
