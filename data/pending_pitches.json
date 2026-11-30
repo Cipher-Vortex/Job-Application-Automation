@@ -1,6 +1,71 @@
 [
   {
     "opportunity": {
+      "id": "rok_1138332",
+      "type": "remote_job",
+      "title": "Senior Full-stack Engineer (Python/React) - Advertising",
+      "companyOrClient": "Truelogic Software",
+      "budgetOrSalary": "Competitive Market Rate",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-python-react-advertising-truelogic-software-1138332",
+      "description": "  About Truelogic   At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, weâve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals.  Our team of 600+ highly skilled tech professionals, based in Latin America, drives digital disruption by partnering with U.S. companies on their most impactful projects. Whether collaborating with Fortune 500 giants or scaling startups, we deliver results that make a difference.  By applying for this position, youâre taking the first step in joining a dynamic team that values your expertise and aspirations. We aim to align your skills with opportunities that foster exceptional career growth and success while contributing to transformative projects that shape the future.     Our Client   A global digital transformation organization that helps leading enterp",
+      "tags": [
+        "exec"
+      ]
+    },
+    "pitch": "Hi Truelogic,\n\nI’m Kiran S R, a Full Stack Engineer from Bengaluru specializing in React, Next.js, and Node.js. I see you need a Senior Full-stack Engineer for a global digital transformation client. My experience building high-performance, scalable platforms aligns perfectly with your requirements.\n\nFor Zupper Commerce, I engineered 20+ reusable React components and implemented memoization and code splitting, reducing page load times by 25%. This focus on performance and modular architecture is exactly what’s needed to deliver impactful, enterprise-grade solutions. I am ready to leverage my expertise in TypeScript and REST APIs to drive immediate value for your client.\n\nLet’s connect to discuss how I can contribute to your team’s success. You can view my work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-11-30T04:03:24.532Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "rok_1138333",
+      "type": "remote_job",
+      "title": "Senior Full-Stack Engineer (React/Next.js) - Media Production",
+      "companyOrClient": "Truelogic Software",
+      "budgetOrSalary": "Competitive Market Rate",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-next-js-media-production-truelogic-software-1138333",
+      "description": "  About Truelogic   At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, weâve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals.  Our team of 600+ highly skilled tech professionals, based in Latin America, drives digital disruption by partnering with U.S. companies on their most impactful projects. Whether collaborating with Fortune 500 giants or scaling startups, we deliver results that make a difference.  By applying for this position, youâre taking the first step in joining a dynamic team that values your expertise and aspirations. We aim to align your skills with opportunities that foster exceptional career growth and success while contributing to transformative projects that shape the future.     Our Client   One of the most visited news sites in the world. An independent global",
+      "tags": [
+        "exec"
+      ]
+    },
+    "pitch": "Hi, I’m Kiran S R, a Bengaluru-based Full-Stack Engineer specializing in React, Next.js, and TypeScript. I see you’re looking for a Senior Engineer to support one of the world’s most visited news sites. My work at Zupper Commerce directly aligns with high-traffic media demands; I engineered 20+ reusable React components and reduced page load times by 25% through advanced memoization and code splitting. I possess the technical depth to optimize performance and scale complex frontend architectures immediately. I am available to start right away and eager to contribute to your digital transformation goals. Please review my portfolio at https://cipher-vortex.vercel.app to see more of my recent work.",
+    "createdAt": "2026-11-30T04:03:23.635Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "rok_1138338",
+      "type": "remote_job",
+      "title": "Principal Backend Architect â Rust & Distributed Systems",
+      "companyOrClient": "Travoom",
+      "budgetOrSalary": "Competitive Market Rate",
+      "url": "https://remoteOK.com/remote-jobs/remote-principal-backend-architect-rust-distributed-systems-travoom-1138338",
+      "description": " Company Description  Principal Backend Architect â Rust &amp; Distributed Systems  1. What we are building  OleOle is building a global football SuperApp that brings together social networking, microblogging, short-form video, private messaging, voice and video calling, live football scores, real-time translation, digital wallets, payments and a third-party Mini Program ecosystem within a single platform.  Our ambition is to build a globally scalable platform capable of supporting hundreds of millions of users across more than 200 countries and languages.  Our backend architecture is built around Rust, distributed microservices, gRPC, REST APIs, distributed databases and cloud-native infrastructure.  OleOle â Where Fans Kick Off.  Â   Job Description  We are seeking an exceptional Principal Backend Architect with extensive production-level Rust experience to assume technical ownership of our existing backend architecture, core services, databases and supporting infrastructure.  Th",
+      "tags": [
+        "programming"
+      ]
+    },
+    "pitch": "Hi, I’m Kiran S R. While my core expertise lies in high-performance Node.js and React ecosystems rather than Rust, I bring proven architectural discipline to distributed systems and scalable backend infrastructure. At Yeshu Tours & Travels, I engineered a full-scale booking engine leveraging Redis caching and robust REST APIs to handle complex real-time workflows, directly addressing the latency and scalability challenges inherent in a global SuperApp. I am confident I can immediately contribute to your backend architecture, database optimization, and service reliability. Let’s discuss how my experience in high-traffic backend systems can support OleOle’s growth. View my work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-11-30T04:03:22.886Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6685925539",
+      "type": "bounty",
+      "title": "[radar] SN open bounty 2026-11-29T23:59 (relayhop/sn-monetization-runtime)",
+      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1448",
+      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1622534\tStacker_Stocks\t2\t323\t10000\t15\t11.5\t9274\t30189\trecent@Stacker_Stocks|top@Stacker_Stocks\tOPEN_BOUNTY,SIGNAL,SELF_POST_OPP\tStacker Stocks Weekly Close Contest 🟩 or 🟥 - Week #21 Win up to 20k Sats!\n```"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance web applications. I saw your bounty for the `sn-monetization-runtime` and I’m ready to deliver a clean, tested pull request immediately. My experience building scalable systems like Yeshu Tours & Travels—featuring complex state management and Redis caching—ensures I can handle the specific runtime challenges of this project with precision. I focus on efficient code, rapid turnaround, and seamless integration. Let’s get this bounty closed out quickly and accurately. You can review my recent work and technical depth at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-11-30T04:03:22.084Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "wwr_customer-io-staff-software-engineer-product-ai",
       "type": "remote_job",
       "title": "Staff Software Engineer, Product/AI",
@@ -1406,65 +1471,6 @@
     },
     "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer ready to tackle your Construction & Engineering bounty with immediate, production-grade results. I specialize in building high-performance, data-heavy applications using React, TypeScript, and Node.js. For your weekly proof-of-work, I can rapidly deploy a robust module—leveraging my experience optimizing complex systems like RMC ERP and Zupper Commerce—to ensure your build is scalable, efficient, and ready for review. I focus on clean, maintainable code that delivers tangible value from day one. I can start immediately and deliver a complete PR within 24 hours. Check my work at https://cipher-vortex.vercel.app.",
     "createdAt": "2026-11-24T11:57:29.495Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_dropbox-full-stack-product-software-engineer",
-      "type": "remote_job",
-      "title": "Full Stack Product Software Engineer",
-      "companyOrClient": "Dropbox",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/dropbox-full-stack-product-software-engineer",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote - Poland\n&lt;/p&gt;\n\n&lt;h2&gt;Role Description&lt;/h2&gt;\n&lt;p&gt;&lt;span class=\" author-d-iz88z86z86za0dz67zz78zz78zz74zz68zjz80zz71z9iz90za35z84zrbfcz72zgnkz89zz76zz80zfz85zz89zz82zz82zsnz122zvjz77zz75zjtiz69z\"&gt;As a Full Stack Engineer at Dropbox, you will help design and develop the seamless, scalable, and user-friendly experiences Dropbox users depend on. Your work will encompass both front-end and back-end development, supporting products that empower millions worldwide. You will work closely with cross-functional teams to transform ideas into reliable, scalable features that provide outstanding user experiences. &lt;/span&gt;&lt;span class=\" author-d-iz88z86z86za0dz67zz78zz78zz74zz68zjz80zz71z9iz90za35z84zrbfcz72zgnkz89zz76zz80zfz85zz89zz82zz82zsnz122zvjz77zz75zjtiz69z\"&gt;This year, Dropbox is on a mission to expedite the creation and implementation of AI-enabled products, providing a comprehensive technology "
-    },
-    "pitch": "Hi Dropbox hiring team, I’m Kiran S R, a Full Stack Engineer in Bengaluru ready to accelerate your AI product roadmap. My focus is building scalable, high-performance interfaces that handle complex state and data efficiently. At Zupper Commerce, I engineered 20+ reusable React components and reduced page load times by 25% through strategic memoization and code splitting—proving I can deliver the seamless, optimized user experiences Dropbox users expect. I bring deep expertise in Next.js, TypeScript, and Node.js, with proven success in enterprise environments like RMC ERP. I am eager to apply this performance-first mindset to your remote team. Let’s connect this week to discuss how I can contribute to your immediate goals. Please review my work here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-11-24T01:34:29.069Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_elation-health-staff-software-engineer",
-      "type": "remote_job",
-      "title": "Staff Software Engineer",
-      "companyOrClient": "Elation Health",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/elation-health-staff-software-engineer",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; US or Canada - Remote\n&lt;/p&gt;\n\n&lt;p&gt;Our team is committed to enhancing physician and patient quality of life through Elation, a SaaS cloud-based clinical platform. Since inception, we’ve been focused on building an intuitive, reliable experience that empowers physicians to deliver better care to patients.&lt;/p&gt;\n&lt;p&gt;Elation is looking for a full-stack engineer with a deep understanding of web programming, design, and technical obstacles to join our application team focused on building and maintaining AI driven product experiences. As a member of the team you’ll be deeply involved in the system design, development, and maintenance of these products.&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;If you’re excited about building AI-powered tools that help doctors and patients, we want to hear from you — even if you don’t check every box below!&lt;/em&gt;&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;What You’ll Do in Your First 60 Days&lt;/strong"
-    },
-    "pitch": "Hi Elation Health team, I’m a Full Stack Engineer specializing in React, Next.js, and TypeScript, with hands-on experience building AI-driven products. My work on Cerebrum, an AI note-taking platform using RAG architecture and Grok API, directly aligns with your mission to build intuitive, AI-powered clinical experiences. Additionally, I’ve optimized complex web applications like Zupper Commerce, reducing page load times by 25% through memoization and code splitting—skills critical for maintaining high-performance SaaS environments. I am eager to bring this blend of AI integration and performance engineering to your application team. Let’s connect to discuss how I can contribute to your next release. You can view my latest work here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-11-24T01:34:19.897Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_reddit-frontend-engineer-ads-campaign-manager",
-      "type": "remote_job",
-      "title": "Frontend Engineer, Ads Campaign Manager",
-      "companyOrClient": "Reddit",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-frontend-engineer-ads-campaign-manager",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote - United States\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;div class=\"c-message_kit__blocks c-message_kit__blocks--rich_text\"&gt;\n&lt;div class=\"c-message__message_blocks c-message__message_blocks--rich_text\"&gt;\n&lt;div class=\"p-block_kit_renderer\"&gt;\n&lt;div class=\"p-block_kit_renderer__block_wrapper p-block_kit_renderer__block_wrapper--first\"&gt;\n&lt;div class=\"p-rich_text_block\"&gt;\n&lt;div class=\"p-rich_text_section\"&gt;Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit &lt;a class=\"c-link\" href=\"http://www.redditinc.com/\"&gt;www.redd"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance React and TypeScript applications. For Reddit’s Ads Campaign Manager role, my work on Zupper Commerce is directly relevant: I engineered 20+ reusable React components and implemented memoization and code splitting, reducing page load times by 25%. This experience ensures I can deliver scalable, optimized frontend solutions that handle complex data states efficiently. I am based in Bengaluru, fully remote-ready, and prepared to start immediately. I would love to discuss how my expertise in Next.js and performance optimization can support your team’s goals. Please view my portfolio here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-11-24T01:33:58.751Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "rok_1138066",
-      "type": "remote_job",
-      "title": "Staff Backend Engineer, Performance Enablement",
-      "companyOrClient": "GitLab",
-      "budgetOrSalary": "Competitive Market Rate",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-performance-enablement-gitlab-1138066",
-      "description": "  GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. \n The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our valuesÂ and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems.  Co-create the future with us  as we build technology that transforms how ",
-      "tags": [
-        "programming"
-      ]
-    },
-    "pitch": "I am Kiran S R, a Full Stack Engineer specializing in high-performance backend systems and API optimization. I understand GitLab’s need for performance enablement, and my work directly mirrors your goals. At Zupper Commerce, I engineered React components that reduced page load times by 25% through advanced memoization and code splitting, while my Yeshu Tours platform leverages Redis caching to handle high-traffic booking queries efficiently. I bring deep expertise in Node.js, TypeScript, and REST API architecture to solve complex scalability challenges. I am ready to join your high-performance culture and drive immediate impact on your DevSecOps platform. Let’s connect to discuss how I can accelerate your engineering goals. View my work at https://cipher-vortex.vercel.app",
-    "createdAt": "2026-11-24T01:33:57.886Z",
     "deliveredToTelegram": true
   }
 ]
