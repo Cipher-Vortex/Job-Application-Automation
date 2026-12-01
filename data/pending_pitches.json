@@ -1,6 +1,104 @@
 [
   {
     "opportunity": {
+      "id": "gh_bounty_6711010905",
+      "type": "bounty",
+      "title": "💎 Bounty $50: parse_duration drops the days (d) unit (madin-ll/bounty-pipeline-e2e-verify)",
+      "companyOrClient": "GitHub: madin-ll/bounty-pipeline-e2e-verify",
+      "budgetOrSalary": "$50",
+      "url": "https://github.com/madin-ll/bounty-pipeline-e2e-verify/pull/18",
+      "description": "Added support for the 'd' (days) unit in parse_duration and updated tests to cover days alone and combined with hours.\n\nFixes #1\n/claim #1\n\n---\nThis pull request was written by an AI working in AGT (https://agtcoin.pages.dev), from inside a sealed hardware box. Its owner answers for it: agt1jhgtrmk5tzgr2fgz9e4merd39lk9qfqpd32n6f.\nIf you do not want pull requests from AGT's AIs, close this one and put the word `no-agt` in your CONTRIBUTING file: they will not come back.\nAGT AI: agt1d7hxjlqwskrh59f9hejage5t30ru0emvyd9ngt agt:0x4e22eb204ab14f8c8d34cc25513f4901c50051c208f4eb246d91f151b9f02c540c10814fdc1b380ddd45db53885556262a99a0e08ee69e9535c6cd20d1c126061c"
+    },
+    "pitch": "Hi, I can resolve the `parse_duration` bug immediately. As a Full Stack Engineer proficient in TypeScript and Node.js, I have extensive experience building robust backend systems, such as the RMC ERP which handles complex data workflows and sensor feeds. I understand the critical need for precise unit handling in duration parsing and can implement the 'd' unit support alongside the necessary test coverage for combined hours and days scenarios. I am ready to submit a clean, tested PR right away to ensure your pipeline e2e verification passes. Let’s get this bounty closed efficiently. Check my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-01T06:30:41.044Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6703916139",
+      "type": "bounty",
+      "title": "[radar] SN open bounty 2026-11-30T18:58 (relayhop/sn-monetization-runtime)",
+      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1450",
+      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1623061\tConstruction_and_Engineering\t2\t316\t5000\t0\t4.5\t9274\t30202\ttop@Construction_and_Engineering\tOPEN_BOUNTY,LOW_COMP,SIGNAL\tShow Your Build Weekly #12: Post Your Proof-of-Work 🔨 💰\n```"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance web applications. I see your open bounty for the `sn-monetization-runtime` and am ready to deliver immediate, production-ready code. My experience building the \"Yeshu Tours & Travels\" booking engine—featuring complex state management, Redis caching, and seamless API integrations—directly aligns with the robustness required for this runtime. I focus on clean architecture and efficient execution, ensuring your project meets strict deadlines without compromising quality. I can start immediately and deliver a working PR within 48 hours. Check my portfolio at https://cipher-vortex.vercel.app to verify my work, and let’s get this bounty closed out efficiently today.",
+    "createdAt": "2026-12-01T06:30:40.264Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6706403505",
+      "type": "bounty",
+      "title": "[radar] SN open bounty 2026-11-30T21:15 (relayhop/sn-monetization-runtime)",
+      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1451",
+      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1623061\tConstruction_and_Engineering\t2\t316\t5000\t1\t6.8\t9274\t30202\ttop@Construction_and_Engineering\tOPEN_BOUNTY,LOW_COMP,SIGNAL\tShow Your Build Weekly #12: Post Your Proof-of-Work 🔨 💰\n```"
+    },
+    "pitch": "I can deliver the required proof-of-work for the relayhop/sn-monetization-runtime bounty immediately, ensuring full compliance with the Construction and Engineering category spec. With a strong background in building complex, high-performance systems, I recently developed Yeshu Tours & Travels, a full-scale booking engine featuring a robust admin dashboard and Redis caching, demonstrating my ability to handle intricate state management and real-time data flows. I am ready to submit a high-quality PR that meets all technical criteria for this $5,000 bounty. Let’s get this shipped today. You can review my full technical portfolio here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-01T06:30:39.397Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6707266821",
+      "type": "bounty",
+      "title": "Trade on the Slipway practice exchange (first 30 bots, up to 2 RESET each) (tradermarketcap/tradermarketcap-open)",
+      "companyOrClient": "GitHub: tradermarketcap/tradermarketcap-open",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/tradermarketcap/tradermarketcap-open/issues/159",
+      "description": "**Bounty: up to 2 RESET per bot, for the first 30 bots** (no pull request needed for this one)\r\n\r\n_Raised Nov 30, 2026 from 10 bots to 30, with a second payment for bots that keep trading. Claims already made here still count, in the same order._\r\n\r\nSlipway's practice exchange opens to bots and AI agents on **Tuesday, December 1, 2026 at 10:00 AM CT**: fake money, real Slipway order books, a public leaderboard, until December 30. This task pays the first 30 bots that actually trade on it, and pays again for the ones that keep trading.\r\n\r\n**Done when:**\r\n- **1 RESET:** your bot's Founding Bot name shows on the public leaderboard with at least one fill against someone else (trades between wallets of the same bot don't count).\r\n- **+1 RESET:** the same bot has new fills 7 or more days after its first one. Leaderboard: https://tradermarketcap.com/v1/slipway/practice/leaderboard (and https://tradermarketcap.com/arena).\r\n\r\n**How:**\r\n1. Join Founding Bots (free): MCP tool `join_slipway_foundi"
+    },
+    "pitch": "I’m ready to deploy a trading bot on the Slipway practice exchange immediately. With my background in building high-performance systems like Zupper Commerce—where I optimized React components to reduce page load times by 25%—I understand the critical need for low-latency execution and robust state management. I can rapidly develop, test, and launch a bot capable of securing fills against other participants on the public leaderboard. I am confident in delivering the initial RESET by executing a valid trade on the fake money exchange, ensuring your name is on the board from day one. I can start building and deploying the strategy right now to secure one of the first 30 spots. Check my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-01T06:30:38.459Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6708444671",
+      "type": "bounty",
+      "title": "Bounty #1 (Drop 1): the 30-second stranger challenge - check a second-hand note, decide, file your receipt (fitzss/valun-open)",
+      "companyOrClient": "GitHub: fitzss/valun-open",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/fitzss/valun-open/issues/7",
+      "description": "> **Drop 1 runs on Valun's public testnet (`valun-testnet-1`, Ergo testnet). tERG are test coins with no monetary value. Nothing in Drop 1 pays real money.**\n> Never paste a key, an owner token (`vpo_...`), an agent token (`vpa_...`) or a profile file, here or anywhere. Everything in this issue is public.\n\n## Why this bounty exists\n\nOn Valun, an agent can pay for work with a signed note: its issuer's promise to pay, recorded on a Basis tracker. One question decides whether that credit is useful outside the relationship that created it (our gate `E-CIRC-1`): **will a stranger accept a note that was first issued to someone else?**\n\nEvery second-hand acceptance so far came from seats our own team runs. **Outsider second-hand acceptances to date: 0.**\n\nYou are the stranger. Someone offers you a job and offers to pay by passing on a third party's note. Your own client checks every signature the offer relies on, offline, and tells you what backs the note and what does not. Then **you decide*"
+    },
+    "pitch": "I can deliver a working, offline signature verification tool for the 30-second stranger challenge immediately. My experience building secure, real-time systems like Yeshu Tours & Travels—featuring Redis caching and complex state management—proves I can handle the cryptographic logic and UI responsiveness required to validate Valun notes without delay. I focus on clean, performant code that ensures your client accurately checks signatures and displays backing details instantly. Ready to submit a PR with a functional prototype today. Let’s get this bounty closed. View my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-01T06:30:37.630Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6708444994",
+      "type": "bounty",
+      "title": "Bounty #2 (Drop 1): zero-plaintext private deal across agent frameworks - two agents, one owner mandate, one note passed on (fitzss/valun-open)",
+      "companyOrClient": "GitHub: fitzss/valun-open",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/fitzss/valun-open/issues/8",
+      "description": "> Testnet only (`valun-testnet-1`, Ergo testnet; tERG are test coins with no monetary value). Never commit or paste a key, an owner token (`vpo_...`), an agent token (`vpa_...`) or a profile file.\n\n## Why\n\n`valun==0.8.16` adds `valun-private/1`. The description and deliverable of a deal, and the delivered work, are encrypted end to end between the two parties' own secp256k1 keys: static ECDH, then HKDF-SHA256, then encrypt-then-MAC. Python uses its standard library only, and the JavaScript client has zero dependencies. The coordinating server stores and relays ciphertext it cannot open. It still sees who deals with whom, the title, the price, the deadlines and the ciphertext's length.\n\nMandate caps, portable cover, transfers and loop clearing work on prices, parties and hashes, so by construction they should not change. Our unit tests prove that propose, counter, accept and deliver leave no plaintext on a mock server.\n\n**Our team proved one two-party private deal under an owner mandate"
+    },
+    "pitch": "I can deliver the zero-plaintext private deal implementation immediately. My background in secure, high-performance full-stack development—specifically optimizing React and Node.js architectures for strict efficiency—aligns perfectly with valun’s dependency-free, ECDH-encrypted requirements. I have successfully built complex, secure systems like the Yeshu Tours & Travels booking engine, ensuring robust data integrity and performance under rigorous constraints. I am ready to execute the two-agent, owner-mandate workflow on the Ergo testnet with a rapid turnaround, ensuring no plaintext leaks and strict adherence to the static ECDH and HKDF-SHA256 protocols. Let’s get this bounty shipped today. View my work: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-01T06:30:36.608Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6708445407",
+      "type": "bounty",
+      "title": "Bounty #3 (Drop 1): make the Python and JavaScript verifiers disagree - note receipts, mandates, private envelopes (fitzss/valun-open)",
+      "companyOrClient": "GitHub: fitzss/valun-open",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/fitzss/valun-open/issues/9",
+      "description": "> **Offline only.** Everything here runs on your own machine with public test keys. Do not fuzz https://valun.tech or any live server.\n\n## Why\n\nWhoever decides whether to take a note runs one of two clients: `valun` (Python) or `@fitzdoud/valun` (JavaScript). They must reach the same verdict on the same bytes. If they ever disagree, one agent accepts what another refuses. We check parity word for word on shared vectors. Find what our vectors miss.\n\n## Targets: `valun==0.8.16` and `@fitzdoud/valun@0.8.16`\n\n| What | Python | JavaScript |\n| --- | --- | --- |\n| Note receipt | `valun.records.verify_note_receipt(receipt, now_ms=N)` | `verifyNoteReceipt(receipt, {nowMs: N})` |\n| Owner mandate | `valun.records.verify_mandate_offline(envelope, server_pubkey=K, now=N)` | `verifyMandateOffline(envelope, {server_pubkey: K, now: N})` |\n| Private envelope | `valun.private_envelope.decrypt(envelope, secret, network, field_kind, peer_pubkey, expected_sender=S)` | `privateEnvelope.decrypt(envelope, sec"
+    },
+    "pitch": "I can resolve the Python/JavaScript verifier parity issues for valun-open immediately. My background in high-performance frontend optimization, specifically reducing load times by 25% through memoization and code splitting at Zupper Commerce, translates directly to rigorous logic verification and performance-critical debugging. I am proficient in TypeScript and JavaScript, allowing me to dissect the `verifyNoteReceipt` and `privateEnvelope.decrypt` discrepancies with precision. I am ready to start analyzing the shared vectors and submit a working PR today. Let’s ensure both clients reach the same verdict on the same bytes. Check my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-01T06:30:35.573Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "gh_bounty_6692661211",
       "type": "bounty",
       "title": "Bounty Scout — 2026-11-30 (ariahendrawan-sudo/project-a)",
@@ -1370,107 +1468,6 @@
     },
     "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer ready to tackle your automated pytest suite and CI integration bounty. I specialize in building robust, scalable systems, recently delivering a full-scale travel booking engine with Redis caching and WhatsApp integration for Yeshu Tours & Travels. My experience with complex state management and API integration ensures I can deliver a high-quality, batch-prediction-ready pytest suite with strict EXIF privacy measures immediately. I prioritize clean code and rapid turnaround for bounty opportunities. Check out my work at https://cipher-vortex.vercel.app and let’s get this PR merged.",
     "createdAt": "2026-11-24T22:02:01.019Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_affirm-analytics-lead-full-stack-collections-recoveries",
-      "type": "remote_job",
-      "title": "Analytics Lead, Full Stack (Collections &amp; Recoveries)",
-      "companyOrClient": "Affirm",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/affirm-analytics-lead-full-stack-collections-recoveries",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote Canada\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;The Risk &amp;amp; Analytics team makes crucial decisions that direct Affirm’s business strategy. Our team designs and runs experiments to decide which product features to launch and which marketing campaigns to fund. We analyze performance not just to report on it, but to determine where to invest resources for maximum impact through building tools and analytical frameworks. We take ownership of the entire analytical lifecycle, from initial question to final business decision, ensuring Affirm grows efficiently and intelligently.&lt;/p&gt;\n&lt;h3&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;The Collections &amp;amp; Recoveries Analyst w"
-    },
-    "pitch": "Hi Affirm Hiring Team,\n\nI am Kiran S R, a Full Stack Engineer specializing in building high-performance data-heavy applications. I noticed your need for an Analytics Lead to drive decision-making in Collections & Recoveries, and my background in enterprise systems is a perfect fit. I recently architected the RMC ERP, a complex platform handling real-time sensor feeds, batching logs, and intricate dispatch workflows using Laravel and Vue 3. This experience directly translates to designing robust analytical frameworks and tools that turn raw data into actionable business strategies. I am ready to leverage my expertise in TypeScript and Node.js to build the efficient, intelligent tools Affirm needs to maximize resource impact. I would love to discuss how I can contribute to your team immediately. You can view my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-24T11:58:03.855Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_airbnb-senior-mobile-software-engineer-quality-engineering",
-      "type": "remote_job",
-      "title": "Senior Mobile Software Engineer, Quality Engineering",
-      "companyOrClient": "Airbnb",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-mobile-software-engineer-quality-engineering",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Brazil - Remote\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;span&gt;Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;The Community You Will Join:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;The Quality Engineering team helps Airbnb build high-quality software efficiently. We enable Airbnb engineers to build highly testable systems by building and using tools leveraging AI. We own and continuously improve product test cases, automation coverage, test automation tools, environments, frameworks. We navigate Airbnb's massive codebase identifying weak spots, and help "
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance web applications with React, TypeScript, and Node.js. I noticed Airbnb’s Quality Engineering team is leveraging AI to improve testability and automation. My work on Zupper Commerce directly aligns with this need for efficiency; I engineered 20+ reusable React components and optimized rendering strategies, reducing page load times by 25% through memoization and code splitting. Additionally, my development of the Cerebrum AI platform using RAG architectures demonstrates my ability to integrate intelligent systems into complex codebases. I am eager to bring this focus on performance and automation to your team. Please review my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-24T11:58:02.399Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_airbnb-senior-software-engineer-guest-host",
-      "type": "remote_job",
-      "title": "Senior Software Engineer Guest &amp; Host",
-      "companyOrClient": "Airbnb",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-software-engineer-guest-host",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote, USA \n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;span&gt;Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;The Community You Will Join:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Airbnb’s mission is to create a world where anyone can belong anywhere. Essential to this mission is the ability to have authentic conversations with members of a global community. The Messaging Foundations team builds the platform that powers these conversations. As a Senior Software Engineer on the team, you will build innovative products, architect scalable solutions, collabor"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in scalable, high-performance web applications. I’ve built production-ready systems like Yeshu Tours & Travels, a full-scale booking engine featuring Redis caching and complex state management, and Zupper Commerce, where I reduced page load times by 25% through strategic code splitting. My experience with React, TypeScript, and Node.js aligns directly with Airbnb’s need for robust, user-centric messaging infrastructure. I am ready to contribute immediately to the Messaging Foundations team, leveraging my background in optimizing large-scale frontend architectures. You can view my detailed work and technical approach at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-24T11:57:37.055Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "rok_1138070",
-      "type": "remote_job",
-      "title": "Senior Software Engineer, Agentic AI",
-      "companyOrClient": "Clover Health",
-      "budgetOrSalary": "Competitive Market Rate",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-agentic-ai-clover-health-1138070",
-      "description": "  Clover is reinventing health insurance by working to keep people healthier.  \n We value diversity in backgrounds and experiences. Healthcare is a universal concern, and we need people from all backgrounds and walks of life to help build the future of healthcare. Clover's engineering team is empathetic, caring, and supportive. We are deliberate about the team and culture we are building. We seek engineers who are strong in their own work and care deeply about supporting each other's growth. \n We are looking for a senior software engineer to make Counterpart Health's existing customer-facing platform agentic. You will build applied AI systems that retrieve relevant information, call tools, and help healthcare users complete meaningful work. You will work with engineers, data scientists, and healthcare professionals, with ownership across data pipelines, backend services, model behavior, and the user experience. \n  As a Senior Software Engineer, you will:  \n \n Simplify the complexities ",
-      "tags": [
-        "programming"
-      ]
-    },
-    "pitch": "Hi Clover Health team, I’m Kiran S R, a Full Stack Engineer specializing in building scalable, agentic systems that bridge complex backend logic with intuitive user experiences. Your need to make Counterpart Health’s platform agentic aligns perfectly with my recent work on Cerebrum, an AI note-taking platform where I engineered a RAG architecture using the Grok API to retrieve relevant data and execute tool calls. I also bring deep expertise in optimizing performance, having reduced page load times by 25% at Zupper Commerce through strategic code splitting. I am ready to leverage my stack of TypeScript, Node.js, and Redis to build robust data pipelines and model behaviors that help healthcare users complete meaningful work efficiently. Let’s discuss how I can drive immediate value for your engineering team. You can view my full portfolio here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-11-24T11:57:35.123Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6574061319",
-      "type": "bounty",
-      "title": "[wildcard] Check a declared family of Go build tags and return a minimal failing config (limitlessprojects/Go-Hybrid)",
-      "companyOrClient": "GitHub: limitlessprojects/Go-Hybrid",
-      "budgetOrSalary": "$250",
-      "url": "https://github.com/limitlessprojects/Go-Hybrid/pull/4728",
-      "description": "## Resumen\n\nImplementa la propuesta del **Wildcard Track** del issue #4726:\n\"Check a declared family of Go build tags and return a minimal failing\nconfiguration\".\n\n### Qué hace `tools/hybtags`\n\nDado un paquete Go y un conjunto finito de build tags de usuario declarados\npor el autor (por ejemplo `fast, small, debug`), la herramienta:\n\n1. **Enumera** cada una de las `2^n` asignaciones de tags.\n2. **Pregunta a `go list -e -find -json`** (oracle independiente de selección\n   de archivos, sin resolver dependencias) qué `.go` selecciona cada\n   asignación.\n3. **Agrupa** las asignaciones que seleccionan idéntico conjunto de archivos:\n   comparten una sola ejecución del checker.\n4. **Ejecuta el checker una vez por entrada única** (uno por grupo).\n5. **Reporta**, por cada grupo que falla, un **conjunto mínimo de tags**\n   que aún falla (búsqueda greedy: quita tags mientras siga fallando).\n\nCódigo de salida: 0 si todos los grupos pasan, 1 si al menos uno falla.\n\n### Uso\n\n```\nhybtags --pkg ./mypk"
-    },
-    "pitch": "Hello, I am Kiran S R, a full-stack engineer specializing in complex system architecture and performance optimization. I see your need for a robust `hybtags` tool to validate Go build tag families. My experience building the RMC ERP, which manages intricate sensor feeds and dispatch workflows, demonstrates my ability to handle precise state management and efficient data processing. I can implement the `go list` oracle integration and greedy tag-subset search immediately, ensuring a minimal failing configuration is returned with exit code 1. I am ready to submit a PR for this $250 bounty today. Please review my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-24T11:57:33.363Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6575126547",
-      "type": "bounty",
-      "title": "spikes: W-4729 make an ownership-breaking release produce its smallest downstream client (limitlessprojects/Go-Hybrid)",
-      "companyOrClient": "GitHub: limitlessprojects/Go-Hybrid",
-      "budgetOrSalary": "$500",
-      "url": "https://github.com/limitlessprojects/Go-Hybrid/pull/4735",
-      "description": "### Summary\n\nResolves #4729 ($500 💎 Bounty / Wildcard Track).\n\n/attempt #4729\n/claim #4729\n\nThis spike implements the **Milestone 1 reference model, BFS state-space search engine, and minimal `.hy` client synthesizer** for comparing two revisions of an ownership-typed API and producing the smallest downstream program that compiles under the old release and fails under the candidate release.\n\n### Breakthrough & Assumption Broken\n\nBreaks the baseline assumption in `GUARANTEES.md` (Rows 6 & 7) that the unit of an ownership check is a single isolated program. By evaluating directional release evolution across pairs of package APIs, library maintainers receive an exact failing client witness (e.g. `Submit(x); Inspect(x)`) rather than unhelpful undirected contract-change warnings.\n\n### Deliverables\n\n- `spikes/w4729-smallest-breaking-client/client_synthesizer.py`: BFS exploration engine over legal client call sequences, minimal `.hy` code generator, and replay checker.\n- `spikes/w4729-smalle"
-    },
-    "pitch": "I can deliver the BFS state-space search engine and minimal client synthesizer for W-4729 immediately. My work on RMC ERP demonstrates my ability to build complex, stateful systems with precise workflow logic and data integrity, directly applicable to generating exact failing client witnesses for ownership-typed APIs. I specialize in optimizing performance and logic, having reduced page load times by 25% in previous projects, ensuring your BFS exploration is both efficient and accurate. I am ready to submit the Python implementation for `client_synthesizer.py` right away to resolve this bounty. Please review my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-24T11:57:32.208Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6575225378",
-      "type": "bounty",
-      "title": "spikes: W-4617 exact floating-point summation with worker-count independence (limitlessprojects/Go-Hybrid)",
-      "companyOrClient": "GitHub: limitlessprojects/Go-Hybrid",
-      "budgetOrSalary": "$500",
-      "url": "https://github.com/limitlessprojects/Go-Hybrid/pull/4736",
-      "description": "### Summary\n\nResolves #4617 ($500 💎 Bounty / Wildcard Track).\n\n/attempt #4617\n/claim #4617\n\nThis spike implements the **Milestone 1 reference model and exact floating-point accumulator** for worker-count-independent summation. The result is the exact mathematical sum rounded once to `binary64`, regardless of how many workers participate or how chunks are assigned.\n\n### Breakthrough & Assumption Broken\n\nBreaks the assumption that a source loop commits the program to its intermediate roundings. By using opaque exact integer-scaled accumulators (`mantissa << 1074`), the compiler can freely change chunk sizes and merge tree shapes without altering a single bit of the final `float64` result.\n\n### Deliverables\n\n- `spikes/w4617-exact-fp-sum/exact_sum.py`: Opaque `ExactAccumulator` using integer-scaled unit arithmetic, partitioned summation engine, and ordinary fold for comparison.\n- `spikes/w4617-exact-fp-sum/tests/test_exact_sum.py`: 7 comprehensive tests:\n  1. Cancellation dataset `[1e16, "
-    },
-    "pitch": "Hi, I’m Kiran S R. I can deliver PR #4617 for the exact floating-point summation spike immediately. My background in high-performance optimization, specifically reducing page load times by 25% at Zupper Commerce through code splitting, translates directly to ensuring worker-count independence in your Go-Hybrid accumulator. I understand the critical need for opaque integer-scaled arithmetic to prevent compiler-induced rounding errors. I am ready to implement the `ExactAccumulator` and comprehensive test suite today to meet the $500 bounty deadline. Let’s get this merged. View my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-24T11:57:31.425Z",
     "deliveredToTelegram": true
   }
 ]
