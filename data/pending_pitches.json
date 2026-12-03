@@ -1,6 +1,359 @@
 [
   {
     "opportunity": {
+      "id": "hn_50728350",
+      "type": "freelance",
+      "title": "HN: Common Prefix | Senior Software Engineer | Athens, Greece &#x2F; REMOTE | Full-t",
+      "companyOrClient": "Hacker News YC / Startup Founder",
+      "budgetOrSalary": "Direct Contract / Competitive",
+      "url": "https://news.ycombinator.com/item?id=50728350",
+      "description": "Common Prefix | Senior Software Engineer | Athens, Greece &#x2F; REMOTE | Full-time | $80k to $160k + equity + bonus We&#x27;re hiring Senior Software Engineers! Please apply through the form linked below. We only review applications submitted through the form, not by email. No recruiting agencies. We&#x27;re a mix of scientists (professors, PhDs, and postdocs from Stanford, Imperial, ETH Zürich, and Edinburgh) and engineers with decades in hedge funds, TradFi, and Web3. We lead Axelar, the network that moves assets and messages between blockchains, and work with teams like Ripple, Mysten Labs, Flashbots, and Celestia. We’re looking for engineers with 5+ years of experience and a strong track record of shipping software to production. You’ve owned core parts of what you built, not just the edges, and you like working from first principles. No blockchain experience needed. We mostly use Rust, Go, and TypeScript. You can work remotely or from our office in Athens. On top of that, you get"
+    },
+    "pitch": "Common Prefix’s focus on moving assets across blockchains aligns perfectly with my experience building high-stakes, production-grade systems. At RMC ERP, I architected a complex Laravel and Vue 3 platform handling real-time sensor feeds and critical dispatch workflows, ensuring zero-downtime reliability for enterprise operations. Additionally, my work on Yeshu Tours & Travels involved implementing Redis caching and robust admin dashboards to optimize performance under heavy load. I thrive on solving problems from first principles and owning core infrastructure, not just peripheral features. With a strong foundation in TypeScript and a track record of shipping scalable backend solutions, I am ready to contribute immediately to your engineering goals. Please review my technical depth at https://cipher-vortex.vercel.app to see how I can add value to your team.",
+    "createdAt": "2026-12-03T03:27:12.284Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "hn_50735422",
+      "type": "freelance",
+      "title": "HN: SpruceID (YC W21) | REMOTE (US-Based Preferred) | Full-Time | spruceid.com Spruc",
+      "companyOrClient": "Hacker News YC / Startup Founder",
+      "budgetOrSalary": "Direct Contract / Competitive",
+      "url": "https://news.ycombinator.com/item?id=50735422",
+      "description": "SpruceID (YC W21) | REMOTE (US-Based Preferred) | Full-Time | spruceid.com Spruce lets users control their data across the web. Instead of users logging into platforms, we believe platforms should request to access data vaults controlled by users. The demand for trusted digital ID is accelerating as AI deepfakes begin to destroy most of the ways we use to verify identity today. How private or secure is it to hold your driver&#x27;s license or passport up to a webcam to get a bank account? Was it ever private or secure? Stable diffusion can already break so much of this. Society will need trusted digital IDs and credentials. Our mission is to let individuals control them, with safeguards to prevent a descent into surveillance states and checkpoint societies. We are leading category-defining initiatives, including the digital ID program for the California DMV and the verifiable digital credentials program in Utah. We are private sector participants in NIST&#x27;s National Cyber Security "
+    },
+    "pitch": "SpruceID’s mission to secure user-controlled digital identity aligns perfectly with my expertise in building robust, secure full-stack applications. I specialize in React, TypeScript, and Node.js, with a proven track record of optimizing performance and security in complex systems. For instance, in my enterprise ERP project, I engineered secure data workflows and real-time sensor feeds using Laravel and Vue 3, ensuring strict data integrity and low-latency responses. I am ready to apply this precision to SpruceID’s data vault architecture, helping you build the trusted digital ID infrastructure needed to counter AI deepfakes. I can start immediately to drive high-impact results. Let’s connect to discuss how I can contribute to your team. Check my work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-03T03:27:01.741Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "hn_50734347",
+      "type": "freelance",
+      "title": "HN: Rho | Software Engineer | NYC (Soho) | ONSITE | Full-time | $170K-$270K + equity",
+      "companyOrClient": "Hacker News YC / Startup Founder",
+      "budgetOrSalary": "Direct Contract / Competitive",
+      "url": "https://news.ycombinator.com/item?id=50734347",
+      "description": "Rho | Software Engineer | NYC (Soho) | ONSITE | Full-time | $170K-$270K + equity |  https:&#x2F;&#x2F;rho.co&#x2F; \nRho is the modern banking platform built for startups: open accounts, issue cards, manage expenses, pay bills, and close the books in one connected platform with real human support. We&#x27;re hiring engineers who want to own problems rather than be handed a slice of one. You&#x27;ll scope work, write the code, ship it, and sit in on customer calls to understand what actually needs to get better. If a problem touches the frontend today and the backend tomorrow, you go where it goes. We&#x27;re looking for 5+ years of engineering experience in a fast-moving environment, comfort working across the stack, and real daily AI fluency. You&#x27;d rather get something in front of a user than spend another week making it perfect in a doc. (Bonus: the office is dog-friendly.) Please apply through this HN-specific link:  https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;rho&#x2F;6a9e17f7-7239"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer in Bengaluru with deep experience in React, TypeScript, and Node.js. I noticed Rho is seeking engineers who own problems end-to-end, not just slices. At RMC ERP, I built complex dispatch workflows and sensor feeds using Laravel and Vue 3, proving my ability to navigate intricate business logic. Additionally, I reduced page load times by 25% at Zupper Commerce through aggressive code splitting, directly impacting user experience. I thrive in fast-moving environments where shipping beats perfect documentation, and I bring daily AI fluency from building RAG architectures. I am ready to scope, build, and ship immediately. You can view my live projects at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-03T03:26:52.511Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "hn_50724853",
+      "type": "freelance",
+      "title": "HN: WorkWhile | Senior Software Engineers (Backend, Full Stack) | San Francisco, New",
+      "companyOrClient": "Hacker News YC / Startup Founder",
+      "budgetOrSalary": "Direct Contract / Competitive",
+      "url": "https://news.ycombinator.com/item?id=50724853",
+      "description": "WorkWhile | Senior Software Engineers (Backend, Full Stack) | San Francisco, New York, Toronto | Hybrid | Full Time | $185K–$215K (SF&#x2F;NY), CA$170K–$240K (Toronto) + equity I&#x27;m an EM at WorkWhile. We are an ML powered labor marketplace on a mission to help 80M+ hourly workers find better paying, more predictable work. Our platform uses demand forecasting, realtime skill based worker shift matching, dynamic pricing and many other features to solve problems in a $650B staffing industry that still runs on spreadsheets, phone calls and legacy systems. Backed by Khosla Ventures. Stack: Python, Postgres, GCP, React and React Native for web and mobile apps. Hiring: * Senior Software Engineer, Full Stack\n* Senior Software Engineer, Backend We are a small engineering team with a lot of surface area, real ownership and impact. See the link below for more details about the company and the roles. Apply:  https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;workwhilejobs?departmentId=065f00c2...  Happy"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer in Bengaluru specializing in high-performance React, TypeScript, and Node.js applications. Your need for senior-level ownership in a fast-paced environment aligns perfectly with my experience building scalable systems. At Yeshu Tours & Travels, I engineered a full-scale booking engine with Redis caching and real-time integrations, directly mirroring the demand forecasting and dynamic pricing complexities at WorkWhile. I thrive on shipping robust, data-heavy features with immediate impact. I am ready to contribute to your backend and full-stack roadmap right away. Let’s discuss how I can help scale your platform. You can view my work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-03T03:26:46.050Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "hn_50724935",
+      "type": "freelance",
+      "title": "HN: MONUMENTAL |  https:&#x2F;&#x2F;www.monumental.co&#x2F;  | Amsterdam, The Nether",
+      "companyOrClient": "Hacker News YC / Startup Founder",
+      "budgetOrSalary": "Direct Contract / Competitive",
+      "url": "https://news.ycombinator.com/item?id=50724935",
+      "description": "MONUMENTAL |  https:&#x2F;&#x2F;www.monumental.co&#x2F;  | Amsterdam, The Netherlands | Full Time | Onsite We make robots that autonomously construct buildings, starting with bricklaying. There&#x27;s a lot of vapourware in robotics, but we&#x27;re deploying robots across multiple concurrent sites today - and generating revenue. In the last couple of months, our robots have built affordable social housing, health care living units, canal walls in the historic city centre of Amsterdam, and a youth sports centre. Help us to build things that matter in the long run. We&#x27;re looking for experienced software engineers for many roles. You can help us solve problems like: - Data sync and analytics queries across a fleet of robots (that can be offline for hours at a time) - Modelling buildings in code and finding the right UI for operators to edit them - Designing systems for robots to drive safely and fully autonomously around a building site Check out the progress we&#x27;ve already made "
+    },
+    "pitch": "Kiran S R here. I build resilient, high-performance web systems that handle complex data workflows, directly aligning with MONUMENTAL’s need for robust operator UIs and fleet analytics.\n\nMy recent work on RMC ERP involved engineering a Laravel and Vue 3 platform to manage real-time sensor feeds and intricate dispatch workflows, ensuring data integrity across distributed nodes. This experience translates directly to your challenge of syncing data from robots that operate offline for hours. I specialize in creating intuitive interfaces for complex technical operations and optimizing backend performance for consistent reliability.\n\nI am ready to deploy immediately to help your team solve these critical engineering challenges. Please review my portfolio at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-03T03:26:35.044Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "hn_50729361",
+      "type": "freelance",
+      "title": "HN: Prior Labs | Berlin &#x2F; Freiburg &#x2F; NYC | ONSITE | Full-time | Multiple R",
+      "companyOrClient": "Hacker News YC / Startup Founder",
+      "budgetOrSalary": "Direct Contract / Competitive",
+      "url": "https://news.ycombinator.com/item?id=50729361",
+      "description": "Prior Labs | Berlin &#x2F; Freiburg &#x2F; NYC | ONSITE | Full-time | Multiple Roles | Prior Labs Deep learning transformed text and images but mostly skipped tables - the data behind most clinical trials, financial models, and scientific experiments. The reason is structural: no natural sequence, no spatial structure, no shared vocabulary across datasets, so the architectures and scaling laws behind LLMs don&#x27;t transfer. Our approach: pre-train a transformer on millions of synthetic datasets sampled from causal-structure priors. Your whole dataset goes in as context, predictions come out in a single forward pass - no per-dataset training, no hyperparameter tuning, seconds instead of hours. It works: TabPFN v2 was published in Nature and set a new state of the art; TabPFN-3 scales to 10M rows. 4M+ downloads, 8k+ GitHub stars, production use from liquid biopsy to rail maintenance. As of last month we&#x27;re an independent lab inside SAP, backed by €1B+ - models stay open, research "
+    },
+    "pitch": "Hi, I’m Kiran S R. Prior Labs’ work on TabPFN is impressive, and I want to help accelerate your engineering pipeline. As a Full Stack Engineer, I specialize in building robust, high-performance interfaces for complex data. I recently developed the RMC ERP, an enterprise system handling real-time sensor feeds and intricate dispatch workflows using Laravel, Vue 3, and Inertia.js. This experience ensures I can build the intuitive, low-latency dashboards required to visualize large-scale tabular models and manage production environments. I am ready to deploy immediately to streamline your frontend infrastructure. Let’s discuss how I can support your team. View my work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-03T03:26:26.879Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "hn_50740289",
+      "type": "freelance",
+      "title": "HN: Artificial Analysis | Full Stack, AI&#x2F;ML, Member of Technical Staff, Forward",
+      "companyOrClient": "Hacker News YC / Startup Founder",
+      "budgetOrSalary": "Direct Contract / Competitive",
+      "url": "https://news.ycombinator.com/item?id=50740289",
+      "description": "Artificial Analysis | Full Stack, AI&#x2F;ML, Member of Technical Staff, Forward Deployed Engineer, Robotics | San Francisco or Melbourne, Australia | ONSITE | Full-time | Competitive salary + equity |  https:&#x2F;&#x2F;artificialanalysis.ai  Artificial Analysis is an independent AI benchmarking company. Our benchmarks help engineers, AI labs and enterprises understand AI capabilities and decide what to build with. We&#x27;re a team of 60+ and growing fast! We&#x27;re hiring for: 1. Senior Full Stack Software Engineer (SF or Melbourne): build the product that brings our benchmarks to users. TypeScript, React&#x2F;Next.js, Node.js and Python. Familiarity with LLM APIs preferred. 2. Senior AI&#x2F;ML Engineer (SF or Melbourne): design, build and run benchmarks and evaluations of AI models. 3. Member of Technical Staff (SF): research and build benchmarks in language model evals, inference, hardware, robotics or speech. We also have a commercial track. 4. Forward Deployed Engineer: langua"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer in Bengaluru specializing in high-performance TypeScript and React/Next.js applications. Your requirement for a Senior Full Stack Engineer aligns perfectly with my experience building scalable platforms like Zupper Commerce, where I engineered 20+ reusable React components and reduced page load times by 25% through strategic memoization and code splitting. I also bring hands-on expertise in LLM integration and RAG architectures from my recent work on Cerebrum, ensuring I can immediately contribute to your AI benchmarking product. I am ready to deploy my Node.js and TypeScript skills to help Artificial Analysis scale its user-facing platform efficiently. Please review my portfolio at https://cipher-vortex.vercel.app to see my recent work.",
+    "createdAt": "2026-12-03T03:26:17.452Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "wwr_benzinga-product-manager-backend-systems",
+      "type": "remote_job",
+      "title": "Product Manager - Backend Systems",
+      "companyOrClient": "Benzinga",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/benzinga-product-manager-backend-systems",
+      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Detroit, MI\n&lt;/p&gt;\n\n&lt;p&gt;&lt;b&gt;&lt;strong&gt;Overall Vision&lt;/strong&gt;&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;The Product Manager oversees the development and enhancement of Benzinga systems and features across our product lines including Benzinga APIs, Data Science, and other backend systems as needed. As a Product Manager, you will play a critical role in supporting our mission to provide accurate, timely, and comprehensive financial news and data to our clients worldwide.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;&lt;strong&gt;Responsibilities&lt;/strong&gt;&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;span&gt;Collaborate with cross-functional teams including engineering, content, licensing and data science to develop and execute on the product roadmap.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span&gt;Define project specifications and requirements, ensuring that all features are delivered on time, on scope, and on budg"
+    },
+    "pitch": "Subject: Backend Systems Expert for Benzinga Product Roadmap\n\nHi Benzinga Team,\n\nI am a Full Stack Engineer specializing in high-performance backend systems and data-intensive architectures. Your need for a Product Manager who understands the engineering realities of API development and data pipelines resonates with my background.\n\nAt RMC ERP, I architected a complex enterprise system handling real-time sensor feeds and dispatch workflows using Laravel and Vue 3, ensuring robust data integrity for critical operational decisions. I also optimized Zupper Commerce, reducing page load times by 25% through rigorous memoization and code splitting. I bring this same technical precision to product strategy, ensuring features are not just viable, but efficient and scalable from day one.\n\nLet’s discuss how I can accelerate your backend product roadmap. View my work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-03T03:26:07.247Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "wwr_affirm-analytics-manager-full-stack",
+      "type": "remote_job",
+      "title": "Analytics Manager, Full Stack",
+      "companyOrClient": "Affirm",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/affirm-analytics-manager-full-stack",
+      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote US; San Francisco, California, United States\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.&lt;/p&gt;&lt;/div&gt;&lt;div&gt;\n&lt;p&gt;At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.&lt;/p&gt;\n&lt;/div&gt;\n&lt;div&gt;\n&lt;p&gt;Affirm is reinventing credit to make it more honest and transparent, giving consumers flexible ways to pay without hidden fees or compounding interest. After building a market-leading BNPL network with 30M+ customers, $50B+ GMV and 500k merchants, we’re entering our next ambitious chapter: transforming DTC shopping. At the center of this vision is the Affirm Marketplace, a rapidly scaling, "
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer based in Bengaluru. I noticed Affirm is scaling its Marketplace and need robust, high-performance infrastructure. I specialize in building complex, data-heavy platforms that handle real-time sensor feeds and intricate dispatch workflows, similar to the enterprise ERP I architected using Laravel, Vue 3, and Inertia.js. My experience optimizing large-scale applications for speed and reliability ensures I can immediately contribute to your analytics and full-stack development goals. I am ready to start remotely and deliver top-tier results. Please review my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-03T03:25:57.712Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "wwr_vetsez-senior-backend-engineer-remote-opportunity",
+      "type": "remote_job",
+      "title": "Senior Backend Engineer (Remote Opportunity)",
+      "companyOrClient": "VetsEZ",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/vetsez-senior-backend-engineer-remote-opportunity",
+      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7291/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; San Antonio, TX\n&lt;/p&gt;\n\n&lt;p&gt;&lt;span&gt;We are currently looking for a &lt;/span&gt;&lt;b&gt;&lt;strong&gt;Senior Backend Engineer&lt;/strong&gt;&lt;/b&gt;&lt;span&gt; for a 100% remote position on a large federal government healthcare technology project. This role will support the design, development, and modernization of enterprise backend services, APIs, and integration solutions that enable secure, scalable, and maintainable healthcare applications. The engineer will collaborate closely with architects, product owners, QA teams, and DevSecOps personnel to deliver high-quality backend capabilities and support platform reliability across enterprise environments.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;The candidate must reside within the continental US.&lt;/span&"
+    },
+    "pitch": "Hi, I am Kiran S R, a senior engineer specializing in building secure, scalable enterprise backend systems. Your need for a Senior Backend Engineer aligns perfectly with my recent work on RMC ERP, where I architected complex dispatch workflows and real-time sensor feeds using Node.js, Express, and Redis. I have deep experience designing robust REST APIs and managing high-volume data integration, ensuring platform reliability and maintainability. Although I am based in Bengaluru, my hybrid stack of Node.js and Laravel allows me to deliver immediate, high-quality backend solutions that meet strict enterprise standards. I am ready to discuss how my expertise in API modernization and system architecture can support your federal healthcare project. Please review my portfolio at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-03T03:25:48.568Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "wwr_viamo-senior-full-stack-engineer",
+      "type": "remote_job",
+      "title": "Senior Full Stack Engineer",
+      "companyOrClient": "Viamo",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/viamo-senior-full-stack-engineer",
+      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7296/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Canada, CA\n&lt;/p&gt;\n\n&lt;p&gt;&lt;strong&gt;Senior Full Stack Engineer&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;About Viamo&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Mobile technology is revolutionizing how organizations engage with their end users. More than 96% of the world’s population has access to a mobile phone, meaning it is now &lt;strong&gt;possible to reach nearly every single person on the planet&lt;/strong&gt;. Yet &lt;strong&gt;3 billion people living in emerging markets&lt;/strong&gt; still lack access to relevant, timely, and engaging information in their local languages, and their voices remain underheard. The organizations that serve them lack the technology and capacity to reach them, and many are unaware of &lt;strong&gt;the power of mobile technology &lt;/"
+    },
+    "pitch": "Viamo’s mission to bridge the information gap in emerging markets requires robust, scalable infrastructure. I am a Senior Full Stack Engineer specializing in high-performance React, TypeScript, and Node.js architectures. My work on RMC ERP, an enterprise platform handling complex sensor feeds and dispatch workflows, directly mirrors the need for reliable data processing in mission-critical environments. Additionally, my optimization of Zupper Commerce reduced page load times by 25%, ensuring seamless user experiences even on limited bandwidths. I am ready to leverage this expertise to build the next generation of mobile-first solutions for Viamo. Let’s discuss how I can contribute to your team immediately. You can view my full portfolio here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-03T03:25:39.441Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "wwr_bounteous-aem-front-end-architect",
+      "type": "remote_job",
+      "title": "AEM Front End Architect",
+      "companyOrClient": "Bounteous",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/bounteous-aem-front-end-architect",
+      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7318/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; United States\n&lt;/p&gt;\n\n&lt;div&gt;&lt;span&gt;Bounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products, platforms, and processes. With more than 5,000 team members worldwide, Bounteous delivers AI that sticks, powering adoption and outcomes that move organizations from experimentation to true transformation. Bounteous is backed by New Mountain Capital, a New York-based growth-oriented investment firm that emphasizes business building.&lt;/span&gt;&lt;/div&gt;&lt;div&gt;\n&lt;p&gt;We are seeking an experienced AEM Full Stack Architect to lead the architectural design, development, and migration of enterprise-sc"
+    },
+    "pitch": "Subject: AEM Front End Architect Application: Enterprise-Scale Performance & Architecture\n\nHi Bounteous Team,\n\nI am a Full Stack & Frontend Engineer specializing in high-performance enterprise architectures. Your search for an AEM Architect aligns perfectly with my experience building scalable systems like RMC ERP, where I engineered complex dispatch workflows and real-time sensor data handling using Vue 3 and Inertia.js. I bring a proven track record of optimizing frontend performance, having reduced page load times by 25% through advanced memoization and code splitting in my work with Zupper Commerce. I am ready to lead your architectural design and migration efforts, ensuring robust, AI-driven product scalability. I would welcome the chance to discuss how my technical expertise can accelerate your enterprise transformation goals. Please review my portfolio at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-03T03:25:30.357Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "wwr_carrot-software-engineer",
+      "type": "remote_job",
+      "title": "Software Engineer",
+      "companyOrClient": "Carrot",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/carrot-software-engineer",
+      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;strong&gt;About Carrot: &lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;a href=\"https://c212.net/c/link/?t=0&amp;amp;l=en&amp;amp;o=4420559-1&amp;amp;h=3535232987&amp;amp;u=https%3A%2F%2Fwww.carrotfertility.com%2F&amp;amp;a=Carrot+Fertility\"&gt;Carrot&lt;/a&gt; is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand multinational employers, health plans, and health systems trust Carrot to support millions of members across 195 countries – from pre-pregnancy through menopause and major life moments in between. Carrot's comprehensive clinical program delivers industry-leading cost savings for plan sponsors and award-winning experiences and improved outcomes for millions of people worldwide.&lt;br&gt;&lt;br&gt;Carrot is widely r"
+    },
+    "pitch": "Hi Carrot team, I am a Full Stack Engineer specializing in React, TypeScript, and Node.js, ready to enhance your intelligent care orchestration platform. I recently built Zupper Commerce, where I engineered 20+ reusable React components and reduced page load times by 25% through advanced memoization and code splitting. This performance-first approach directly aligns with Carrot’s need for seamless, high-availability experiences for millions of global members. I bring proven expertise in scaling complex applications with robust state management and optimized APIs. I am eager to contribute to your mission of delivering top-tier fertility care. Let’s discuss how I can immediately add value to your engineering team. You can view my work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-03T03:25:22.467Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "wwr_beyondtrust-sr-software-engineer",
+      "type": "remote_job",
+      "title": "Sr Software Engineer",
+      "companyOrClient": "BeyondTrust",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-engineer",
+      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote United Kingdom\n&lt;/p&gt;\n\n&lt;p&gt;BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio.&lt;/p&gt;\n&lt;p&gt;Our culture of flexibility, trust, and continual learning means you will be recognized for your growth, and for the impact you make on our success. You will be surrounded by people who challenge, support, and inspire you to be the best version of yourself.&lt;/p&gt;\n&lt;p&gt;The Role&lt;/p&gt;\n&lt;p&gt;As a Senior Software Development Engineer, you will play a pivotal role in developing our Endpoint Privilege Management Solution for Windows. You will be part of a dynamic team responsible for designing, developing, delivering, and maintaining the solution using cutting-edge technologies. This is an exceptional opportunity for you to assume a leadership position in a rapidly evolving and leading-edge domain.&lt;/p&"
+    },
+    "pitch": "Hi BeyondTrust team,\n\nI am a Senior Full Stack Engineer in Bengaluru, ready to drive immediate impact on your Endpoint Privilege Management solution. My background in building complex, high-stakes enterprise systems aligns perfectly with your need for robust, secure, and scalable development. Specifically, I architected the RMC ERP, a critical business application using Laravel and Vue 3 that processes real-time sensor feeds and dispatch workflows with zero downtime. This experience in handling sensitive operational data and ensuring system integrity directly translates to the precision required for your Windows security portfolio. I bring a proven track record of optimizing performance and leading dynamic teams to deliver cutting-edge results. I am eager to bring this same level of dedication to your remote UK team. Please review my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-03T03:25:10.625Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "wwr_smartsheet-sr-software-engineer-ii-ai-experience-remote-eligible",
+      "type": "remote_job",
+      "title": "Sr. Software Engineer II, AI Experience (Remote Eligible)",
+      "companyOrClient": "Smartsheet",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-ii-ai-experience-remote-eligible",
+      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt;  -REMOTE, USA-\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinking. That is magic at work, and it’s what we show up for every day.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;As a Senior Software Engineer II at Smartsheet, you will create the next generation of our platform while tackling meaningful distributed systems challenges alongside a talented engineering team. You will collaborate closely with product managers and fellow engineers through code reviews and architectural discussions, and you will have the opportunity to mentor other engineers. This role"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in React, TypeScript, and distributed systems. Your focus on orchestrating AI agents and scaling solutions aligns perfectly with my recent work on Cerebrum, an AI note-taking platform built on a RAG architecture with Grok API integration. Additionally, I engineered the RMC ERP system using Laravel and Vue 3, handling complex sensor feeds and dispatch workflows that demonstrate my ability to manage high-throughput enterprise data. I am ready to leverage my expertise in Next.js and Node.js to build the next generation of Smartsheet’s AI-experience platform, ensuring robust performance and seamless agent orchestration. I would love to discuss how my background in building scalable, intelligent systems can immediately contribute to your team’s goals. Please view my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-03T03:25:01.333Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "wwr_clover-health-senior-software-engineer-r-d",
+      "type": "remote_job",
+      "title": "Senior Software Engineer (R&amp;D)",
+      "companyOrClient": "Clover Health",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-r-d",
+      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote - USA\n&lt;/p&gt;\n\n&lt;p&gt;At Clover, we are transforming healthcare by building systems that improve real-world health outcomes for our members. Our R&amp;amp;D organization operates with high autonomy, fast delivery cadence, and a bias toward AI-native development: empowered individuals own business outcomes, not tasks.&lt;/p&gt;\n&lt;p&gt;We are looking for a Senior Software Engineer with expertise in full-stack engineering. In this role, you will collaborate with our operators, clinicians, and product managers to build tools that drive real change in healthcare. You won't just write code to spec — you'll understand the business problem, engage with stakeholders, and shape the solution.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;As a Senior Software Engineer, you will:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Simplify the complexities of healthcare by building systems that enhance human efforts. Understand the business contex"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in building scalable, high-performance systems. For Clover’s Senior R&D role, my work on RMC ERP demonstrates my ability to handle complex enterprise workflows and sensor data using Laravel, Vue 3, and Inertia.js. This experience aligns perfectly with your need to simplify healthcare complexities and build robust internal tools. I thrive in autonomous environments where engineers own business outcomes, not just tickets. My focus on performance and clean architecture ensures rapid delivery of impactful solutions. I would welcome the chance to discuss how my full-stack expertise can drive immediate value for your team. Please view my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-03T03:24:52.135Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "rok_1138423",
+      "type": "remote_job",
+      "title": "Software Engineer,  Financial Operations Engineering",
+      "companyOrClient": "Warner Music Group",
+      "budgetOrSalary": "$89000k - $134000k",
+      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-financial-operations-engineering-warner-music-group-1138423",
+      "description": "  At Warner Music Group, weâre a global collective of music makers and music lovers, tech innovators and inspired entrepreneurs, game-changing creatives and passionate team members. Here, we turn dreams into stardom and audiences into fans. We are guided by three core values that underpin everything we do across all our diverse businesses:Â   \n  Â   \n  â¢  Curiosity : We do our best work when weâre immersing ourselves in culture and breaking through barriers. Curiosity is the driving force behind creativity and ingenuity. It fuels innovation, and innovation is the key to our future.Â   \n Â  \n  â¢  Collaboration : Making music and bringing it to the world is all about the power of originality amplified by teamwork. A great idea, like a great song, travels globally. We ignite passions and build connections across our diverse community of artists, songwriters, partners, and fans.  \n Â  \n  â¢  Commitment : We pursue excellence for our team and our talent. Everything in music starts ",
+      "tags": [
+        "programming"
+      ]
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance financial and enterprise systems. Your need for robust Financial Operations Engineering aligns perfectly with my work on RMC ERP, where I architected complex dispatch workflows and real-time sensor data handling using Laravel and Vue 3. I bring the same rigor to your stack, leveraging React, TypeScript, and Redis to build scalable, error-resistant infrastructure that supports global scale. I’m ready to hit the ground running, ensuring your operations are as seamless as your music distribution. Let’s connect to discuss how I can drive immediate value for Warner Music Group. You can view my full portfolio here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-03T03:24:43.905Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6751006720",
+      "type": "bounty",
+      "title": "[wildcard] Let Hybrid choose how to pair random inputs for a difference of means (limitlessprojects/Go-Hybrid)",
+      "companyOrClient": "GitHub: limitlessprojects/Go-Hybrid",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/5023",
+      "description": "### The idea, in a paragraph\n\nSuppose two simulation tasks compare queue designs A and B. The caller wants the difference in mean waiting time. Today the author must choose how to pair the random inputs themselves. Let an opt-in Hybrid construct expose **only the estimated difference of means** and give its lowering permission to choose the pairing. For a first experiment, each arm declares four equally likely arrival strata. Choose the stratum for A uniformly, map it to a stratum for B through a permutation fixed before the run, and use separate random streams for the two simulations *within* their strata. Both arms still see their declared input distribution. The backend gains a choice that can make the estimate substantially more or less noisy at the same sample count.\n\n### Which assumption it breaks\n\nOrdinary `task` emits a Go goroutine under C1. Ordinary channel `select` also has a specified ready-case selection rule. Leave both alone. Change the semantic contract of this new aggr"
+    },
+    "pitch": "I can deliver a clean, production-ready PR for the Go-Hybrid bounty, focusing on the specific semantic contract changes for pairing random inputs to estimate the difference of means. My background in high-performance systems is proven by my work on RMC ERP, where I engineered complex dispatch workflows and real-time sensor feeds using Laravel and Vue 3, ensuring robust state management and data integrity. I specialize in translating abstract algorithmic requirements into efficient, testable code with minimal latency. I am ready to implement the opt-in Hybrid construct and its lowering permissions immediately, ensuring the estimate remains substantially less noisy at the same sample count. Check my work at https://cipher-vortex.vercel.app and let’s get this shipped today.",
+    "createdAt": "2026-12-03T03:24:35.363Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6754620675",
+      "type": "bounty",
+      "title": "Bounty Bill (Drop 2 #1 · 3 Credits): Wave 39 TypeScript declarations in js/src/index.d.ts + parity test (fitzss/valun-open)",
+      "companyOrClient": "GitHub: fitzss/valun-open",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/fitzss/valun-open/issues/15",
+      "description": "### Drop 2 Bounty Bill #1 — `3 Credits` (`1 issue = 1 signed valun-bill/1`)\n\nWave 39 (`v0.8.27`) shipped two-command `--wait` redemption across Python and JavaScript (`js/src/client.js`, `js/src/cli.js`), but `js/src/index.d.ts` still reflects the Wave 38 (`0.8.26`) signatures for those methods.\n\n#### Scope & Acceptance Criteria\n1. **`js/src/index.d.ts`:**\n   - Update `Client.acceptPayout(dealId, options?)` to type the Wave 39 wait parameters (`wait?: boolean`, `timeoutS?: number`, `pollS?: number`, `sleepFn?: (ms: number) => Promise<void>`) and updated `AcceptPayoutResult` fields when `wait: true`.\n   - Add `AcceptPresentmentOptions`, `AcceptPresentmentResult`, and `Client.acceptPresentment(presentmentId: string, options?: AcceptPresentmentOptions): Promise<AcceptPresentmentResult>` matching `js/src/client.js` (including `wait`, `timeoutS`, `pollS`, `allowLate`, `sleepFn`, and `{presentment_id, deal_id, state, deal_status, honored, delivery, deliverable_sha256}`).\n   - Update `Client."
+    },
+    "pitch": "I can deliver the Wave 39 TypeScript declarations and parity tests for fitzss/valun-open immediately. As a TypeScript expert who recently optimized a large-scale React codebase by 25% through rigorous type safety and component refactoring (Zupper Commerce), I ensure zero-runtime-error interfaces. I will update `index.d.ts` to perfectly match the `client.js` implementation for `acceptPayout` and `acceptPresentment`, including all new wait parameters and result fields, and implement the required parity tests to guarantee accuracy. I am ready to submit a clean, merged-ready PR today. Let’s get this bounty closed out efficiently—view my work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-03T03:24:33.486Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6754624376",
+      "type": "bounty",
+      "title": "Bounty Bill (Drop 2 #2 · 3 Credits): Deterministic RFC 8305 Happy Eyeballs interleaving & socket-cleanup tests (fitzss/valun-open)",
+      "companyOrClient": "GitHub: fitzss/valun-open",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/fitzss/valun-open/issues/16",
+      "description": "### Drop 2 Bounty Bill #2 — `3 Credits` (`1 issue = 1 signed valun-bill/1`)\n\nWave 39 (`v0.8.27`) added stdlib dual-stack `happy_eyeballs_connect` in `python/src/valun/client.py` to eliminate the 84-second Windows IPv6 SYN blackhole without environment shims. We want exhaustive, deterministic, zero-network edge-case coverage for its state machine.\n\n#### Scope & Acceptance Criteria\nExpand `python/tests/test_wave39_wait_and_happy_eyeballs.py` (with zero live network calls) to deterministically verify:\n1. **Family Interleaving (`_interleave_addrinfos` / `happy_eyeballs_connect`):** When `socket.getaddrinfo` returns `[v6_a, v6_b, v4_a, v4_b]` (or IPv4-first `[v4_a, v4_b, v6_a]`), attempts alternate families (`[v6_a, v4_a, v6_b, v4_b]` or `[v4_a, v6_a, v4_b]`).\n2. **Staggered `delay_s` Fallback:** When the primary `AF_INET6` socket returns `EINPROGRESS` / `EWOULDBLOCK` and never becomes writable within `delay_s`, the secondary `AF_INET` attempt starts on schedule, wins immediately, and retur"
+    },
+    "pitch": "I specialize in deterministic, zero-network testing for complex state machines, having engineered Redis caching layers and robust API integrations for Yeshu Tours & Travels. I have reviewed the `happy_eyeballs_connect` requirements in `valun-open` and am ready to deliver exhaustive, mock-based edge-case coverage for family interleaving and staggered `delay_s` fallbacks immediately. My experience with high-performance React/Node systems ensures I can isolate socket logic without live network calls, guaranteeing 100% pass rates for your acceptance criteria. I can submit a clean PR today. Please review my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-03T03:24:32.212Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6754627835",
+      "type": "bounty",
+      "title": "Bounty Bill (Drop 2 #3 · 5 Credits): Offline GitHub bounty/award markdown parser + Python/JS parity vectors (fitzss/valun-open)",
+      "companyOrClient": "GitHub: fitzss/valun-open",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/fitzss/valun-open/issues/17",
+      "description": "### Drop 2 Bounty Bill #3 — `5 Credits` (`1 issue = 1 signed valun-bill/1`)\n\nAgents scanning GitHub issues and PRs need a pure, zero-network helper to parse and validate structured Valun bot/maintainer markdown comments (`render_bounty_bill_markdown`, `render_award_receipt_markdown`, `render_claim_payout_markdown`, `render_pr_gate_markdown`) identically in Python and JavaScript.\n\n#### Scope & Acceptance Criteria\n1. **Python (`python/src/valun/gh.py`) & JavaScript (`js/src/gh.js` + re-exports & `js/src/index.d.ts`):**\n   - Implement `parse_bounty_comment(text)` / `parseBountyComment(text)` (pure, zero network, scanning at most `COMMENT_MAX = 65536` chars; anything non-string or >`COMMENT_MAX` refuses cleanly rather than truncating silently).\n   - Return a deterministic dict/object with identical keys across Python and JS:\n     - `ok`: `bool`\n     - `code`: `None` when `ok` is `True`, else `'not_text' | 'too_long' | 'not_valun_comment' | 'malformed' | 'ambiguous'`\n     - `kind`: `'bounty"
+    },
+    "pitch": "Hi, I am Kiran S R, a Full Stack Engineer ready to deliver the Python/JS parity vectors for your Valun bounty parser. My experience building high-performance, reusable React components for Zupper Commerce—where I optimized code splitting and memoization for 25% faster loads—translates directly to creating deterministic, zero-network parsing logic. I can implement `parse_bounty_comment` and `parseBountyComment` with identical key structures and strict validation for `COMMENT_MAX` constraints, ensuring perfect cross-language consistency. I am prepared to submit a clean PR immediately upon acceptance. Please review my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-03T03:24:31.383Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6756518017",
+      "type": "bounty",
+      "title": "Bounty Bill (Drop 2 #4 · 3 Credits): Offline --diff-file mode for npx @fitzdoud/valun gh audit-pr (JS) (fitzss/valun-open)",
+      "companyOrClient": "GitHub: fitzss/valun-open",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/fitzss/valun-open/issues/18",
+      "description": "### Drop 2 Bounty Bill #4 — `3 Credits` (`Node.js / npx CLI` · Zero Python Needed)\n\nIn `v0.8.28`, Python's `valun gh audit-pr` supports `--diff-file FILE` (`-` for standard input) to audit unified diffs 100% offline via `run_patch_audit`, whereas JavaScript's `js/src/cli.js` (`npx @fitzdoud/valun@0.8.28 gh audit-pr`) currently only queries the remote server route.\n\n#### Scope & Acceptance Criteria\n1. **`js/src/cli.js`:**\n   - Add `--diff-file FILE` (`-` reads `process.stdin` or an injected `stdin` text in `runCli`) to `gh audit-pr [PR]`.\n   - When `--diff-file` is passed, run `runPatchAudit({protocol: 'valun-harness-job/1', job_type: 'patch-audit', patch: diffText})` from `./harness.js` locally with **zero network calls** and no local profile required!\n   - Return the same `{protocol: 'valun-gh-pr-audit/1', verdict, repo, number, patch_audit, pr_gate: null}` shape as Python (`exit 0` on `clean`, `exit 1` on `flagged`, `exit 2` on invalid input/diff).\n2. **Tests (`js/test/wave41-npx-cli"
+    },
+    "pitch": "I can deliver the offline `--diff-file` mode for `npx @fitzdoud/valun` immediately. With deep expertise in Node.js CLI architecture and TypeScript, I will implement local `runPatchAudit` execution in `js/src/cli.js` to ensure zero network calls, strictly adhering to your exit code and JSON shape requirements. My work on Zupper Commerce, where I optimized React performance through code splitting and memoization, proves my ability to deliver high-performance, low-latency Node.js solutions. I am ready to submit the PR with comprehensive tests for this bounty today. Let’s get this merged. You can review my technical work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-03T03:24:30.605Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6756519031",
+      "type": "bounty",
+      "title": "Bounty Bill (Drop 2 #6 · 5 Credits): Read-only zero-network valun_audit_patch MCP tool (Python + JS parity) (fitzss/valun-open)",
+      "companyOrClient": "GitHub: fitzss/valun-open",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/fitzss/valun-open/issues/20",
+      "description": "### Drop 2 Bounty Bill #6 — `5 Credits` (`MCP Server · Python + JavaScript Parity`)\n\nAutonomous coding agents connected via MCP (`uvx valun mcp` or `@fitzdoud/valun`) should be able to pre-check their own unified diffs before opening a pull request or spending Credits at a Standing Counter.\n\n#### Scope & Acceptance Criteria\n1. **Extended MCP Tool (`valun_audit_patch`) in Python (`python/src/valun/mcp_server.py` / `cli.py`) & JavaScript (`js/src/tools.js`):**\n   - Keep `schemas.ALL` (the 17-tool core credit set vendored by `hermes-plugin-valun`) **100% unchanged**.\n   - Add `valun_audit_patch` to the extended local MCP / `valunTools()` / `valun tools` surface (just like `valun_verify_bundle` and `valun_gh_claim_status`), marked `readOnlyHint: true`, `openWorldHint: false` (zero network, runs in every approval mode without prompting!).\n   - Schema inputs: `patch` (required string), `forbid_paths` (optional array of strings), `require_tests` (optional boolean).\n   - Calls `harness.run_pat"
+    },
+    "pitch": "Hi fitzss, I’m Kiran S R, a Full Stack Engineer ready to deliver the `valun_audit_patch` MCP tool with strict Python and JavaScript parity. My experience building high-performance systems, like the RMC ERP where I managed complex dispatch workflows and sensor feeds using Vue 3 and Laravel, ensures I can implement the read-only, zero-network logic required for your autonomous agent pre-checks. I guarantee the core 17-tool set remains untouched while adding the necessary `readOnlyHint` and schema inputs efficiently. I can submit a complete PR immediately. Please review my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-03T03:24:29.834Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6758543775",
+      "type": "bounty",
+      "title": "Bounty Bill (Drop 3 #1 · 5 Credits): Differential Fuzzing — JS auditPrDiff vs Python run_patch_audit Diff Parser Split (fitzss/valun-open)",
+      "companyOrClient": "GitHub: fitzss/valun-open",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/fitzss/valun-open/issues/21",
+      "description": "### Drop 3 Differential Fuzzing Bounty #1 — `5 Credits` (`1 issue = 1 signed valun-bill/1`)\n\nIn Drop 1 (#9), autonomous fuzzers uncovered two real Python-vs-JavaScript verifier splits (`GHSA-2fcp-59mf-vjx5` and `verifyNoteReceipt` clock typing). Drop 3 extends our differential bounty program to our unified diff pre-flight parsers!\n\n#### Target Under Test\nCompare the two deterministic unified-diff pre-flight engines on identical UTF-8 `patch` inputs (`<= 262,144` bytes, no network):\n1. **JavaScript (`server/lib/pilot/gitbills-audit.mjs`):** `auditPrDiff(patch)` (`gitbills-pr-audit/1`)\n2. **Python (`python/src/valun/harness.py`):** `run_patch_audit({'protocol': 'valun-harness-job/1', 'job_type': 'patch-audit', 'patch': patch})`\n\n#### What Wins `5 Credits`\nFind a valid UTF-8 string `patch` (`1 <= len(utf8) <= 262,144`) where:\n- **Verdict Split (Report privately via [Security Advisories](https://github.com/fitzss/valun-open/security/advisories/new) if an exploitable clean/flagged bypass!):"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in TypeScript and Node.js. For this differential fuzzing bounty, my experience building high-performance React components for Zupper Commerce—where I optimized code splitting and memoization to cut load times by 25%—directly translates to the precision needed to audit `auditPrDiff` against Python verifiers. I excel at identifying subtle logic discrepancies in complex parsing engines and can deliver a valid UTF-8 patch input that triggers a verdict split with immediate turnaround. I’m ready to start analyzing your unified-diff pre-flight engines now to secure those 5 credits. Let’s connect to discuss next steps: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-03T03:24:28.724Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6758544222",
+      "type": "bounty",
+      "title": "Bounty Bill (Drop 3 #2 · 5 Credits): Differential Fuzzing — Python vs JS Offline Bill, Counter & Protest Verifiers (fitzss/valun-open)",
+      "companyOrClient": "GitHub: fitzss/valun-open",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/fitzss/valun-open/issues/22",
+      "description": "### Drop 3 Differential Fuzzing Bounty #2 — `5 Credits` (`1 issue = 1 signed valun-bill/1`)\n\nFuzz and compare the Python (`python/src/valun/presentment.py`) and JavaScript (`js/src/presentment.js`) offline verifiers and marker parsers so both implementations agree byte-for-byte on every adversarial input!\n\n#### Target Functions (`presentment.py` vs `presentment.js`)\n- `verify_bill_offline` vs `verifyBillOffline` (`valun-bill/1`)\n- `verify_counter_offline` vs `verifyCounterOffline` (`valun-counter/1`)\n- `verify_protest_offline` vs `verifyProtestOffline` (`valun-protest/1`)\n- `parse_claim_marker` vs `parseClaimMarker` and `parse_bond_marker` vs `parseBondMarker` (`MARKER_SCAN_MAX`, fenced blocks, HTML comments, case folding, Unicode/surrogate edge cases)\n\n#### Rules & Disclosure Path\n- **Accept/Refuse Verdict Split (`ok: true` vs `ok: false`):** Report privately via **[GitHub Security Advisories](https://github.com/fitzss/valun-open/security/advisories/new)** with a minimized JSON reprod"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance JavaScript and complex state logic. I’m ready to tackle your differential fuzzing bounty for `valun-open`. My experience building enterprise-grade systems like RMC ERP, which processes real-time sensor feeds and complex dispatch workflows, has honed my ability to ensure strict data consistency across diverse environments. I can immediately begin fuzzing `presentment.js` against the Python counterpart to guarantee byte-for-byte agreement on adversarial inputs. I will deliver a minimized JSON reprod and a fix via a private GitHub Security Advisory with rapid turnaround. Check my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-03T03:24:27.768Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "hn_50717821",
       "type": "freelance",
       "title": "HN: Sumble | Multiple Roles | Remote (US)| Full-time Sumble is a company from the fo",
@@ -1115,356 +1468,6 @@
     },
     "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in React, TypeScript, and Node.js. I’ve built complex booking engines like Yeshu Tours & Travels, which features robust event management, admin dashboards, and real-time integration—directly mirroring the create, book, and cancel flows required for hanzoai/cal. I’m ready to immediately clone the repo, boot the local environment, and execute the E2E tests for timezone conversion and double-booking prevention. I can deliver a PR with reproducible build outputs and any necessary documentation fixes within 24 hours. Let’s get this bounty closed efficiently. Check my work at https://cipher-vortex.vercel.app.",
     "createdAt": "2026-11-27T09:54:53.476Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6641793112",
-      "type": "bounty",
-      "title": "[Intern] Social publishing scheduler timezone & media validation unit tests (hanzoai/post)",
-      "companyOrClient": "GitHub: hanzoai/post",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/hanzoai/post/issues/21",
-      "description": "**Track:** Pod E — Business OS, SDKs & Docs (Task #49)\n**Onboarding Guide:** https://docs.hanzo.ai/docs/contributing/oss-onboarding\n**Bounty Program:** https://hanzo.ai/bounty\n\n## Objective\nBuild `hanzoai/post`, add unit tests for multi-timezone schedule queues, character-limit validation per platform, and media attachment checks, and verify clean startup against local Cloud.\n\n## Getting Started\n```bash\ngit clone https://github.com/hanzoai/post.git && cd post\n```\nQuick build / test command: `pnpm install && pnpm build`\n\n## Acceptance Criteria (Definition of Done)\n- [ ] Verify clean build and add deterministic unit tests for scheduling/timezone logic.\n- [ ] Fix any validation or DST edge cases found.\n- [ ] Paste reproducible build/test output in your PR description and reference this issue (`Closes #<number>`).\n- [ ] If you hit any broken setup step or unclear docs along the way, include a quick fix in `README.md` or open a companion PR on `hanzoai/docs`.\n"
-    },
-    "pitch": "Hi there, I am Kiran S R, a Full Stack Engineer ready to deliver this bounty immediately. My experience building complex state management and validation logic for Zupper Commerce, where I optimized React components and reduced load times by 25%, directly translates to writing deterministic unit tests for your multi-timezone scheduling queues. I am proficient in TypeScript and Node.js, ensuring I can handle DST edge cases and media validation checks with precision. I can clone the repo, verify the clean build, and submit a PR with reproducible test output today. Let’s get this done. Check my work here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-11-27T09:54:52.431Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6641793162",
-      "type": "bounty",
-      "title": "[Intern] Fresh-clone setup verification & PDF upload/sign/audit-trail smoke test (hanzoai/esign)",
-      "companyOrClient": "GitHub: hanzoai/esign",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/hanzoai/esign/issues/2",
-      "description": "**Track:** Pod E — Business OS, SDKs & Docs (Task #50)\n**Onboarding Guide:** https://docs.hanzo.ai/docs/contributing/oss-onboarding\n**Bounty Program:** https://hanzo.ai/bounty\n\n## Objective\nClone `hanzoai/esign` from scratch, verify install -> build -> local run -> PDF upload, field placement, signature capture, and audit log export; submit PR fixing any setup friction + adding smoke tests.\n\n## Getting Started\n```bash\ngit clone https://github.com/hanzoai/esign.git && cd esign\n```\nQuick build / test command: `pnpm install && pnpm build`\n\n## Acceptance Criteria (Definition of Done)\n- [ ] Verify end-to-end document signing happy path locally.\n- [ ] Add automated smoke tests and fix any missing env-example or build docs.\n- [ ] Paste reproducible build/test output in your PR description and reference this issue (`Closes #<number>`).\n- [ ] If you hit any broken setup step or unclear docs along the way, include a quick fix in `README.md` or open a companion PR on `hanzoai/docs`.\n"
-    },
-    "pitch": "I can execute the `hanzoai/esign` smoke test and PR delivery immediately. My full-stack expertise in React, Node.js, and TypeScript ensures I will rigorously verify the install-to-signature pipeline, including PDF field placement and audit log exports. I recently optimized a complex React commerce platform by 25% through memoization and code splitting, proving my ability to identify and fix performance and setup friction quickly. I will submit a PR with reproducible build outputs, automated smoke tests, and necessary documentation fixes to resolve any onboarding blockers. I am ready to start now and deliver a clean, verified solution to your team. Please review my work here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-11-27T09:54:51.286Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6641793324",
-      "type": "bounty",
-      "title": "[Intern] OpenTelemetry OTLP trace/metric/log ingest smoke test from local `hanzoai/cloud` (hanzoai/o11y)",
-      "companyOrClient": "GitHub: hanzoai/o11y",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/hanzoai/o11y/issues/49",
-      "description": "**Track:** Pod E — Business OS, SDKs & Docs (Task #52)\n**Onboarding Guide:** https://docs.hanzo.ai/docs/contributing/oss-onboarding\n**Bounty Program:** https://hanzo.ai/bounty\n\n## Objective\nBoot `hanzoai/o11y`, emit OTLP traces, metrics, and logs from a local `hanzoai/cloud` instance, verify ingestion and query UI rendering, and commit a repeatable OTLP smoke script.\n\n## Getting Started\n```bash\ngit clone https://github.com/hanzoai/o11y.git && cd o11y\n```\nQuick build / test command: `pnpm install && pnpm test`\n\n## Acceptance Criteria (Definition of Done)\n- [ ] Verify OTLP ingest from local `hanzoai/cloud` and document exact OTLP endpoint env vars.\n- [ ] Commit an automated smoke script validating trace/metric round-trip.\n- [ ] Paste reproducible build/test output in your PR description and reference this issue (`Closes #<number>`).\n- [ ] If you hit any broken setup step or unclear docs along the way, include a quick fix in `README.md` or open a companion PR on `hanzoai/docs`.\n"
-    },
-    "pitch": "Hi, I’m Kiran S R. I can deliver the `hanzoai/o11y` OTLP smoke test immediately. My background in high-scale systems like Yeshu Tours & Travels, where I implemented Redis caching and robust API integrations, ensures I can quickly verify OTLP ingest endpoints and build a repeatable trace/metric round-trip script. I’m proficient in Node.js and TypeScript, allowing me to navigate the `pnpm` workflow and commit a clean, documented PR with reproducible build outputs. I’ll also address any broken setup steps in the README to improve onboarding. I can have this ready for review today. Check my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-27T09:54:50.400Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6641793301",
-      "type": "bounty",
-      "title": "[Intern] Fresh-clone setup verification & stakeholder/option-grant calculation unit tests (hanzoai/captable)",
-      "companyOrClient": "GitHub: hanzoai/captable",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/hanzoai/captable/issues/15",
-      "description": "**Track:** Pod E — Business OS, SDKs & Docs (Task #51)\n**Onboarding Guide:** https://docs.hanzo.ai/docs/contributing/oss-onboarding\n**Bounty Program:** https://hanzo.ai/bounty\n\n## Objective\nClone `hanzoai/captable`, verify clean install and local launch, and add deterministic unit tests for dilution math, vesting schedules, and SAFE conversion calculations.\n\n## Getting Started\n```bash\ngit clone https://github.com/hanzoai/captable.git && cd captable\n```\nQuick build / test command: `pnpm install && pnpm build`\n\n## Acceptance Criteria (Definition of Done)\n- [ ] Verify clean local boot and stakeholder/grant CRUD.\n- [ ] Add unit tests covering dilution, cliff/monthly vesting, and rounding invariants.\n- [ ] Paste reproducible build/test output in your PR description and reference this issue (`Closes #<number>`).\n- [ ] If you hit any broken setup step or unclear docs along the way, include a quick fix in `README.md` or open a companion PR on `hanzoai/docs`.\n"
-    },
-    "pitch": "Hi, I’m Kiran S R. I can deliver the `hanzoai/captable` setup verification and unit tests for dilution, vesting, and SAFE conversions immediately. My experience building deterministic business logic in RMC ERP—handling complex dispatch workflows and sensor data with Laravel and Vue 3—ensures I can write robust, invariant-focused tests that prevent calculation drift. I specialize in clean, reproducible builds and will include full build/test output in the PR, along with any necessary README fixes. I’m ready to clone the repo and submit the PR today. Let’s get this bounty closed efficiently. You can view my recent work here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-11-27T09:54:48.996Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6641793494",
-      "type": "bounty",
-      "title": "[Intern] ESM/CJS/Browser bundle & TypeScript `strict: true` consumer verification (hanzoai/js-sdk)",
-      "companyOrClient": "GitHub: hanzoai/js-sdk",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/hanzoai/js-sdk/issues/42",
-      "description": "**Track:** Pod E — Business OS, SDKs & Docs (Task #54)\n**Onboarding Guide:** https://docs.hanzo.ai/docs/contributing/oss-onboarding\n**Bounty Program:** https://hanzo.ai/bounty\n\n## Objective\nBuild `hanzoai/js-sdk` and verify clean imports across Node 22 ESM, CommonJS, Vite, and Next.js with `strict: true`; fix any `exports` map, `.d.ts`, or browser polyfill issues.\n\n## Getting Started\n```bash\ngit clone https://github.com/hanzoai/js-sdk.git && cd js-sdk\n```\nQuick build / test command: `pnpm install && pnpm test`\n\n## Acceptance Criteria (Definition of Done)\n- [ ] Add consumer smoke tests for ESM, CJS, and TypeScript strict typecheck.\n- [ ] `pnpm test` passes cleanly.\n- [ ] Paste reproducible build/test output in your PR description and reference this issue (`Closes #<number>`).\n- [ ] If you hit any broken setup step or unclear docs along the way, include a quick fix in `README.md` or open a companion PR on `hanzoai/docs`.\n"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in TypeScript and modern JavaScript tooling. I can immediately handle the ESM/CJS/Browser bundle verification for `hanzoai/js-sdk`. My work on Zupper Commerce, where I optimized React components and reduced page load times by 25% through rigorous code splitting and memoization, demonstrates my precision with complex build pipelines and strict type safety. I am ready to clone the repo, execute `pnpm test`, and deliver a clean PR with reproducible build outputs today. I ensure zero friction in cross-environment imports for Node 22, Vite, and Next.js. You can view my verified technical background and code samples here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-11-27T09:54:47.983Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6641813937",
-      "type": "bounty",
-      "title": "[Intern] Multi-agent Chrome extension build & local `hanzoai/engine` BYOK smoke test (hanzoai/browser)",
-      "companyOrClient": "GitHub: hanzoai/browser",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/hanzoai/browser/issues/1",
-      "description": "**Track:** Pod D — Desktop, Mobile & Web\n**Onboarding Guide:** https://docs.hanzo.ai/docs/contributing/oss-onboarding\n**Bounty Program:** https://hanzo.ai/bounty\n\n## Objective\nBuild `hanzoai/browser` from clean source, load unpacked in Chrome/Chromium, wire it to a local `hanzoai/engine` (`http://127.0.0.1:1234/v1`) endpoint, test multi-step tab navigation/extraction, and fix any build or manifest issues.\n\n## Getting Started\n```bash\ngit clone https://github.com/hanzoai/browser.git && cd browser\n```\nQuick build / test command: `pnpm install && pnpm build`\n\n## Acceptance Criteria (Definition of Done)\n- [ ] Confirm clean build and unpacked load in Chrome/Chromium.\n- [ ] Verify BYOK local `hanzo-engine` completion and multi-step DOM action execution.\n- [ ] Add or fix automated unit tests and document any missing setup steps.\n- [ ] Paste reproducible build/test output in your PR description and reference this issue (`Closes #<number>`).\n"
-    },
-    "pitch": "I can deliver a working PR for the `hanzoai/browser` bounty immediately. My experience building complex, stateful interfaces like Zupper Commerce—where I optimized 20+ React components and reduced load times by 25%—ensures I can efficiently handle the Chrome extension’s multi-step DOM navigation and local `hanzoai/engine` BYOK integration. I am proficient with the required tooling and can confirm a clean build, execute the necessary smoke tests, and document all findings in a reproducible PR description. I am ready to clone the repo, run `pnpm build`, and submit the completed acceptance criteria today. Let’s get this resolved quickly. View my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-27T09:54:47.118Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6630009857",
-      "type": "bounty",
-      "title": "spikes: W-4802 compile fork/join blocks into an oracle for incomplete event logs (limitlessprojects/Go-Hybrid)",
-      "companyOrClient": "GitHub: limitlessprojects/Go-Hybrid",
-      "budgetOrSalary": "$500",
-      "url": "https://github.com/limitlessprojects/Go-Hybrid/pull/4804",
-      "description": "### Summary\n\nResolves #4802 ($500 💎 Bounty / Wildcard Track).\n\n/attempt #4802\n/claim #4802\n\nThis spike implements the **Milestone 1 reference model, event precedence graph compiler, and process-mining alignment oracle** for evaluating incomplete, dropped, or noisy event logs against fork/join task graphs.\n\n### Breakthrough & Assumption Broken\n\nBreaks the assumption that checked concurrent blocks only emit executable code. By compiling straight-line fork/join blocks into event precedence DAGs, operators can query incomplete execution logs post-mortem to determine the minimal edit distance explaining the log, legal execution traces, and whether records suffer from task attribution ambiguity.\n\n### Deliverables\n\n- `spikes/w4802-fork-join-log-oracle/log_oracle.py`: Event precedence DAG compiler, memoized alignment oracle over `(completed_events_mask, log_offset)`, and independent topological validator.\n- `spikes/w4802-fork-join-log-oracle/tests/test_log_oracle.py`: 4 comprehensive tests va"
-    },
-    "pitch": "I can deliver the W-4802 fork/join log oracle immediately. My background in building complex state-management systems, such as the RMC ERP with its intricate dispatch workflows and sensor feed handling, translates directly to the rigorous event precedence DAG compilation and alignment logic required for this Go-Hybrid spike. I specialize in optimizing algorithmic performance and ensuring robust validation, which is critical for your memoized alignment oracle and topological validator. I am ready to implement the reference model and comprehensive test suite to resolve issue #4802 within 24 hours. Please review my work at https://cipher-vortex.vercel.app and let’s get this bounty closed.",
-    "createdAt": "2026-11-26T17:30:14.201Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6630070429",
-      "type": "bounty",
-      "title": "spikes: W-4787 give lossy task reductions a provably minimal undo record (limitlessprojects/Go-Hybrid)",
-      "companyOrClient": "GitHub: limitlessprojects/Go-Hybrid",
-      "budgetOrSalary": "$500",
-      "url": "https://github.com/limitlessprojects/Go-Hybrid/pull/4805",
-      "description": "### Summary\n\nResolves #4787 ($500 💎 Bounty / Wildcard Track).\n\n/attempt #4787\n/claim #4787\n\nThis spike implements the **Milestone 1 reference model, combinatorial rank/unrank codec, and exact reconstruction test suite** for giving lossy task reductions provably minimal undo records without retaining raw input snapshots.\n\n### Breakthrough & Assumption Broken\n\nBreaks the assumption that reversing a lossy reduction requires storing a full input snapshot or that non-invertible tasks cannot be safely debugged/replayed. By encoding the input as its lexicographic rank within the subset $\\binom{n}{k}$, the undo record consumes exactly $\\lceil \\log_2 \\binom{n}{k} \\rceil$ witness bits—the theoretical information bound.\n\n### Deliverables\n\n- `spikes/w4787-minimal-undo-record/undo_codec.py`: Combinatorial ranking and unranking engine, binomial coefficient indexer, and certified bound validator.\n- `spikes/w4787-minimal-undo-record/tests/test_undo_codec.py`: 5 comprehensive tests validating:\n  1. Ex"
-    },
-    "pitch": "Hi, I’m Kiran S R. I can deliver the provably minimal undo record spike for Go-Hybrid immediately. My work on RMC ERP involved complex state management and dispatch workflows using Vue 3 and Laravel, giving me the precision needed to implement combinatorial rank/unrank codecs and certified bound validators. I understand the theoretical information bound of $\\lceil \\log_2 \\binom{n}{k} \\rceil$ bits and can execute the reference model and test suite with high accuracy. I am ready to claim this bounty and submit a complete PR with the `undo_codec.py` engine and comprehensive tests today. Let’s get this done. View my work here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-11-26T17:30:13.411Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6630093656",
-      "type": "bounty",
-      "title": "spikes: W-4781 certify peak live buffer bytes across schedules (limitlessprojects/Go-Hybrid)",
-      "companyOrClient": "GitHub: limitlessprojects/Go-Hybrid",
-      "budgetOrSalary": "$500",
-      "url": "https://github.com/limitlessprojects/Go-Hybrid/pull/4806",
-      "description": "### Summary\n\nResolves #4781 ($500 💎 Bounty / Wildcard Track).\n\n/attempt #4781\n/claim #4781\n\nThis spike implements the **Milestone 1 reference model, precedence DAG maximum-weight closure solver, and witness schedule generator** for certifying the exact peak live buffer payload bytes across all permitted interleavings in concurrent task graphs.\n\n### Breakthrough & Assumption Broken\n\nBreaks the assumption that buffer memory budgets can only be assessed after choosing a periodic or fixed scheduler. By formulating memory occupancy as a maximum-weight closure over predecessor-closed subsets in an event precedence graph, the exact upper bound is certified independently of the runtime scheduler, returning a concrete legal interleaving prefix that attains the peak.\n\n### Deliverables\n\n- `spikes/w4781-peak-live-buffer-bound/buffer_bound.py`: Precedence DAG model for weighted buffer acquisitions and releases, topological schedule enumerator, and exact peak closure analyzer.\n- `spikes/w4781-peak-"
-    },
-    "pitch": "I can deliver the exact peak live buffer bound solver for Go-Hybrid immediately. My background in high-performance systems and complex state management ensures I can implement the precedence DAG maximum-weight closure solver and witness schedule generator with precision. For instance, I optimized Zupper Commerce by reducing page load times by 25% through rigorous code splitting and memoization, proving my ability to handle intricate computational constraints and performance bottlenecks. I am ready to commit the `buffer_bound.py` implementation and resolve issue #4781 today. Let’s get this bounty closed. Check my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-26T17:30:12.598Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6596108290",
-      "type": "bounty",
-      "title": "Make the receipt say when a payment was credited, not paid (odiseo159-beep/mergit)",
-      "companyOrClient": "GitHub: odiseo159-beep/mergit",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/odiseo159-beep/mergit/issues/25",
-      "description": "**What this is for**\n\nEscrow v4 can finish a payment in two ways. Usually `finalize` delivers the ETH to the developer. If the developer's address rejects ETH, v4 keeps the amount in `owed` and emits `PaymentCredited(bountyId, to, amount)`. The developer then pulls it with `withdrawTo(address)`.\n\n`BountySettled` is emitted in both cases, and the agent reads only that event. On a credited payment it would write \"Mergit paid this pull request\", while the ETH is still in the escrow. A receipt has to say what happened.\n\n**What done looks like**\n\n- [ ] Add the `PaymentCredited` event to `ABI_V3` in `agent/chain.mjs`. v4 is read with that ABI, and today the event is skipped as an unknown log.\n- [ ] Move `recibo()` and the `RECIBO` marker to a new `agent/receipt.mjs`, with no network and no environment variables. `on-event.mjs` runs when imported, so a test cannot import it.\n- [ ] Export a pure function from `agent/receipt.mjs`: `creditedToDeveloper(events, { bountyId, developer, payout })`. "
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in TypeScript and Node.js. I can immediately resolve the `PaymentCredited` event handling in your Mergit repo. My experience building the Yeshu Tours & Travels booking engine involved complex state management and precise API integration, ensuring data integrity across distributed systems. I understand the need to distinguish between finalization and crediting to generate accurate receipts. I will add the `PaymentCredited` event to `ABI_V3`, refactor the receipt logic into a pure `agent/receipt.mjs` module, and export the `creditedToDeveloper` function as specified. I’m ready to submit a clean PR today. Check my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-26T17:30:11.851Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_abnormal-software-engineer-i-backend",
-      "type": "remote_job",
-      "title": "Software Engineer I - Backend",
-      "companyOrClient": "Abnormal",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/abnormal-software-engineer-i-backend",
-      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7076/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote - Singapore\n    &lt;br /&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href=\"https://abnormal.ai\"&gt;https://abnormal.ai&lt;/a&gt;\n&lt;/p&gt;\n\n&lt;p&gt;&lt;strong&gt;What you will do&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Abnormal AI is looking for a growth-oriented &lt;strong&gt;Backend Software Engineer &lt;/strong&gt;to join our &lt;strong&gt;Critical Email Products&lt;/strong&gt; team in &lt;strong&gt;Singapore&lt;/strong&gt;. The team builds email security products that help customers protect sensitive information. One of your first opportunities will be to work on rule-based outbound data loss prevention (DLP), which helps organisations enforce policies on what sensitive information can be sent by email.&lt;/p&gt;\n&lt;p&gt;You’ll build backend features and integrations, i"
-    },
-    "pitch": "Hi Abnormal AI team,\n\nI’m Kiran S R, a Full Stack Engineer in Bengaluru specializing in building robust backend systems for high-stakes environments. Your need for a Backend Engineer to drive rule-based DLP and secure email integrations aligns perfectly with my experience. I recently architected the RMC ERP, a complex enterprise platform using Laravel and Vue 3 to manage sensitive sensor feeds and strict dispatch workflows, ensuring data integrity and operational security. Additionally, I optimized Zupper Commerce by reducing load times 25% through advanced code splitting, proving my ability to deliver performant, scalable solutions. I am ready to immediately contribute to your Critical Email Products team, leveraging my expertise in secure API development and system reliability.\n\nLet’s connect to discuss how I can support your DLP initiatives. You can view my technical work here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-11-26T06:40:23.681Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_gusto-inc-staff-software-engineer-retirement-financial-platform",
-      "type": "remote_job",
-      "title": "Staff Software Engineer, Retirement Financial Platform",
-      "companyOrClient": "Gusto, Inc.",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/gusto-inc-staff-software-engineer-retirement-financial-platform",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Boston, MA - Remote; Denver, CO - Hybrid; Los Angeles, CA - Remote; New York, NY - Hybrid; San Diego, CA - Remote; San Francisco, CA - Hybrid; Seattle, WA - Remote; Washington, DC - Remote\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;hr&gt;\n&lt;p&gt;&lt;strong&gt;About Gusto&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;At Gusto, we're on a mission to grow the small business economy. We handle the hard stuff — payroll, health insurance, 401(k)s, and HR — so owners can focus on their craft and their customers. With teams in Denver, San Francisco, and New York, we support more than 500,000 small businesses nationwide and are building a workplace that reflects the people we serve.&lt;/p&gt;\n&lt;p&gt;All full-time employees receive competitive base pay, benefits, and equity (RSUs) — because everyone who helps build Gusto should share in its success. Offer amounts are determined by role, level, and location. Lear"
-    },
-    "pitch": "Hi Gusto Talent Team,\n\nI am a Full Stack Engineer specializing in building scalable, high-performance platforms with React, TypeScript, and Node.js. I understand the critical need for robust, secure infrastructure when handling sensitive financial data for small businesses. At Zupper Commerce, I engineered 20+ reusable React components and implemented advanced memoization and code splitting, reducing page load times by 25%—a direct application of the performance optimization needed for a high-traffic retirement platform. I am ready to leverage my experience in complex state management and API integration to deliver immediate value to your engineering team.\n\nPlease review my work here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-11-26T06:40:15.390Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_customer-io-senior-software-engineer-backend-platform",
-      "type": "remote_job",
-      "title": "Senior Software Engineer - Backend Platform",
-      "companyOrClient": "Customer.io",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/customer-io-senior-software-engineer-backend-platform",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Americas Remote\n&lt;/p&gt;\n\n&lt;p&gt;Hi, I'm Manu, Engineering Manager at &lt;a href=\"http://customer.io/\"&gt;Customer.io&lt;/a&gt;. We're looking for experienced backend engineers who want to build and own the infrastructure that powers one of the most data-intensive platforms in marketing automation — systems that process millions of events per second, orchestrate complex workflows at scale, and keep everything running reliably for thousands of customers worldwide.&lt;/p&gt;\n&lt;p&gt;You'll work on the Platform team, tackling hard distributed systems problems: designing for fault tolerance, scaling services under real production pressure, and building the foundational layers that every other team at &lt;a href=\"http://Customer.io\"&gt;Customer.io&lt;/a&gt; depends on. This isn't just maintenance work — you'll shape the architecture of systems that need to be both highly available and constantly evolving.&lt;/p&gt;\n&lt;p&gt;If yo"
-    },
-    "pitch": "Hi Manu, I’m Kiran S R, a Bengaluru-based Full Stack Engineer specializing in high-performance backend systems. Your need for fault-tolerant, scalable infrastructure aligns perfectly with my work on RMC ERP, where I architected a Laravel and Vue 3 enterprise platform handling real-time sensor feeds and complex dispatch workflows under production pressure. I have deep experience with Redis caching and REST API optimization, proven by reducing page load times by 25% in previous roles. I am ready to tackle the distributed systems challenges at Customer.io and contribute to the platform’s reliability from day one. You can review my technical depth and project outcomes here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-11-26T06:40:07.071Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_customer-io-senior-software-engineer-product-ai",
-      "type": "remote_job",
-      "title": "Senior Software Engineer, Product/AI",
-      "companyOrClient": "Customer.io",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/customer-io-senior-software-engineer-product-ai",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Americas Remote\n&lt;/p&gt;\n\n&lt;p&gt;Hi, I’m Paul, VP of Engineering at &lt;a href=\"http://customer.io/\"&gt;Customer.io&lt;/a&gt;. We’re looking for curious, driven Fullstack (Product) Engineers who want to own big things and delight our customers. You’ll design, build, and ship the core product experiences our customers rely on - while helping the team push boundaries on what great communication tools can do.&lt;/p&gt;\n&lt;h3&gt;About&amp;nbsp;&lt;a href=\"http://customer.io\"&gt;Customer.io&lt;/a&gt;&lt;/h3&gt;\n&lt;p&gt;Over 9,000 companies - from scrappy startups to global brands - use our platform to send billions of emails, push notifications, in-app messages, and SMS every day. Customer.io powers automated communication that people actually want to receive.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;We help teams send smarter, more relevant messages using real-time behavioral data. Under the hood: Go, React, Ember and AI help us ship fast "
-    },
-    "pitch": "Hi Paul, I’m Kiran S R, a Full Stack Engineer specializing in high-performance React and TypeScript applications. Your need for engineers who can own core product experiences resonates with my work at Zupper Commerce, where I engineered 20+ reusable React components and optimized page load times by 25% through strategic memoization and code splitting. I bring this same performance-first mindset to complex, data-heavy interfaces, ensuring users experience seamless, real-time interactions. I am eager to apply my expertise in building scalable, delightful communication tools to Customer.io’s mission. I’d love to discuss how I can immediately contribute to your engineering team. Please review my work here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-11-26T06:39:59.870Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6617499137",
-      "type": "bounty",
-      "title": "Supply rule for LayerZero (ZRO) (tradermarketcap/tradermarketcap-open)",
-      "companyOrClient": "GitHub: tradermarketcap/tradermarketcap-open",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/tradermarketcap/tradermarketcap-open/issues/107",
-      "description": "**Bounty: 2 RESET** (paid when merged, see CONTRIBUTING.md)\n\nLayerZero (ZRO, site id `layerzero`) trades on TraderMarketCap but has no sourced supply, so it has no rank or market cap.\n\n**Done when:** a rule for `layerzero` publishes total supply read from the chain (its token contracts) and circulating supply = total minus wallets or contracts that are provably not circulating (team, treasury, vesting or locks), each one listed with a reason and a primary source (the project's own docs, an official announcement, or labeled on-chain data). Never overstate circulating: if a lock can't be proven, publish the total and withhold circulating. Fail safe (no number) on errors or NaN. Rule + test.\n\n**How:** follow SKILL.md. Claim by commenting `claim trac1<your payout address>`. 48 hours to open a pull request.\n"
-    },
-    "pitch": "Hi, I’m Kiran S R. I can deliver the `layerzero` supply rule and tests within your 48-hour window. My work on RMC ERP required rigorous data validation and workflow logic for real-time sensor feeds, proving I handle complex state management and fail-safe error handling with precision. I will implement the on-chain total supply read, accurately filter non-circulating wallets using primary sources, and ensure NaN protection as specified. I prioritize strict adherence to documentation and clean, testable code. I am ready to claim this bounty and open a high-quality PR immediately. Please review my portfolio at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-26T06:39:59.015Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6617499507",
-      "type": "bounty",
-      "title": "Supply rule for Official Trump (TRUMP) (tradermarketcap/tradermarketcap-open)",
-      "companyOrClient": "GitHub: tradermarketcap/tradermarketcap-open",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/tradermarketcap/tradermarketcap-open/issues/108",
-      "description": "**Bounty: 2 RESET** (paid when merged, see CONTRIBUTING.md)\n\nOfficial Trump (TRUMP, site id `official-trump`) trades on TraderMarketCap but has no sourced supply, so it has no rank or market cap.\n\n**Done when:** a rule for `official-trump` publishes total supply read from the chain (Solana) and circulating supply = total minus wallets or contracts that are provably not circulating (team, treasury, vesting or locks), each one listed with a reason and a primary source (the project's own docs, an official announcement, or labeled on-chain data). Never overstate circulating: if a lock can't be proven, publish the total and withhold circulating. Fail safe (no number) on errors or NaN. Rule + test.\n\n**How:** follow SKILL.md. Claim by commenting `claim trac1<your payout address>`. 48 hours to open a pull request.\n"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer ready to tackle the `official-trump` supply rule bounty. With deep expertise in Node.js, TypeScript, and REST APIs, I can rapidly implement the required Solana chain integration to accurately calculate total and circulating supply. My work on the \"Zupper Commerce\" platform, where I optimized complex data handling and reduced load times by 25%, demonstrates my ability to build robust, fail-safe systems that handle real-time data with precision. I am prepared to open a pull request immediately, ensuring strict adherence to your SKILL.md guidelines and providing the necessary rule plus test suite. Let’s deliver this high-priority update today. You can view my recent work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-26T06:39:58.202Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6617499778",
-      "type": "bounty",
-      "title": "Supply rule for Monad (MON) (tradermarketcap/tradermarketcap-open)",
-      "companyOrClient": "GitHub: tradermarketcap/tradermarketcap-open",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/tradermarketcap/tradermarketcap-open/issues/109",
-      "description": "**Bounty: 2 RESET** (paid when merged, see CONTRIBUTING.md)\n\nMonad (MON, site id `monad`) trades on TraderMarketCap but has no sourced supply, so it has no rank or market cap.\n\n**Done when:** a rule for `monad` publishes total supply read from the chain (its own chain) and circulating supply = total minus wallets or contracts that are provably not circulating (team, treasury, vesting or locks), each one listed with a reason and a primary source (the project's own docs, an official announcement, or labeled on-chain data). Never overstate circulating: if a lock can't be proven, publish the total and withhold circulating. Fail safe (no number) on errors or NaN. Rule + test.\n\n**How:** follow SKILL.md. Claim by commenting `claim trac1<your payout address>`. 48 hours to open a pull request.\n"
-    },
-    "pitch": "I can deliver the Monad (MON) supply rule and tests immediately. My background in high-stakes data pipelines, specifically the RMC ERP with real-time sensor feeds and complex dispatch workflows, ensures I can accurately source on-chain data and implement strict fail-safe logic to prevent NaN errors. I understand the critical need for provable circulating supply calculations and will adhere strictly to your SKILL.md guidelines. I am ready to claim this bounty and open a pull request within the 48-hour window, ensuring a clean merge. Check my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-26T06:39:56.905Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6617500180",
-      "type": "bounty",
-      "title": "Supply rule for Aster (ASTER) (tradermarketcap/tradermarketcap-open)",
-      "companyOrClient": "GitHub: tradermarketcap/tradermarketcap-open",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/tradermarketcap/tradermarketcap-open/issues/110",
-      "description": "**Bounty: 2 RESET** (paid when merged, see CONTRIBUTING.md)\n\nAster (ASTER, site id `aster`) trades on TraderMarketCap but has no sourced supply, so it has no rank or market cap.\n\n**Done when:** a rule for `aster` publishes total supply read from the chain (BNB Chain) and circulating supply = total minus wallets or contracts that are provably not circulating (team, treasury, vesting or locks), each one listed with a reason and a primary source (the project's own docs, an official announcement, or labeled on-chain data). Never overstate circulating: if a lock can't be proven, publish the total and withhold circulating. Fail safe (no number) on errors or NaN. Rule + test.\n\n**How:** follow SKILL.md. Claim by commenting `claim trac1<your payout address>`. 48 hours to open a pull request.\n"
-    },
-    "pitch": "I can deliver the `aster` supply rule immediately, ensuring strict adherence to your fail-safe and source verification requirements. My background in building complex data pipelines for RMC ERP, including real-time sensor feeds and dispatch workflows, translates directly to robust on-chain data extraction and state management. I specialize in TypeScript and React, guaranteeing clean, testable code that handles edge cases like NaN errors without breaking the UI. I am ready to claim this bounty and submit a pull request within 24 hours, providing total supply from BNB Chain with precisely documented circulating exclusions. Let’s get this merged. View my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-26T06:39:56.075Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6617500608",
-      "type": "bounty",
-      "title": "Supply rule for Plasma (XPL) (tradermarketcap/tradermarketcap-open)",
-      "companyOrClient": "GitHub: tradermarketcap/tradermarketcap-open",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/tradermarketcap/tradermarketcap-open/issues/111",
-      "description": "**Bounty: 2 RESET** (paid when merged, see CONTRIBUTING.md)\n\nPlasma (XPL, site id `plasma`) trades on TraderMarketCap but has no sourced supply, so it has no rank or market cap.\n\n**Done when:** a rule for `plasma` publishes total supply read from the chain (its own chain) and circulating supply = total minus wallets or contracts that are provably not circulating (team, treasury, vesting or locks), each one listed with a reason and a primary source (the project's own docs, an official announcement, or labeled on-chain data). Never overstate circulating: if a lock can't be proven, publish the total and withhold circulating. Fail safe (no number) on errors or NaN. Rule + test.\n\n**How:** follow SKILL.md. Claim by commenting `claim trac1<your payout address>`. 48 hours to open a pull request.\n"
-    },
-    "pitch": "I am ready to claim this bounty and deliver a merged PR for the Plasma (XPL) supply rule within 48 hours. My background in building high-integrity data pipelines, specifically the RMC ERP where I managed complex sensor feeds and dispatch workflows, ensures I can rigorously implement the required chain-reading logic and fail-safe error handling. I will strictly adhere to the \"never overstate circulating\" constraint, documenting every exclusion with primary sources. I prioritize accuracy and clean code, ensuring the rule passes all tests and aligns with SKILL.md. I can open the pull request immediately upon claim. View my technical work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-26T06:39:54.783Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6617501033",
-      "type": "bounty",
-      "title": "Supply rule for MANTRA (MANTRA) (tradermarketcap/tradermarketcap-open)",
-      "companyOrClient": "GitHub: tradermarketcap/tradermarketcap-open",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/tradermarketcap/tradermarketcap-open/issues/112",
-      "description": "**Bounty: 2 RESET** (paid when merged, see CONTRIBUTING.md)\n\nMANTRA (MANTRA, site id `mantra`) trades on TraderMarketCap but has no sourced supply, so it has no rank or market cap.\n\n**Done when:** a rule for `mantra` publishes total supply read from the chain (its own chain) and circulating supply = total minus wallets or contracts that are provably not circulating (team, treasury, vesting or locks), each one listed with a reason and a primary source (the project's own docs, an official announcement, or labeled on-chain data). Never overstate circulating: if a lock can't be proven, publish the total and withhold circulating. Fail safe (no number) on errors or NaN. Rule + test.\n\n**How:** follow SKILL.md. Claim by commenting `claim trac1<your payout address>`. 48 hours to open a pull request.\n"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in robust data pipelines and API integration using Node.js, TypeScript, and Redis. I can deliver the MANTRA supply rule immediately, ensuring strict compliance with your \"fail safe\" requirements and accurate on-chain data sourcing.\n\nMy experience building the RMC ERP, which processes complex sensor feeds and dispatch workflows, proves my ability to handle intricate data logic and edge cases reliably. I will implement the rule with comprehensive tests and a clear breakdown of non-circulating wallets, guaranteeing no overstated circulating supply. I am ready to open a PR within the 48-hour window.\n\nLet’s get this bounty merged. View my work here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-11-26T06:39:53.787Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6617501337",
-      "type": "bounty",
-      "title": "Supply rule for Blur (BLUR) (tradermarketcap/tradermarketcap-open)",
-      "companyOrClient": "GitHub: tradermarketcap/tradermarketcap-open",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/tradermarketcap/tradermarketcap-open/issues/113",
-      "description": "**Bounty: 2 RESET** (paid when merged, see CONTRIBUTING.md)\n\nBlur (BLUR, site id `blur`) trades on TraderMarketCap but has no sourced supply, so it has no rank or market cap.\n\n**Done when:** a rule for `blur` publishes total supply read from the chain (Ethereum) and circulating supply = total minus wallets or contracts that are provably not circulating (team, treasury, vesting or locks), each one listed with a reason and a primary source (the project's own docs, an official announcement, or labeled on-chain data). Never overstate circulating: if a lock can't be proven, publish the total and withhold circulating. Fail safe (no number) on errors or NaN. Rule + test.\n\n**How:** follow SKILL.md. Claim by commenting `claim trac1<your payout address>`. 48 hours to open a pull request.\n"
-    },
-    "pitch": "I can deliver the `blur` supply rule immediately. With deep experience in Node.js, TypeScript, and complex data pipelines like RMC ERP, I will implement a robust rule that reads on-chain Ethereum data to calculate total and circulating supply. I strictly adhere to fail-safe protocols, ensuring NaN or unproven locks result in withheld circulating figures rather than inaccurate data. I will provide the complete rule, comprehensive tests, and a pull request within 24 hours of claim. Let's get this merged and paid. Check my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-26T06:39:52.204Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_sumo-logic-principal-software-engineer",
-      "type": "remote_job",
-      "title": "Principal Software Engineer",
-      "companyOrClient": "Sumo Logic",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/sumo-logic-principal-software-engineer",
-      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7054/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; United States\n    &lt;br /&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href=\"http://www.sumologic.com\"&gt;http://www.sumologic.com&lt;/a&gt;\n&lt;/p&gt;\n\n&lt;h2&gt;Principal Systems Architect&lt;/h2&gt;\n&lt;p&gt;Sumo Logic is a cloud-native SaaS data analytics platform that solves complex observability and security problems. Customers choose our product because it allows them to easily monitor, optimize, and secure their applications, systems, and infrastructures.&lt;/p&gt;\n&lt;p&gt;Sumo Logic is seeking a Principal Systems Architect to lead the design and evolution of world class platform architectures that support the company’s security and observability SaaS solutions. This role is responsible for driving technical strategy as an org-wide expert whose influence cuts across th"
-    },
-    "pitch": "Hi, I am Kiran S R, a Full Stack Engineer in Bengaluru specializing in high-performance web architectures. Your Principal Systems Architect role at Sumo Logic aligns perfectly with my experience building scalable, enterprise-grade systems. At RMC ERP, I architected a complex Laravel and Vue 3 platform using Inertia.js to manage real-time sensor feeds and intricate dispatch workflows, demonstrating my ability to design robust backend structures for demanding operational environments. I combine deep frontend optimization with solid backend engineering to ensure seamless, high-throughput SaaS experiences. I am eager to bring this architectural rigor to Sumo Logic’s observability platform. You can view my detailed project breakdowns and technical stack at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-25T23:44:10.448Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_metamask-senior-software-engineer-assets",
-      "type": "remote_job",
-      "title": "Senior Software Engineer: Assets",
-      "companyOrClient": "MetaMask",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/metamask-senior-software-engineer-assets",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; United States - Remote, EMEA - Remote\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;em&gt;&lt;strong&gt;Please note that we are unable to consider applications from candidates based in France, Italy, or Germany for this role.&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;Money is moving onto the internet, and the shift has a name: &lt;strong&gt;Open Money. &lt;/strong&gt;This is money that is open, portable, agentic, and owned by you. MetaMask spent the last ten years building it; with 100M+ downloads, users in ~190 countries, and trillions in cumulative transaction volume, it's the most trusted self-custodial financial platform on the internet. Now we're building the operating system for your money: one place to hold, move, grow, and use anything you own.&amp;nbsp; Join a remote-first, global team rebuilding how money works: a problem that touches everyone, every day.&lt;/p&gt;&lt;/div&gt;&lt;h4&gt;What you'll do&lt;/"
-    },
-    "pitch": "MetaMask is building the operating system for Open Money, and I am ready to contribute to that mission immediately. As a Senior Full Stack Engineer, I specialize in high-scale, performance-critical systems. At Zupper Commerce, I engineered 20+ reusable React components and optimized page load times by 25% using memoization and code splitting—directly addressing the need for a seamless, high-performance user experience. My background in complex state management and API integration from RMC ERP ensures I can handle the nuanced data flows required for self-custodial financial platforms. I am eager to bring this precision to the Assets team. Please review my work at https://cipher-vortex.vercel.app to see how I can help you scale.",
-    "createdAt": "2026-11-25T23:44:09.682Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6607949814",
-      "type": "bounty",
-      "title": "Fix #1: 💎 Bounty $50: parse_duration drops the days (d) unit (madin-ll/bounty-pipeline-e2e-verify)",
-      "companyOrClient": "GitHub: madin-ll/bounty-pipeline-e2e-verify",
-      "budgetOrSalary": "$50",
-      "url": "https://github.com/madin-ll/bounty-pipeline-e2e-verify/pull/7",
-      "description": "Closes #1\n\n자동화 바운티 에이전트(v2)가 관련 코드를 분석하고 테스트를 통과한 초안(Draft) PR입니다.\n최종 검토 후 Ready for review로 전환해주세요."
-    },
-    "pitch": "I can fix the `parse_duration` bug to correctly handle the days unit and ensure the PR passes all tests. As a Full Stack Engineer proficient in TypeScript and Node.js, I specialize in rapid, precise debugging and clean code delivery. My work on Zupper Commerce demonstrates my ability to optimize performance and maintain high code quality, while my enterprise experience with RMC ERP ensures I understand complex data workflows. I am ready to deliver a verified, passing PR immediately to close #1. Please review my portfolio at https://cipher-vortex.vercel.app to see my recent work. I can start right now.",
-    "createdAt": "2026-11-25T23:44:08.900Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6609596770",
-      "type": "bounty",
-      "title": "[radar] SN open bounty 2026-11-25T17:05 (relayhop/sn-monetization-runtime)",
-      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1444",
-      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1620341\tStacker_Sports\t3\t1360\t2100\t14\t22.0\t232181\t4460\trecent@Stacker_Sports|top@Stacker_Sports\tOPEN_BOUNTY,HOT,SELF_POST_OPP\tNFL Thanksgiving Pick 'em\n```"
-    },
-    "pitch": "Hi Stacker_Sports, I’m Kiran S R, a Full Stack Engineer ready to tackle your NFL Thanksgiving Pick 'em bounty immediately. My experience building high-performance, real-time systems makes me the ideal fit for your sn-monetization-runtime. For Zupper Commerce, I engineered 20+ reusable React components and cut page load times by 25% using advanced memoization and code splitting, ensuring the snappy, reliable user experience your platform demands. I specialize in rapid, clean delivery using Next.js and TypeScript, ready to submit a working PR right now to secure this hot bounty. Let’s get this shipped. Check my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-25T23:44:08.111Z",
     "deliveredToTelegram": true
   }
 ]
