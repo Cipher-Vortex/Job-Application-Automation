@@ -1,6 +1,65 @@
 [
   {
     "opportunity": {
+      "id": "hn_50759507",
+      "type": "freelance",
+      "title": "HN: CORTEX | REMOTE (UK) | Staff Engineer, Software Engineer, Product Engineer, Busi",
+      "companyOrClient": "Hacker News YC / Startup Founder",
+      "budgetOrSalary": "Direct Contract / Competitive",
+      "url": "https://news.ycombinator.com/item?id=50759507",
+      "description": "CORTEX | REMOTE (UK) | Staff Engineer, Software Engineer, Product Engineer, Business Operations Lead | £45k–£175k | Equity  https:&#x2F;&#x2F;www.cortex-labs.ai  We&#x27;re building an open, sovereign AI platform that enables organisations to own and control their AI, data, models and agents, running on infrastructure of their choosing. Our first customers are in UK defence and national security. We&#x27;re an early-stage company working across distributed systems, model training and fine-tuning, agent orchestration, secure execution environments and complex analytical interfaces. We&#x27;re hiring: - Staff Engineer (£150–175k): Hands-on technical leadership, architecture and solving difficult engineering problems across the platform. - Software Engineer (Core) (£80–100k):* Distributed systems, backend services, AI infrastructure, model training and security. - Product Engineer (Frontend &amp; UX) (£80–100k): Own problems from user research and interaction design through to production "
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in scalable distributed systems and high-performance frontends. Your need for secure, complex analytical interfaces aligns perfectly with my work on RMC ERP, where I engineered enterprise-grade dispatch workflows and real-time sensor feeds using Laravel and Vue 3. Additionally, my recent optimization of Zupper Commerce reduced page load times by 25% through advanced memoization and code splitting, ensuring the robust UX your UK defence and national security clients require. I bring immediate value to your Core or Product Engineering roles with deep expertise in TypeScript, Node.js, and secure API architecture. Let’s connect to discuss how I can help CORTEX accelerate its platform development. You can view my full portfolio here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-04T13:58:59.746Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "wwr_clickhouse-sr-software-engineer-control-plane-platform",
+      "type": "remote_job",
+      "title": "Sr. Software Engineer - Control Plane Platform",
+      "companyOrClient": "ClickHouse",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/clickhouse-sr-software-engineer-control-plane-platform",
+      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; United States\n&lt;/p&gt;\n\n&lt;h2&gt;&lt;strong&gt;About the team&lt;/strong&gt;&lt;/h2&gt;&lt;p&gt;The Control Plane Platform team is building the shared foundation that every product in ClickHouse Cloud is built and shipped on. We give ClickHouse engineering teams one place to own and deploy their product, remove the overhead of rebuilding common plumbing, and keep the customer experience consistent as the number of integrating teams grows. The team owns API gateways and API standards, shared platform services, deployment and infrastructure patterns, testing and CI, local developer experience and Control Plane observability.&lt;/p&gt;&lt;h2&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h2&gt;&lt;p&gt;We’re looking for a platform software engineer that will work on developing the shared services and core of the platform. This is a high-impact, technical role at the center of our Cloud product, combining technical direction, "
+    },
+    "pitch": "Hi ClickHouse Control Plane team,\n\nI’m Kiran S R, a Full Stack Engineer specializing in React, TypeScript, and Node.js. Your need for robust platform services and consistent developer experience aligns perfectly with my work on RMC ERP, where I engineered complex dispatch workflows and real-time sensor feeds using Laravel and Vue 3. I also reduced page load times by 25% at Zupper Commerce through strategic code splitting, proving my commitment to performance and scalability. I am ready to apply this precision to your API gateways and shared platform services, ensuring low-overhead deployments for your engineering teams. Let’s connect to discuss how I can contribute to your core infrastructure.\n\nView my work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-04T13:58:58.772Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "wwr_clickhouse-senior-software-engineer-data-warehousing-transformation-ecosystem",
+      "type": "remote_job",
+      "title": "Senior Software Engineer - Data Warehousing &amp; Transformation Ecosystem",
+      "companyOrClient": "ClickHouse",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/clickhouse-senior-software-engineer-data-warehousing-transformation-ecosystem",
+      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; New York\n&lt;/p&gt;\n\n&lt;h2&gt;&lt;strong&gt;About the team&lt;/strong&gt;&lt;/h2&gt;&lt;p&gt;The Connectors team is the bridge between ClickHouse and the broader data ecosystem. We build and maintain the integrations that make ClickHouse accessible to millions of developers, data practitioners and AI agents worldwide: data visualization plugins (Tableau, Power BI, Superset, Metabase), connectors for data frameworks (Apache Spark, Flink, Kafka Connect, Beam, Fivetran), transformation and orchestration tooling (dbt, Airflow, Dagster), and AI tooling.&lt;/p&gt;&lt;p&gt;Our work directly shapes how companies process massive datasets: real-time analytics platforms ingesting millions of events per second, observability systems monitoring global infrastructure, and the data warehouses and AI-powered applications redefining how teams work with data. We collaborate closely with the open-source community, internal teams, and enterprise us"
+    },
+    "pitch": "Hi, I am Kiran S R, a Full Stack Engineer specializing in high-performance data pipelines and enterprise systems. I noticed ClickHouse is scaling its Connectors team to bridge massive data ecosystems, and my experience aligns perfectly with this mission. At RMC ERP, I engineered complex dispatch workflows and real-time sensor feed integrations using Laravel and Vue 3, ensuring robust data transformation for enterprise-scale operations. Additionally, my work on the Yeshu Tours platform involved implementing Redis caching to optimize data retrieval speed and reliability under heavy load. I am eager to bring this expertise in data orchestration and system optimization to your team. You can view my technical portfolio and project case studies here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-04T13:58:57.815Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "rok_1138495",
+      "type": "remote_job",
+      "title": "Staff Software Engineer",
+      "companyOrClient": "Freenome",
+      "budgetOrSalary": "Competitive Market Rate",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-freenome-1138495",
+      "description": "  About this opportunity:     \n  In this role, you will design and build reliable, maintainable, scalable architectures that drive our life-saving mission to transform cancer detection. You will join a cross-functional group of scientists and engineers, navigating complex technical challenges in a dynamic and regulated environment to deliver impactful commercial screening and diagnostic solutions. We are looking for an experienced technical leader who excels at communication, values constructive collaboration, passionate about best practices and producing quality software, and brings a mindful, transparent approach to software development. This role will have a significant impact on the continued growth of an organization dedicated to changing the entire landscape of cancer.  \n  The role reports to Senior Manager, Clinical Interfaces. This is a remote position, based out of our headquarters in Brisbane, California.Â    \n  What youâll do:  \n  As a Staff Software Engineer in the Clinic",
+      "tags": [
+        "programming"
+      ]
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in scalable, maintainable architectures. Your need for reliable systems in a regulated environment resonates with my work on RMC ERP, where I built a complex Laravel and Vue 3 system handling real-time sensor feeds and dispatch workflows. I thrive in cross-functional teams, focusing on quality code and transparent collaboration. My experience with Redis caching and REST APIs ensures I can deliver high-performance solutions that drive business impact. I am eager to bring this technical leadership to Freenome’s mission to transform cancer detection. Let’s discuss how I can contribute to your team’s success. View my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-04T13:58:56.931Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "hn_50743008",
       "type": "freelance",
       "title": "HN: Literal Labs | Full Stack, FDE, ML Eng, ML Researcher, DevOps | Junior - Princip",
@@ -1409,65 +1468,6 @@
     },
     "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in TypeScript and robust JavaScript logic. I can immediately implement `formatDeadline` in `src/format-deline.js` to handle both `number` and `bigint` inputs, ensuring strict UTC formatting with two-digit hours and minutes. My background includes optimizing performance-critical components at Zupper Commerce, where I reduced page load times by 25% through precise code splitting and memoization, proving my ability to deliver clean, tested, and efficient solutions. I will submit a single PR closing #62 with comprehensive tests covering timezone independence and error handling, ensuring `npm test` passes with green CI. I am ready to start now for immediate delivery. You can view my work at https://cipher-vortex.vercel.app.",
     "createdAt": "2026-11-28T02:05:49.361Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6657333755",
-      "type": "bounty",
-      "title": "Add explorerUrl: the GIWA explorer link for a tx, an address or a block (odiseo159-beep/mergit-demo)",
-      "companyOrClient": "GitHub: odiseo159-beep/mergit-demo",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/odiseo159-beep/mergit-demo/issues/63",
-      "description": "Add `explorerUrl(kind, value)` in `src/explorer-url.js`: it builds the GIWA Sepolia explorer link that receipts point to.\n\n**Done when**\n- `explorerUrl(\"tx\", hash)` gives `https://sepolia-explorer.giwa.io/tx/<hash>`, `\"address\"` gives `/address/<address>`, `\"block\"` gives `/block/<number>`.\n- A tx hash must be `0x` plus 64 hex characters, an address `0x` plus 40, a block a whole number ≥ 0 (number or bigint). Anything else throws `RangeError`. An unknown `kind` throws `TypeError`.\n- Hashes and addresses come back lowercase.\n- Tests in `test/explorer-url.test.js` cover every case above, and `npm test` passes.\n\n---\n\n**Get paid**\n1. Claim your GitHub login with your wallet: https://www.mergit.xyz/claim\n2. Open one pull request with `Closes #63` in the description. If more than one bounty points at this issue, also add `Bounty: #<id>`.\n3. When it is merged with green CI, the Mergit agent pays your wallet and comments the receipt on the pull request.\n\n**Fund it.** Anyone can fund this issue"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in TypeScript and React. I can deliver the `explorerUrl` function and comprehensive test suite for your Mergit bounty immediately. My experience optimizing performance and building robust UIs for Zupper Commerce, where I reduced page load times by 25% through code splitting, ensures I write clean, efficient, and rigorously tested code. I will implement the exact validation logic for tx, address, and block inputs, ensuring all edge cases are handled with proper error throwing. I am ready to open a pull request with `Closes #63` right now for green CI and immediate payment. Check my work here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-11-28T02:05:48.456Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_customer-io-staff-software-engineer-backend",
-      "type": "remote_job",
-      "title": "Staff Software Engineer, Backend",
-      "companyOrClient": "Customer.io",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/customer-io-staff-software-engineer-backend",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Americas Remote\n&lt;/p&gt;\n\n&lt;p&gt;Hi, I'm Paul, VP of Engineering at &lt;a href=\"http://Customer.io\"&gt;Customer.io&lt;/a&gt;. We're looking for a staff engineer to set technical direction for the systems that move billions of messages a day. This isn't a role about shipping more, faster. It's about deciding what gets built, where the architecture needs to go next, and raising the ceiling for the engineers around you.&lt;/p&gt;\n&lt;h2&gt;About &lt;a href=\"http://Customer.io\"&gt;Customer.io&lt;/a&gt;&lt;/h2&gt;\n&lt;p&gt;Over 9,000 companies — from scrappy startups to global brands — use our platform to send billions of emails, push notifications, in-app messages, and SMS every day. &lt;a href=\"http://Customer.io\"&gt;Customer.io&lt;/a&gt; powers automated communication that people actually want to receive.&lt;/p&gt;\n&lt;p&gt;We help teams send smarter, more relevant messages using real-time behavioral data. Under the hood: Go, R"
-    },
-    "pitch": "Paul, Customer.io’s scale demands architectural precision, not just speed. As a Full Stack Engineer, I’ve built high-throughput systems like RMC ERP, managing complex dispatch workflows and real-time sensor feeds with Laravel and Vue 3. My experience with Redis caching and Redis-backed state management in the Yeshu Tours booking engine directly aligns with your need to optimize systems moving billions of messages. I focus on raising the engineering ceiling through robust architecture and performance optimization, ensuring your backend remains resilient under massive load. I am ready to contribute to your technical direction immediately. Let’s discuss how I can support your team’s next phase of growth. View my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-27T19:19:59.833Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "rok_1138187",
-      "type": "remote_job",
-      "title": "Senior Frontend Engineer",
-      "companyOrClient": "LastPass",
-      "budgetOrSalary": "Competitive Market Rate",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-lastpass-1138187",
-      "description": "   About LastPass  LastPass delivers Secure Access Essentials, helping individuals and organizations manage and protect access to AI, applications, and credentials straight from the browser. Trusted by more than 100,000 businesses and millions of users worldwide, LastPass blends strong security with everyday simplicity. From discovering unapproved AI and applications to reducing login friction and securing credentials across the business, LastPass delivers on its mission to give everyone seamless access to everything they need to work, move fast, and stay protected as their environments evolve. \n   Curious about our products? Visit our websiteÂ and  try it free! Â    \n  We welcome new ideas, support your growth, and recognize your value, if this aligns with what you are looking for in your next career move, Join Us!     LastPass is looking for a Senior Frontend Engineer:Â   \n In this role, you will evolve the LastPass browser extension. As a senior individual contributor, you will shap",
-      "tags": [
-        "programming"
-      ]
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance React and TypeScript applications. Your need for a Senior Frontend Engineer to evolve the LastPass browser extension aligns perfectly with my expertise in optimizing complex client-side architectures. At Zupper Commerce, I engineered 20+ reusable React components and reduced page load times by 25% through advanced memoization and code splitting—skills directly transferable to enhancing extension performance and user experience. I am ready to immediately contribute to your mission of securing credentials while minimizing login friction. Please review my work at https://cipher-vortex.vercel.app and let’s discuss how I can help drive impact for LastPass.",
-    "createdAt": "2026-11-27T19:19:51.340Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6646305607",
-      "type": "bounty",
-      "title": "[wildcard] Compile serial modular recurrences into ordered chunk transformers (limitlessprojects/Go-Hybrid)",
-      "companyOrClient": "GitHub: limitlessprojects/Go-Hybrid",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/4851",
-      "description": "### The idea, in a paragraph\r\n\r\nLet an opted-in Hybrid loop compile into an ordered tree of state transformers instead of requiring the programmer to split and thread its loop-carried state through tasks. Start with one deliberately narrow fragment: a single unsigned modular scalar updated as `s = a(input[i])*s + b(input[i])`, with immutable random-access input, total effect-free coefficient expressions independent of `s`, and only a final-state observation. Each contiguous chunk computes an immutable `(A,B)` describing `s -> A*s+B`; generated tasks may finish in any order, but the collector combines their summaries in **source order**. Require a checked syntactic extraction and a reference evaluator before emitting this backend. Fall back to the serial loop when extraction or the cost decision is inconclusive. This is an original standalone feasibility experiment, not a compiler implementation or an assertion that current Hybrid miscompiles anything.\r\n\r\n### Which assumption it breaks\r"
-    },
-    "pitch": "Hi, I’m Kiran S R. I specialize in high-performance backend systems and state management, making me a strong fit for the Go-Hybrid modular recurrence compilation bounty. My work on RMC ERP involved complex dispatch workflows and real-time sensor feed processing, where I optimized state threading and data flow to ensure deterministic, high-throughput operations. I understand the nuance of transforming loop-carried state into ordered, immutable summaries while maintaining source-order integrity. I can deliver a clean, tested PR implementing the checked syntactic extraction and reference evaluator immediately, ensuring a safe fallback to serial loops when inconclusive. Let’s get this compiled and verified. Check my portfolio at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-27T19:19:42.284Z",
     "deliveredToTelegram": true
   }
 ]
