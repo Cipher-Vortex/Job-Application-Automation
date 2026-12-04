@@ -1,6 +1,76 @@
 [
   {
     "opportunity": {
+      "id": "wwr_localize-senior-full-stack-product-engineer",
+      "type": "remote_job",
+      "title": "Senior Full Stack Product Engineer",
+      "companyOrClient": "Localize",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/localize-senior-full-stack-product-engineer",
+      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7382/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; United States\n&lt;/p&gt;\n\n&lt;p&gt;&lt;a href=\"https://localizejs.com/\"&gt;&lt;span&gt;Localize&lt;/span&gt;&lt;/a&gt;&lt;span&gt; is seeking an energetic, growth-minded &lt;/span&gt;&lt;b&gt;&lt;strong&gt;Senior Full Stack Product Engineer&lt;/strong&gt;&lt;/b&gt;&lt;span&gt; to join our US-based remote team.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;As a Senior Full Stack Product Engineer at Localize, you'll build what our customers and our business need. You'll measure your work by its effect on customers, revenue and the product, not by how interesting the technical solution is. That means starting with the problem, choosing the simplest approach that solves it well, and avoiding over-engineering or changes that don't clearly benefit customers or the business. When you pu"
+    },
+    "pitch": "Hi Localize team, I’m Kiran S R, a Bengaluru-based Full Stack Engineer specializing in React, Next.js, and TypeScript. Your focus on solving business problems with the simplest effective approach resonates with my work on Zupper Commerce, where I engineered 20+ reusable React components and optimized performance through memoization and code splitting to cut page load times by 25%. I prioritize measurable impact on user experience and revenue over technical complexity, ensuring every feature drives tangible business value. I am ready to bring this product-first mindset to your US-based remote team and start delivering high-impact solutions immediately. Please review my portfolio at https://cipher-vortex.vercel.app to see my recent work. Let’s connect to discuss how I can contribute to your next product milestone.",
+    "createdAt": "2026-12-04T21:54:51.430Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "wwr_airbnb-senior-software-engineer-payments",
+      "type": "remote_job",
+      "title": "Senior Software Engineer, Payments",
+      "companyOrClient": "Airbnb",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-software-engineer-payments",
+      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote, USA \n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;span&gt;Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;&lt;strong&gt;The Community You Will Join: &lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;The AirCover Insurance Platform team builds the systems behind AirCover, which includes Host liability insurance, Experiences liability insurance and Host damage protection. We are expanding insurance products across global markets and building the experimentation capabilities that help us understand and increase the share of Hosts and guests who are cov"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specialized in high-reliability systems. Your focus on AirCover’s global insurance expansion resonates with my experience scaling complex transactional workflows. At RMC ERP, I engineered a Laravel and Vue 3 platform handling real-time sensor feeds and critical dispatch logic, ensuring zero downtime for enterprise operations. Additionally, my work on Yeshu Tours & Travels involved building a robust booking engine with Redis caching and secure payment integrations, directly addressing the scalability and data integrity needs of a payments-focused team. I am ready to leverage my expertise in Node.js and TypeScript to help Airbnb optimize its insurance platform’s performance and reliability. Let’s connect to discuss how I can immediately contribute to your engineering goals. View my work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-04T21:54:49.983Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "wwr_databricks-forward-deployed-engineer",
+      "type": "remote_job",
+      "title": "Forward Deployed Engineer",
+      "companyOrClient": "Databricks",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/databricks-forward-deployed-engineer",
+      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote - Brazil; Sao Paulo, Brazil\n&lt;/p&gt;\n\n&lt;p&gt;CSQ128R152&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;About the Team&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;The Forward Deployed Engineering (FDE) team is a highly specialized, customer-facing software engineering team at Databricks. We work with Databricks most strategic customers to design, build, and productionize first-of-their-kind data and AI solutions.&amp;nbsp; This team is the right fit for you if you love working side-by-side with customers, collaborating with teammates, and pushing your curiosity across the latest trends in data, applications, and AI innovation.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Role Description&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;As a&amp;nbsp;&lt;strong&gt;Forward Deployed Engineer (FDE)&lt;/strong&gt;, you will embed directly with our most strategic customers to design and deliver custom fullstack applications and solutions on the Databricks Data Intelligence Pl"
+    },
+    "pitch": "Databricks FDE roles demand engineers who ship complex, production-grade fullstack applications directly with clients. I bring that exact capability, proven by building the RMC ERP system with Laravel, Vue 3, and Inertia.js. That enterprise platform handles critical sensor feeds and dispatch workflows, showcasing my ability to design robust, scalable architectures under real-world constraints. My background in React, Node.js, and Redis ensures I can rapidly prototype and productionize custom data and AI solutions on the Databricks Data Intelligence Platform. I am ready to embed with your strategic customers to deliver first-of-their-kind applications that drive immediate business value. Let’s discuss how I can contribute to your team’s success. You can review my full portfolio and technical details here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-04T21:54:49.082Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "wwr_reddit-front-end-software-engineer-consumer-engineering",
+      "type": "remote_job",
+      "title": "Front End Software Engineer, Consumer Engineering",
+      "companyOrClient": "Reddit",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering",
+      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote - United States\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;div class=\"c-message_kit__blocks c-message_kit__blocks--rich_text\"&gt;\n&lt;div class=\"c-message__message_blocks c-message__message_blocks--rich_text\"&gt;\n&lt;div class=\"p-block_kit_renderer\"&gt;\n&lt;div class=\"p-block_kit_renderer__block_wrapper p-block_kit_renderer__block_wrapper--first\"&gt;\n&lt;div class=\"p-rich_text_block\"&gt;\n&lt;div class=\"p-rich_text_section\"&gt;Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit &lt;a class=\"c-link\" href=\"http://www.redditinc.com/\"&gt;www.redd"
+    },
+    "pitch": "Hi Reddit Consumer Engineering Team,\n\nI am a Full Stack Engineer specializing in React.js, TypeScript, and performance optimization. I recently built 20+ reusable React components for Zupper Commerce, reducing page load times by 25% through memoization and code splitting. This directly aligns with your need for high-performance frontend solutions serving 130M+ daily users. I am ready to start immediately and deliver clean, scalable code that enhances user experience across your community platforms.\n\nPlease review my work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-04T21:54:48.259Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6794479882",
+      "type": "bounty",
+      "title": "[radar] SN open bounty 2026-12-04T14:40 (relayhop/sn-monetization-runtime)",
+      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1454",
+      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1625456\tStacker_Sports\t3\t396\t2100\t4\t2.3\t1448206\t3079\trecent@Stacker_Sports|top@Stacker_Sports\tOPEN_BOUNTY,LOW_COMP,SIGNAL\t🏈 Sunday Leaders Bounty • 2,100 sats\n```"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance React, Node.js, and TypeScript applications. I saw the relayhop/sn-monetization-runtime bounty and am ready to deliver a clean, functional PR with immediate turnaround. My experience optimizing frontend performance is directly relevant; I recently reduced page load times by 25% for Zupper Commerce using advanced memoization and code splitting. I can apply the same efficiency to your monetization runtime to ensure fast, reliable execution. I am confident I can resolve this specific issue quickly and effectively. Check out my work at https://cipher-vortex.vercel.app and let’s get this bounty closed out.",
+    "createdAt": "2026-12-04T21:54:47.488Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "hn_50759507",
       "type": "freelance",
       "title": "HN: CORTEX | REMOTE (UK) | Staff Engineer, Software Engineer, Product Engineer, Busi",
@@ -1357,117 +1427,6 @@
     },
     "pitch": "Hi Sardine team, I’m Kiran S R, a Full Stack Engineer specializing in high-throughput backend systems. Your need for real-time fraud detection and AML automation aligns perfectly with my work on RMC ERP, where I engineered a robust Laravel and Vue 3 platform processing complex sensor feeds and dispatch workflows with zero downtime. I leverage Redis caching and optimized REST APIs to handle large-scale data streams efficiently, ensuring the speed and reliability critical for securing 6 billion profiled devices. I bring extreme ownership and a focus on performance over hours, ready to integrate immediately into your remote-first culture. Let’s discuss how I can strengthen your backend infrastructure. View my work at https://cipher-vortex.vercel.app.",
     "createdAt": "2026-11-28T10:43:04.263Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "rok_1138212",
-      "type": "remote_job",
-      "title": "Senior Software Engineer",
-      "companyOrClient": "3Y Health",
-      "budgetOrSalary": "$150000k - $200000k",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-3y-health-1138212",
-      "description": " About 3Y Health  3Y Health is building the operating system for healthcare practices, an AI-native platform that helps clinicians start, run and grow their practice. We work as a managed services organization (MSO): along with the software, our operations team runs the back office for the clinics we partner with, including billing, insurance and compliance. We currently serve applied behavior analysis (ABA) therapy practices and are expanding into speech, occupational and physical therapy, and psychiatry.    About the role  Members of Technical Staff own features end to end. You'll work with the clinicians and operators who use what we build, scope the problem, design and build the solution across the stack, deploy it and follow how it performs in production. Our engineering team is flat, with no sub-teams, so you'll work across the whole platform. We build with AI coding agents every day and expect you to do the same.    What you'll do    Design and build AI agents and automated work",
-      "tags": [
-        "programming"
-      ]
-    },
-    "pitch": "Hi 3Y Health team,\n\nI’m a Full Stack Engineer specializing in building resilient, end-to-end platforms. Your need for a senior engineer who owns features across the stack aligns perfectly with my experience. I built RMC ERP, a complex enterprise system using Laravel and Vue 3 that managed real-time sensor feeds and intricate dispatch workflows, demonstrating my ability to handle high-stakes operational logic. Additionally, I optimized Zupper Commerce by reducing page loads by 25% through advanced React patterns, ensuring the performance your clinicians expect. I am comfortable working with AI coding agents to accelerate delivery. I’d love to discuss how I can immediately contribute to your AI-native healthcare platform. Please visit my portfolio at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-28T10:43:03.238Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "rok_1138202",
-      "type": "remote_job",
-      "title": "Senior Software Developer",
-      "companyOrClient": "Loopio Inc.",
-      "budgetOrSalary": "$125300k - $167000k",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-developer-loopio-inc-1138202",
-      "description": "  Take your career to new heights with Loopio! ðâ¨     Loopio is a workplace that unleashes learning &amp; growth opportunities for our Loopers. We provide autonomous, challenging work that allows each employee to master their craft. We attract and retain people who are naturally curious, have grit and are eager to grow and build their careers. At Loopio, we genuinely support each other, because true success comes from working as #oneteam.  Loopio is on the hunt for a  Senior Software Developer  with an AI engineering background who thrives on solving complex problems and is driven by curiosity. If you have taken LLM-based systems from idea to production and want your work to help leading organizations respond to RFPs faster and with more confidence, this is the role for you.  Youâll join a team of Engineers, ML practitioners, Product Managers, and Designers to design and ship AI-powered features, from agentic workflows that reason over long and messy documents to the evaluation ",
-      "tags": [
-        "dev",
-        "design",
-        "amazon",
-        "react",
-        "hr",
-        "python",
-        "education",
-        "docker",
-        "technical",
-        "customer support",
-        "transcribing",
-        "testing",
-        "marketing",
-        "web dev",
-        "exec",
-        "virtual assistant",
-        "javascript",
-        "elasticsearch",
-        "java",
-        "serverless",
-        "cloud",
-        "php",
-        "sql",
-        "typescript",
-        "node",
-        "ads",
-        "api",
-        "content writing",
-        "senior",
-        "ops",
-        "legal",
-        "medical",
-        "engineer",
-        "recruiter",
-        "backend",
-        "digital nomad"
-      ]
-    },
-    "pitch": "Loopio’s mission to accelerate RFP responses through AI resonates with my experience building production-grade LLM systems. I recently developed Cerebrum, an AI note-taking platform featuring a RAG architecture and Grok API integration, demonstrating my ability to take LLM-based systems from concept to deployment. My background in full-stack engineering with React, Node.js, and TypeScript ensures I can seamlessly integrate these AI features into your existing infrastructure. I am ready to tackle complex agentic workflows and contribute to your #oneteam culture immediately. Let’s discuss how I can help Loopio scale its AI capabilities. View my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-28T02:05:52.539Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6657332007",
-      "type": "bounty",
-      "title": "Make mergit_fund_link warn when the issue already has a live bounty (odiseo159-beep/mergit)",
-      "companyOrClient": "GitHub: odiseo159-beep/mergit",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/odiseo159-beep/mergit/issues/28",
-      "description": "**What this is for**\n\n`mergit_fund_link` in `mcp/tools.mjs` builds the /post link that funds an issue. It does not look at the chain, so an AI can hand a funder a link for an issue that is already funded. On Nov 26 that produced two bounties on one issue, 15 seconds apart. /post now blocks it, but the AI should say so before the funder even opens the page.\n\nIts text also says the page returns the `Bounty: #N` line \"to paste in the issue\". That line goes in the pull request.\n\n**What done looks like**\n\n- [ ] `fundLink` reads the live bounties on the chain (reuse `listBounties` and `isLive` from `agent/bounties.mjs`, do not copy them) and, if any live bounty points at that issue, returns `already_funded: [{ bounty, escrow, reward_eth, deadline }]` and a `warning` saying one bounty per issue.\n- [ ] If the chain cannot be read, it still returns the link, with `already_funded: null` and a note that it could not check.\n- [ ] `what_the_page_does` says the `Bounty: #N` line goes in the pull req"
-    },
-    "pitch": "Hi, I can resolve the `mergit_fund_link` bounty warning issue immediately. With deep expertise in Node.js and TypeScript, I will refactor `mcp/tools.mjs` to reuse `listBounties` and `isLive` from `agent/bounties.mjs`, ensuring the AI correctly warns when an issue is already funded. I will also handle chain-reading failures gracefully and correct the documentation regarding pull request placement. My recent work on the RMC ERP involved building complex, state-aware workflows with Laravel and Vue 3, proving my ability to handle precise backend logic and data integrity. I am ready to submit the PR today. Check my portfolio at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-28T02:05:51.298Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6657332529",
-      "type": "bounty",
-      "title": "Show escrow v3 and v4 payments on the builder record (odiseo159-beep/mergit)",
-      "companyOrClient": "GitHub: odiseo159-beep/mergit",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/odiseo159-beep/mergit/issues/29",
-      "description": "**What this is for**\n\n`site/p.html` is a builder's public record at mergit.xyz/p/<login>. It reads payments from escrow v1 and v2 only. Escrows v3 and v4 are deployed and have paid, and those payments do not appear.\n\n**What done looks like**\n\n- [ ] The escrow list in `site/p.html` adds v3 (`0x557ca3bae18c25438768ea2b5f8b7c1e57c4ecb0`) and v4 (`0x9968834566b8be8fb023e7c81e95597d713edf2b`), each payment labelled with its escrow, like v1 and v2 today.\n- [ ] A v4 payment that was credited instead of delivered (`PaymentCredited` to the developer for the full payout, same bounty) shows as \"credited, waiting to be withdrawn\", not as paid.\n- [ ] Payments still in their challenge window keep the existing pending label.\n- [ ] The explorer is read page by page, as for v1 and v2 today.\n- [ ] In the pull request, a screenshot of https://www.mergit.xyz/p/odiseo159-beep served from your branch, showing the v4 bounty #1 payment with its v4 label.\n\n**Where it goes**\n\n- `site/p.html` (and `site/media/` "
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer ready to deliver the `site/p.html` escrow update immediately. Having built complex state-driven dashboards for RMC ERP, I excel at integrating precise data logic and UI labeling. I can implement the v3 and v4 payment displays, handle the specific `PaymentCredited` status logic, and ensure the explorer remains paginated. I will submit a PR with the required screenshot of the v4 bounty label on your branch within 24 hours. Let’s get this bounty closed out efficiently. Check my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-28T02:05:50.324Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6657333234",
-      "type": "bounty",
-      "title": "Add formatDeadline: 1796447642 → \"Dec 5, 2026, 05:14 UTC\" (odiseo159-beep/mergit-demo)",
-      "companyOrClient": "GitHub: odiseo159-beep/mergit-demo",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/odiseo159-beep/mergit-demo/issues/62",
-      "description": "Add `formatDeadline(seconds)` in `src/format-deadline.js`: it turns an escrow deadline (Unix seconds) into the date people read on a receipt.\n\n**Done when**\n- `formatDeadline(1796447642)` gives `\"Dec 5, 2026, 05:14 UTC\"`. Always UTC, whatever the machine's time zone. Hours and minutes with two digits.\n- It accepts a `bigint` as well as a number (the chain returns `bigint`).\n- It throws `TypeError` for anything that is not a number or a bigint, and `RangeError` for a negative value or a number that is not a whole number.\n- Tests in `test/format-deadline.test.js` cover every case above, including one run with `TZ` set to another zone, and `npm test` passes.\n\n---\n\n**Get paid**\n1. Claim your GitHub login with your wallet: https://www.mergit.xyz/claim\n2. Open one pull request with `Closes #62` in the description. If more than one bounty points at this issue, also add `Bounty: #<id>`.\n3. When it is merged with green CI, the Mergit agent pays your wallet and comments the receipt on the pull r"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in TypeScript and robust JavaScript logic. I can immediately implement `formatDeadline` in `src/format-deline.js` to handle both `number` and `bigint` inputs, ensuring strict UTC formatting with two-digit hours and minutes. My background includes optimizing performance-critical components at Zupper Commerce, where I reduced page load times by 25% through precise code splitting and memoization, proving my ability to deliver clean, tested, and efficient solutions. I will submit a single PR closing #62 with comprehensive tests covering timezone independence and error handling, ensuring `npm test` passes with green CI. I am ready to start now for immediate delivery. You can view my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-28T02:05:49.361Z",
     "deliveredToTelegram": true
   }
 ]
