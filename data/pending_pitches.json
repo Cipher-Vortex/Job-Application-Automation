@@ -1,6 +1,60 @@
 [
   {
     "opportunity": {
+      "id": "rok_1138532",
+      "type": "remote_job",
+      "title": "Infrastructure Engineer",
+      "companyOrClient": "Maximum Technologies, Inc.",
+      "budgetOrSalary": "Competitive Market Rate",
+      "url": "https://remoteOK.com/remote-jobs/remote-infrastructure-engineer-maximum-technologies-inc-1138532",
+      "description": " Maximum is AI infrastructure for banks, delivering an operating system purpose-built for the next century of banking. By embedding intelligence natively at the foundation, Maximum empowers banks to automate complex operations, surface real-time insights, and drive growth with innovative financial products. The entire platform is engineered from the ground up to defend against modern, sophisticated threats protecting the bank and its customers.   About the Role   Maximumâs infrastructure is what every other team runs on: when it breaks, everything breaks. Weâre hiring an Infrastructure Engineer to help keep a fast-growing banking platform and network reliable, hardened, and moving forward.  Because we build core infrastructure for banks, a strong security mindset is non-negotiable here. Security isnât handed off to a separate team; itâs built into every cluster, network boundary, secret, and change we ship.  Youâll join a small, experienced infrastructure team with a large fo",
+      "tags": [
+        "redis",
+        "grafana",
+        "sys admin",
+        "infosec",
+        "python",
+        "customer support",
+        "dev",
+        "testing",
+        "marketing",
+        "exec",
+        "devops",
+        "finance",
+        "cloud",
+        "postgres",
+        "typescript",
+        "ops",
+        "golang",
+        "medical",
+        "engineer",
+        "linux",
+        "digital nomad"
+      ]
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer with deep expertise in Node.js, Redis, and TypeScript. Your need for a security-first infrastructure engineer aligns perfectly with my recent work on RMC ERP, where I engineered high-throughput dispatch workflows and real-time sensor feeds using Laravel and Vue 3. I specialize in building hardened, scalable systems that maintain reliability under pressure, ensuring zero downtime for critical operations. I bring a proactive approach to network boundaries and secret management, treating security as a core feature rather than an afterthought. I am ready to contribute immediately to keeping your banking platform reliable and hardened. Let’s discuss how I can support your infrastructure team. Check my work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-05T03:18:33.879Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "rok_1138533",
+      "type": "remote_job",
+      "title": "Senior Backend Engineer, Core Engagement",
+      "companyOrClient": "Raya",
+      "budgetOrSalary": "Competitive Market Rate",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-core-engagement-raya-1138533",
+      "description": " \n Senior Backend Engineers at Raya love building and operating server software and have been recognized as leaders in past roles. The ideal candidate will have had 6+ years of experience and grown within their organization, demonstrating both results and leadership. You will join the Core Engagement team at an impactful time of high growth. \n Core Engagement owns how members build meaningful connections, spanning our Home experience, Profiles, Messaging, and Push Notifications. \n We prioritize learning and teamwork and love giving people the opportunity to champion solutions to big challenges and grow into better versions of themselves. A great candidate is excited to support the backend team's initiatives. They are diligent and they design software architecture in a scalable manner. Finally, they believe in Raya's vision, which is to enrich lives by fostering relationships through quality, in person interactions. \n We offer comprehensive medical and dental coverage, $50 a day food de",
+      "tags": [
+        "programming"
+      ]
+    },
+    "pitch": "Hi Raya team, I’m Kiran S R, a Bengaluru-based engineer specializing in scalable backend architecture with Node.js, Express, and Redis. I see that Core Engagement owns critical user-facing systems like Messaging and Push Notifications, requiring robust, high-availability infrastructure. My experience aligns perfectly with this need; for instance, I engineered the backend for Yeshu Tours & Travels, implementing Redis caching and real-time WhatsApp integrations to handle high-traffic booking flows efficiently. I also built the complex workflow logic for RMC ERP, demonstrating my ability to design systems that scale with enterprise demands. I am eager to bring this technical rigor and leadership mindset to your high-growth phase. Let’s discuss how I can immediately support your backend initiatives. View my work: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-05T03:18:32.554Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "wwr_localize-senior-full-stack-product-engineer",
       "type": "remote_job",
       "title": "Senior Full Stack Product Engineer",
@@ -1396,37 +1450,6 @@
     },
     "pitch": "Hi Stacker_Sports team, I can deliver the SN monetization runtime integration for your open bounty immediately. As a Full Stack Engineer specializing in Node.js, TypeScript, and high-performance APIs, I have the precise technical stack required to build robust, scalable runtime components. My recent work on Zupper Commerce, where I optimized React performance by 25% through advanced memoization and code splitting, demonstrates my ability to deliver efficient, production-ready code under tight deadlines. I am ready to start working on the relayhop/sn-monetization-runtime repository right now to ensure a quick, high-quality PR delivery. Let’s get this bounty closed out efficiently. Check my work at https://cipher-vortex.vercel.app.",
     "createdAt": "2026-11-28T18:39:36.325Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_smartsheet-software-engineer-ii-ai-experience-remote-eligible",
-      "type": "remote_job",
-      "title": "Software Engineer II, AI Experience (Remote Eligible)",
-      "companyOrClient": "Smartsheet",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-ai-experience-remote-eligible",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt;  -REMOTE, USA-\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinking. That is magic at work, and it’s what we show up for every day.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;Smart Assist is Smartsheet's AI agent for work management, used by enterprise customers to analyze, create, and act on their work. AI Experiences builds the orchestration for Smart Assist and the user-facing implementations that expose Smartsheet's Intelligent Work capabilities to any AI surface, so users can reach the right intelligence at the right time through a coherent, reliable exp"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in React, TypeScript, and AI integration. I saw your opening for Software Engineer II, AI Experience, and my work on Cerebrum—where I built an AI note-taking platform using RAG architecture and the Grok API—directly aligns with Smartsheet’s mission to orchestrate AI agents for work management. Additionally, my performance optimization work at Zupper Commerce, which cut page load times by 25% through memoization, ensures the responsive, coherent user experiences your enterprise customers expect. I am ready to leverage my expertise in building scalable, intelligent frontends to help Smartsheet deliver \"magic at work.\" Let’s connect to discuss how I can contribute to the AI Experiences team. You can view my full portfolio here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-11-28T10:43:05.085Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "rok_1138211",
-      "type": "remote_job",
-      "title": "Software Engineer - Backend",
-      "companyOrClient": "Sardine",
-      "budgetOrSalary": "$3000000k - $5000000k",
-      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-backend-sardine-1138211",
-      "description": "  Who we are:   Sardine is the leading agentic risk platform for fighting financial crime. Our integrated solution unifies data across risk teams to help organizations stop fraud in real time, prevent AI-driven attacks, and automate fraud and AML operations. Sardineâs platform is strengthened by one of the fastest-growing fraud consortiums in the market, spanning more than 6 billion profiled devices, 800 million consumers, and 3 million businesses worldwide. Leading companies including FIS, GoDaddy, Intuit, Edward Jones, ZoomInfo, and Checkout.com rely on Sardine to secure and grow trust in their products.     Our culture:     We hire talented, self-motivated individuals with extreme ownership and high growth orientation.     We value performance and not hours worked. We believe you shouldn't have to miss your family dinner, your kid's school play, friends get-together, or doctor's appointments for the sake of adhering to an arbitrary work schedule.    We're a remote-first team sprea",
-      "tags": [
-        "programming"
-      ]
-    },
-    "pitch": "Hi Sardine team, I’m Kiran S R, a Full Stack Engineer specializing in high-throughput backend systems. Your need for real-time fraud detection and AML automation aligns perfectly with my work on RMC ERP, where I engineered a robust Laravel and Vue 3 platform processing complex sensor feeds and dispatch workflows with zero downtime. I leverage Redis caching and optimized REST APIs to handle large-scale data streams efficiently, ensuring the speed and reliability critical for securing 6 billion profiled devices. I bring extreme ownership and a focus on performance over hours, ready to integrate immediately into your remote-first culture. Let’s discuss how I can strengthen your backend infrastructure. View my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-28T10:43:04.263Z",
     "deliveredToTelegram": true
   }
 ]
