@@ -1,6 +1,68 @@
 [
   {
     "opportunity": {
+      "id": "wwr_pinterest-sr-staff-software-engineer-ai-platform",
+      "type": "remote_job",
+      "title": "Sr. Staff Software Engineer, AI Platform",
+      "companyOrClient": "Pinterest",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-ai-platform?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Palo Alto, CA, US; Remote, US\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;strong&gt;About Pinterest:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.&lt;/p&gt;\n&lt;p&gt;Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the&amp;nbsp;&lt;a href=\"https://www.pinterestcareers.com/our-life/pinflex/\"&gt;flexibility&lt;/a&gt; to do your best work. Creating a career you love? It’s Possible.&lt;/p&gt;\n&lt;p&gt;At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and w"
+    },
+    "pitch": "Hi Pinterest,\n\nI am a Full Stack Engineer specializing in high-performance frontend architectures and AI integration. I recently built Cerebrum, an AI note-taking platform leveraging Grok API and RAG architectures, directly mirroring your mission to make AI a powerful partner for creativity.\n\nMy expertise in optimizing React and Next.js applications is proven; at Zupper Commerce, I engineered 20+ reusable components and reduced page load times by 25% through advanced memoization and code splitting. I am eager to bring this same focus on scalability and user experience to your AI Platform team.\n\nLet’s discuss how I can contribute to your next big initiative. View my work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-05T12:24:41.558Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "wwr_zoominfo-technologies-llc-principal-software-engineer-applied-ai",
+      "type": "remote_job",
+      "title": "Principal Software Engineer (Applied AI)",
+      "companyOrClient": "ZoomInfo Technologies LLC",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-software-engineer-applied-ai?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-front-end-programming-jobs",
+      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote-US-WA\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;ZoomInfo is where careers accelerate. We move fast, think boldly, and empower you to do the best work of your life. You’ll be surrounded by teammates who care deeply, challenge each other, and celebrate wins. With tools that amplify your impact and a culture that backs your ambition, you won’t just contribute. You’ll make things happen fast.&lt;/p&gt;&lt;/div&gt;&lt;div class=\"MuiBox-root css-79elbk\"&gt;\n&lt;div class=\"markdown-wrapper\"&gt;\n&lt;p class=\"markdown-p\"&gt;You’ll set the technical direction for the agentic AI platform that enables teams across ZoomInfo to compose, evaluate, and deploy intelligent agents. Your work will help accelerate feature delivery and create measurable business impact.&lt;/p&gt;\n&lt;p class=\"markdown-p\"&gt;As a principal engineer, you’ll lead the design and evolution of foundational platform capabilities—from multi-agent orchestrat"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance React and Node.js systems. I see you need a Principal Engineer to drive the architecture of ZoomInfo’s agentic AI platform. My recent work on Cerebrum, an AI note-taking platform built with RAG architecture and the Grok API, directly mirrors your need for robust multi-agent orchestration and evaluation systems. Additionally, my optimization work on Zupper Commerce, where I reduced page load times by 25% through advanced code splitting, demonstrates my commitment to scalable, high-velocity engineering. I am ready to apply this expertise to accelerate your feature delivery and create measurable business impact immediately. Please review my portfolio at https://cipher-vortex.vercel.app to see more of my technical depth.",
+    "createdAt": "2026-12-05T12:24:40.746Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "rok_1138556",
+      "type": "remote_job",
+      "title": "Software Engineer, Developer Relations",
+      "companyOrClient": "Vultr",
+      "budgetOrSalary": "Competitive Market Rate",
+      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-developer-relations-vultr-1138556",
+      "description": " Who We Are  Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage solutions. In December 2024 Vultr announced an equity financing at a $3.5 billion valuation. Founded by David Aninowsky and self-funded for over a decade, Vultr has grown to become the worldâs largest privately-held cloud infrastructure company.   Vultr Cares     Medical Insurance stipend paid annually     Professional Development Reimbursement     9 Company-Paid Holidays     Generous Leave Policy + 1 month paid sabbatical every 5 years + Anniversary Bonus each year    First year remote office setup + reimbursement per quarter each subsequent year for new equipment    Internet reimbursement  ",
+      "tags": [
+        "marketing"
+      ]
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in React, Next.js, and Node.js. I see the Developer Relations role at Vultr requires someone who can bridge the gap between complex cloud infrastructure and developer experience. My work with Yeshu Tours & Travels, where I architected a high-traffic booking engine with Redis caching and real-time integrations, demonstrates my ability to build robust, scalable systems that developers and users rely on. I excel at creating clean, reusable code and documenting technical solutions clearly. I am ready to leverage my expertise in high-performance web applications to contribute to Vultr’s mission of making cloud infrastructure accessible. Please review my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-05T12:24:39.813Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "rok_1138559",
+      "type": "remote_job",
+      "title": "Principal Software Engineer, Runtime (Seattle Preferred)",
+      "companyOrClient": "Docker",
+      "budgetOrSalary": "Competitive Market Rate",
+      "url": "https://remoteOK.com/remote-jobs/remote-principal-software-engineer-runtime-seattle-preferred-docker-1138559",
+      "description": "  About Docker   Docker is the platform at the center of how intelligent software gets built. For more than a decade, Docker has helped millions of developers and thousands of organizations build, ship, and run software consistently across any environment. Today, Docker extends that same trust to the AI era.  Docker Hardened Images  form the foundation agentic code is built on, local and cloud  Docker Sandboxes  isolate where agents run, and  Docker AI Governance  sets enterprise-wide policy. Together, they give builders and organizations the confidence to adopt any model, tool, or agent without compromising security, governance, or control.   _______________________________________________________________________     The Role   The Runtime is the common layer that runs and manages workloads, like sandboxed AI agents, for local and cloud sandboxes. It aims to expand over time to solve for other products adding more functionality as needed. This gives users a common experience and featu",
+      "tags": [
+        "programming"
+      ]
+    },
+    "pitch": "Hi Docker team, I’m Kiran S R, a Full Stack Engineer specializing in Node.js, Redis, and high-performance system architecture. Your need for a robust Runtime layer to manage sandboxed AI agents aligns perfectly with my experience building scalable, state-managed systems. I recently architected the Yeshu Tours & Travels platform, implementing Redis caching and complex workflow logic to ensure sub-second response times under heavy load. I also optimized Zupper Commerce, reducing page load times by 25% through strategic code splitting. I am ready to apply this expertise to Docker’s Runtime, ensuring secure, efficient execution for local and cloud sandboxes. Let’s discuss how I can contribute to your AI infrastructure goals. You can review my work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-05T12:24:38.642Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "rok_1138532",
       "type": "remote_job",
       "title": "Infrastructure Engineer",
@@ -1394,62 +1456,6 @@
     },
     "pitch": "Hi hanzoai team, I’m Kiran S R, a Full Stack Engineer ready to tackle the hanzo/mobile bounty immediately. My experience with Zupper Commerce, where I optimized React performance by 25% through code splitting and memoization, directly translates to resolving the build errors and layout bugs you need fixed. I am proficient in the Expo/React Native ecosystem and can verify every command in your onboarding guide on real devices and emulators. I will submit PRs with reproducible test outputs and fix any dark-mode contrast or navigation issues found during QA. I can start right now and deliver a clean, tested PR quickly. Let’s get this shipped. Check my work here: https://cipher-vortex.vercel.app",
     "createdAt": "2026-11-29T07:48:50.890Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6641792321",
-      "type": "bounty",
-      "title": "[Intern] Build a reference open-source App Mod (`@hanzo/mod`) mounted into the `@hanzo/app` siderail (hanzoai/app)",
-      "companyOrClient": "GitHub: hanzoai/app",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/hanzoai/app/issues/140",
-      "description": "**Track:** Pod D — Desktop, Mobile & Web (Task #39)\n**Onboarding Guide:** https://docs.hanzo.ai/docs/contributing/oss-onboarding\n**Bounty Program:** https://hanzo.ai/bounty\n\n## Objective\nFollow `https://docs.hanzo.ai/docs/apps/mods` to create a clean reference App Mod (e.g., Local Cluster & Runtime Status viewer) using `@hanzo/mod`, `@hanzo/iam/react`, `@hanzo/ai/react`, and `@hanzo/ui`, mounted directly into the `@hanzo/app` siderail.\n\n## Getting Started\n```bash\ngit clone https://github.com/hanzoai/app.git && cd app\n```\nQuick build / test command: `pnpm install && pnpm build`\n\n## Acceptance Criteria (Definition of Done)\n- [ ] Ship a working example App Mod demonstrating route registration, siderail entry, top bar controls, and authenticated `/v1` calls.\n- [ ] Fix any type, peer-dependency, or mounting friction encountered in `@hanzo/app`.\n- [ ] Paste reproducible build/test output in your PR description and reference this issue (`Closes #<number>`).\n- [ ] If you hit any broken setup s"
-    },
-    "pitch": "I’m Kiran S R, a Full Stack Engineer specializing in React, TypeScript, and complex UI architectures. I can immediately deliver the reference App Mod for `@hanzo/mod`, ensuring seamless integration with `@hanzo/iam/react` and `@hanzo/ui`. My work on Zupper Commerce demonstrates my ability to optimize React component performance and manage complex state, directly translating to fixing mounting friction and ensuring type-safe, high-quality code for your siderail. I’ll handle the full stack from route registration to authenticated `/v1` calls, providing reproducible build outputs that meet your strict acceptance criteria. I’m ready to start now and submit a clean, merged PR within 24 hours to unblock your Pod D track. Check my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-29T07:48:50.123Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6664303075",
-      "type": "bounty",
-      "title": "fix: resolve #1 ([madin-ll/bounty-pipeline-e2e-verify#1] 💎 Bounty $50: parse_durat) (madin-ll/bounty-pipeline-e2e-verify)",
-      "companyOrClient": "GitHub: madin-ll/bounty-pipeline-e2e-verify",
-      "budgetOrSalary": "$50",
-      "url": "https://github.com/madin-ll/bounty-pipeline-e2e-verify/pull/12",
-      "description": "Closes #1\n\n/claim #1\n\n### Summary\n1. **Files to modify**\n   - Required: `duration_utils.py`\n   - Recommended regression coverage: `tests/test_duration_utils.py`\n\n2. **Root cause**\n   - In `duration_utils.py`, `_UNITS` (lines 8–13) is missing the `\"d\"` mapping.\n   - `parse_duration` already matches `d` via regex `(\\d+)([wdhms])`, but line 19’s `if unit in _UNITS` silently drops it because `\"d\"` is absent.\n\n3. **Fix**\n   - Add `\"d\": 86400` to `_UNITS` and update the supported-units comment.\n   - Existing `w`, `h`, `m`, `s` behavior is unchanged.\n   - `parse_duration(\"1d\")` becomes `86400`; `parse_duration(\"2d4h\")` becomes `187200`.\n\n```diff\n--- a/duration_utils.py\n+++ b/duration_utils.py\n@@ -7,7 +7,8 @@\n-# Seconds per unit. Supported: weeks, hours, minutes, seconds.\n+# Seconds per unit. Supported: weeks, days, hours, minutes, seconds.\n _UNITS = {\n     \"w\": 604800,\n+    \"d\": 86400,\n     \"h\": 3600,\n     \"m\": 60,\n     \"s\": 1,\n }\n```\n\nOptional regression tests:\n\n```diff\n--- a/tests/test_dura"
-    },
-    "pitch": "Hi, I can resolve this bounty immediately. The issue is a missing `\"d\"` mapping in `duration_utils.py` causing day-based durations to be silently dropped. I will add the `86400` constant, update the documentation, and implement the requested regression tests to ensure `parse_duration(\"1d\")` returns the correct value without breaking existing logic.\n\nAs a Full Stack Engineer, I prioritize precise, tested code. For example, in my recent work optimizing Zupper Commerce, I implemented rigorous performance and regression testing that reduced page load times by 25% while maintaining stability. I am ready to submit a clean, verified PR for this fix today.\n\nPlease let me know if you would like me to proceed with the claim. You can view my recent work and technical approach at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-29T00:12:46.135Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_airbnb-software-engineer-payments",
-      "type": "remote_job",
-      "title": "Software Engineer, Payments",
-      "companyOrClient": "Airbnb",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/airbnb-software-engineer-payments",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote, USA\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;span&gt;Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;&lt;strong&gt;The Community You Will Join: &lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span&gt;The AirCover Insurance Platform team builds the systems behind AirCover, which includes Host liability insurance, Experiences liability insurance and Host damage protection. We are expanding insurance products across global markets and building the experimentation capabilities that help us understand and increase the share of Hosts and guests "
-    },
-    "pitch": "I build high-stakes financial and transactional systems that demand zero downtime. For Airbnb’s AirCover Insurance Platform, my work on Yeshu Tours & Travels is directly relevant; I engineered a full-scale booking engine handling complex payment flows, Redis caching for speed, and real-time WhatsApp integrations. This experience mirrors the precision required for global insurance products and liability processing. I also optimized Zupper Commerce’s frontend by 25% through memoization, ensuring snappy user experiences even under heavy load. I am ready to deploy my expertise in React, Node.js, and secure API architecture to help your team scale insurance capabilities efficiently. Let’s connect to discuss how I can contribute to your next sprint. You can view my technical portfolio here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-11-28T18:39:37.328Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6667270981",
-      "type": "bounty",
-      "title": "[radar] SN open bounty 2026-11-28T15:24 (relayhop/sn-monetization-runtime)",
-      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1445",
-      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1622115\tStacker_Sports\t3\t1100\t2100\t6\t3.3\t1448206\t3035\trecent@Stacker_Sports|top@Stacker_Sports\tOPEN_BOUNTY,HOT,SIGNAL,SELF_POST_OPP\t🏈 Sunday Leaders Bounty • 2,100 sats\n1621872\tStacker_Sports\t3\t1151\t2100\t8\t22.3\t232181\t4473\trecent@Stacker_Sports|top@Stacker_Sports\tOPEN_BOUNTY,HOT,SELF_POST_OPP\tWeekly Random Sports Pick 'em\n```"
-    },
-    "pitch": "Hi Stacker_Sports team, I can deliver the SN monetization runtime integration for your open bounty immediately. As a Full Stack Engineer specializing in Node.js, TypeScript, and high-performance APIs, I have the precise technical stack required to build robust, scalable runtime components. My recent work on Zupper Commerce, where I optimized React performance by 25% through advanced memoization and code splitting, demonstrates my ability to deliver efficient, production-ready code under tight deadlines. I am ready to start working on the relayhop/sn-monetization-runtime repository right now to ensure a quick, high-quality PR delivery. Let’s get this bounty closed out efficiently. Check my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-28T18:39:36.325Z",
     "deliveredToTelegram": true
   }
 ]
