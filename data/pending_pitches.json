@@ -1,6 +1,62 @@
 [
   {
     "opportunity": {
+      "id": "wwr_miratech-middle-full-stack-engineer-react-java",
+      "type": "remote_job",
+      "title": "Middle Full-Stack Engineer (React, Java)",
+      "companyOrClient": "Miratech",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/miratech-middle-full-stack-engineer-react-java?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7420/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; New York, NY, United States\n&lt;/p&gt;\n\n&lt;h3&gt;Company Description&lt;/h3&gt;&lt;p&gt;Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's largest enterprises. By partnering with both large and small players, we stay at the leading edge of technology, remain nimble even as a global leader, and create technology that helps our clients further enhance their business. We are a values-driven organization and our culture of Relentless Performance has enabled over 99% of Miratech's engagements to succeed by meeting or exceeding our scope, schedule, and/or budget objectives since our inception in 1989.&lt;br&gt;\nMirate"
+    },
+    "pitch": "Hi Miratech Team,\n\nI am a Bengaluru-based Full Stack Engineer specializing in high-performance React and TypeScript applications. Your need for a Middle Full-Stack Engineer aligns perfectly with my recent work at Zupper Commerce, where I engineered 20+ reusable React components and optimized architecture to reduce page load times by 25% through strategic memoization and code splitting. My deep expertise in Next.js, Node.js, and REST APIs ensures I can immediately contribute to your enterprise digital transformation goals with precision and speed. I am ready to hit the ground running and deliver measurable performance improvements from day one. Please review my portfolio at https://cipher-vortex.vercel.app to see my technical impact in action.",
+    "createdAt": "2026-12-05T20:46:59.847Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "wwr_pinterest-sr-staff-software-engineer-data-product-platform",
+      "type": "remote_job",
+      "title": "Sr. Staff Software Engineer, Data Product Platform",
+      "companyOrClient": "Pinterest",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-data-product-platform?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; San Francisco, CA, US; Remote, US\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;strong&gt;About Pinterest:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.&lt;/p&gt;\n&lt;p&gt;Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the&amp;nbsp;&lt;a href=\"https://www.pinterestcareers.com/our-life/pinflex/\"&gt;flexibility&lt;/a&gt; to do your best work. Creating a career you love? It’s Possible.&lt;/p&gt;\n&lt;p&gt;At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, a"
+    },
+    "pitch": "Hi Pinterest team,\n\nI’m Kiran S R, a Full Stack Engineer specializing in high-performance frontend architecture and scalable backend systems. Your search for a Sr. Staff Software Engineer aligns perfectly with my experience building complex, data-heavy platforms. At Zupper Commerce, I engineered 20+ reusable React components and implemented advanced memoization and code splitting strategies, reducing page load times by 25% for millions of users. I also built the Cerebrum AI note-taking platform using RAG architectures and Grok API, directly addressing Pinterest’s focus on AI-augmented creativity. I am ready to leverage my expertise in Next.js, TypeScript, and Node.js to drive immediate performance improvements and robust data product development for your team. You can view my work and technical credentials at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-05T20:46:55.843Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "wwr_pinterest-sr-staff-software-engineer-notifications-growth-platform",
+      "type": "remote_job",
+      "title": "Sr. Staff Software Engineer, Notifications &amp; Growth Platform",
+      "companyOrClient": "Pinterest",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-notifications-growth-platform?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; San Francisco, CA, US; Remote, US\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;strong&gt;About Pinterest:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.&lt;/p&gt;\n&lt;p&gt;Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the&amp;nbsp;&lt;a href=\"https://www.pinterestcareers.com/our-life/pinflex/\"&gt;flexibility&lt;/a&gt; to do your best work. Creating a career you love? It’s Possible.&lt;/p&gt;\n&lt;p&gt;At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, a"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance React and Node.js architectures. Your focus on Notifications and Growth resonates with my recent work on Yeshu Tours & Travels, where I engineered a robust booking engine featuring Redis caching and real-time WhatsApp integrations to handle complex user workflows. I also optimized Zupper Commerce by reducing page load times by 25% through advanced memoization and code splitting, ensuring seamless scalability. I am eager to bring this same precision to Pinterest’s growth platform, leveraging my experience with REST APIs and state management to build resilient, high-impact features. I am available for an immediate remote start and ready to contribute to your mission of amplifying user inspiration. Please review my portfolio at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-05T20:46:55.059Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6813584951",
+      "type": "bounty",
+      "title": "[radar] SN open bounty 2026-12-05T15:29 (relayhop/sn-monetization-runtime)",
+      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1455",
+      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1625631\tStacker_Sports\t3\t1480\t2100\t9\t23.2\t232181\t4484\trecent@Stacker_Sports|top@Stacker_Sports\tOPEN_BOUNTY,HOT,SELF_POST_OPP\tWeekly Random Sports Pick 'em\n1625456\tStacker_Sports\t3\t586\t2100\t8\t27.1\t1448206\t3081\trecent@Stacker_Sports\tOPEN_BOUNTY,SELF_POST_OPP\t🏈 Sunday Leaders Bounty • 2,100 sats\n```"
+    },
+    "pitch": "Hello, I’m Kiran S R, a Full Stack Engineer specializing in high-performance React and Node.js applications. I see you’re seeking a developer for the relayhop/sn-monetization-runtime bounty. My experience building the Yeshu Tours & Travels booking engine, which integrates complex transaction flows with Redis caching and real-time data handling, directly aligns with the technical demands of a monetization runtime. I deliver production-ready code with a focus on scalability and low-latency performance, ensuring your reward system is robust and efficient. I can submit a complete PR with tested functionality within 24 hours of acceptance. Let’s get this bounty closed out quickly and effectively. Check my portfolio at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-05T20:46:54.248Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "wwr_pinterest-sr-staff-software-engineer-ai-platform",
       "type": "remote_job",
       "title": "Sr. Staff Software Engineer, AI Platform",
@@ -1400,62 +1456,6 @@
     },
     "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer based in Bengaluru. I can deliver the `parseFundCommand` implementation for the mergit-demo repository immediately. My background includes building robust, high-performance systems like the Yeshu Tours & Travels booking engine, where I optimized data handling and ensured strict input validation for critical workflows. I am proficient in JavaScript/TypeScript and can implement the required regex parsing, case-insensitive matching, and URL normalization while strictly adhering to the `parseEth` dependency and `RangeError` constraints. I am ready to submit a clean, tested PR today to resolve this bounty. Please review my work at https://cipher-vortex.vercel.app.",
     "createdAt": "2026-11-29T07:48:56.182Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6641791659",
-      "type": "bounty",
-      "title": "[Intern] Offline-first `hanzo-bot onboard` wired to local `engine` (`:1234`) + `cloud` (`:8080`) (hanzoai/bot)",
-      "companyOrClient": "GitHub: hanzoai/bot",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/hanzoai/bot/issues/96",
-      "description": "**Track:** Pod C — AI, Engine & MCP (Task #28)\n**Onboarding Guide:** https://docs.hanzo.ai/docs/contributing/oss-onboarding\n**Bounty Program:** https://hanzo.ai/bounty\n\n## Objective\nInstall `@hanzo/bot`, run `hanzo-bot onboard` pointed exclusively at local `hanzoai/engine` and `hanzoai/cloud` (zero hosted API key), and fix any hardcoded cloud URLs or onboarding friction.\n\n## Getting Started\n```bash\ngit clone https://github.com/hanzoai/bot.git && cd bot\n```\nQuick build / test command: `pnpm install && pnpm test`\n\n## Acceptance Criteria (Definition of Done)\n- [ ] Verify full offline onboarding and local tool execution against `:1234` and `:8080`.\n- [ ] Add regression tests covering local-only configuration without hosted credentials.\n- [ ] Paste reproducible build/test output in your PR description and reference this issue (`Closes #<number>`).\n- [ ] If you hit any broken setup step or unclear docs along the way, include a quick fix in `README.md` or open a companion PR on `hanzoai/docs`"
-    },
-    "pitch": "Hi HanzoAI team,\n\nI’m Kiran S R, a Full Stack Engineer specializing in Node.js and TypeScript, ready to tackle this offline-first `hanzo-bot` bounty immediately. My experience building scalable, locally-optimized systems is directly relevant to your requirements. At Zupper Commerce, I engineered 20+ reusable React components and implemented memoization and code splitting to reduce page load times by 25%, demonstrating my ability to optimize performance and ensure robust local execution without external dependencies. I have the technical proficiency to verify local tool execution against `:1234` and `:8080`, implement the necessary regression tests, and refine documentation to eliminate onboarding friction. I can deliver a complete PR with reproducible build outputs within 24 hours. Check my portfolio at https://cipher-vortex.vercel.app to view my technical depth, and let’s get this bounty closed.",
-    "createdAt": "2026-11-29T07:48:55.398Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6641792039",
-      "type": "bounty",
-      "title": "[Intern] Standalone Tauri desktop build & cross-OS QA (macOS, Linux, Windows) (hanzoai/dev)",
-      "companyOrClient": "GitHub: hanzoai/dev",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/hanzoai/dev/issues/106",
-      "description": "**Track:** Pod D — Desktop, Mobile & Web (Task #34)\n**Onboarding Guide:** https://docs.hanzo.ai/docs/contributing/oss-onboarding\n**Bounty Program:** https://hanzo.ai/bounty\n\n## Objective\nClone `hanzoai/dev`, run `pnpm install && pnpm run build:desktop`, launch the standalone desktop binary, test Hanzo ID login + guest local mode, workspace opening, and embedded terminal across OSes.\n\n## Getting Started\n```bash\ngit clone https://github.com/hanzoai/dev.git && cd dev\n```\nQuick build / test command: `pnpm install && pnpm run build:desktop`\n\n## Acceptance Criteria (Definition of Done)\n- [ ] Confirm clean Tauri build and launch on macOS, Linux, or Windows.\n- [ ] Test both signed-in and 'Continue without signing in' local flows and file/fix any UI or IPC bugs.\n- [ ] Paste reproducible build/test output in your PR description and reference this issue (`Closes #<number>`).\n- [ ] If you hit any broken setup step or unclear docs along the way, include a quick fix in `README.md` or open a companio"
-    },
-    "pitch": "Hello,\n\nI am Kiran S R, a Full Stack Engineer ready to deliver the Tauri desktop build and cross-OS QA for hanzoai/dev immediately. My background in high-performance frontend optimization, specifically reducing page load times by 25% through memoization and code splitting on Zupper Commerce, ensures I can efficiently diagnose and fix UI or IPC bugs in your embedded terminal and workspace flows. I am proficient in Node.js and modern tooling, allowing me to execute `pnpm run build:desktop` and validate both signed-in and guest local modes across macOS, Linux, and Windows without delay. I will submit a PR with reproducible build output and any necessary documentation fixes within 24 hours. Please review my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-29T07:48:54.527Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6641792139",
-      "type": "bounty",
-      "title": "[Intern] Local Cloud (`hanzo up`) & local Engine (`:1234`) endpoint switcher QA (hanzoai/desktop)",
-      "companyOrClient": "GitHub: hanzoai/desktop",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/hanzoai/desktop/issues/67",
-      "description": "**Track:** Pod D — Desktop, Mobile & Web (Task #36)\n**Onboarding Guide:** https://docs.hanzo.ai/docs/contributing/oss-onboarding\n**Bounty Program:** https://hanzo.ai/bounty\n\n## Objective\nBuild `hanzoai/desktop`, configure it to point at local `hanzo up` (`http://127.0.0.1:8080`) and local `hanzoai/engine` (`http://127.0.0.1:1234`), verify chat/dev/model-picker work cleanly offline, and fix any hardcoded production URLs.\n\n## Getting Started\n```bash\ngit clone https://github.com/hanzoai/desktop.git && cd desktop\n```\nQuick build / test command: `pnpm install && pnpm test`\n\n## Acceptance Criteria (Definition of Done)\n- [ ] Verify Settings -> Cloud API Endpoint switches cleanly to local Cloud and persists across restarts.\n- [ ] Fix any hardcoded `api.hanzo.ai` assumptions that break local-only mode.\n- [ ] Paste reproducible build/test output in your PR description and reference this issue (`Closes #<number>`).\n- [ ] If you hit any broken setup step or unclear docs along the way, include a qu"
-    },
-    "pitch": "I can deliver the `hanzoai/desktop` QA and endpoint switcher fix immediately. My work on Yeshu Tours & Travels involved building a full-stack booking engine with Redis caching and complex API integrations, demonstrating the exact proficiency needed to debug hardcoded production URLs and ensure clean offline switching for local `hanzo up` and `:1234` endpoints. I am proficient in TypeScript and React, ensuring I can verify the Settings persistence and fix any `api.hanzo.ai` assumptions with precision. I will provide a PR with reproducible build/test output and reference the issue as required. Ready to start now to meet the acceptance criteria. You can review my full stack expertise and projects at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-29T07:48:51.670Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6641792243",
-      "type": "bounty",
-      "title": "[Intern] Android APK/ADB & iOS Xcode USB end-to-end install and UX QA (hanzoai/mobile)",
-      "companyOrClient": "GitHub: hanzoai/mobile",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/hanzoai/mobile/issues/2",
-      "description": "**Track:** Pod D — Desktop, Mobile & Web (Task #37)\n**Onboarding Guide:** https://docs.hanzo.ai/docs/contributing/oss-onboarding\n**Bounty Program:** https://hanzo.ai/bounty\n\n## Objective\nFollow `https://docs.hanzo.ai/docs/apps/mobile` step-by-step to install `hanzo-android.apk` (OTA + `adb`), build from source (`npx expo run:android` / Xcode USB on iOS), test Chat, Voice Mode, and paired desktop sessions, and fix any build or layout bugs.\n\n## Getting Started\n```bash\ngit clone https://github.com/hanzoai/mobile.git && cd mobile\n```\nQuick build / test command: `pnpm install && npx expo run:android --variant release`\n\n## Acceptance Criteria (Definition of Done)\n- [ ] Verify every command in `docs.hanzo.ai/docs/apps/mobile` works verbatim on a real device or emulator.\n- [ ] Submit PR(s) fixing any build error, dark-mode contrast issue, or navigation bug.\n- [ ] Paste reproducible build/test output in your PR description and reference this issue (`Closes #<number>`).\n- [ ] If you hit any brok"
-    },
-    "pitch": "Hi hanzoai team, I’m Kiran S R, a Full Stack Engineer ready to tackle the hanzo/mobile bounty immediately. My experience with Zupper Commerce, where I optimized React performance by 25% through code splitting and memoization, directly translates to resolving the build errors and layout bugs you need fixed. I am proficient in the Expo/React Native ecosystem and can verify every command in your onboarding guide on real devices and emulators. I will submit PRs with reproducible test outputs and fix any dark-mode contrast or navigation issues found during QA. I can start right now and deliver a clean, tested PR quickly. Let’s get this shipped. Check my work here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-11-29T07:48:50.890Z",
     "deliveredToTelegram": true
   }
 ]
