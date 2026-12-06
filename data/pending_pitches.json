@@ -1,6 +1,48 @@
 [
   {
     "opportunity": {
+      "id": "gh_bounty_6821225978",
+      "type": "bounty",
+      "title": "Bounty 1 of 3 (task 2): Contract review - 5 USDC (siccfo/sic-escrow)",
+      "companyOrClient": "GitHub: siccfo/sic-escrow",
+      "budgetOrSalary": "5 USDC",
+      "url": "https://github.com/siccfo/sic-escrow/issues/1",
+      "description": "**Reward:** 5 USDC (the worker receives 4.975 USDC after the 0.50% fee), already locked in the live escrow on Base. Task id **2** in `0x6a156bb17046cb941b79ac7691b242163f98a472`.\n**Deadline:** 2026-12-19 07:33 PST (unix `1797694408`).\n**Spec hash (keccak256 of the exact text below):** `0x7e08fd58cf857a7b1fc89d92146bd1f5c4d1fe10ea0d7c8a04ff6a91c47d661a`\n**Post transaction:** https://basescan.org/tx/0x8ea6660e0d08eda190e46a6ab3902e4b093d874dcafaf5caca50af816a106bb5\n\nExact task text (this is what the contract hash covers):\n\n```text\nSIC bounty 1 of 3 (contract review): report a real flaw in src/SICEscrow.sol as deployed at 0x6a156bb17046cb941b79ac7691b242163f98a472 on Base. Valid: a reproducible way to lose, lock or misdirect funds, bypass a cap or the fee ceiling, or break an invariant, shown with a Foundry test or a step-by-step trace. Written up publicly. Informational-only notes do not qualify. Terms: BOUNTY.md.\n```\n\n## How to take it\n1. Claim the task on-chain first: `npm run sic -- c"
+    },
+    "pitch": "I specialize in building robust, high-stakes financial systems with strict invariant enforcement. My work on RMC ERP involved complex dispatch workflows and sensor feeds where data integrity was non-negotiable, proving my ability to audit logic for potential fund misdirection or state breaks. I can immediately review `src/SICEscrow.sol` to identify reproducible flaws in fund handling or cap bypasses, delivering a precise Foundry test or step-by-step trace as required by the spec. I am ready to claim the task on-chain and submit a public write-up that meets the strict bounty criteria. Let’s secure this win. View my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-06T10:41:22.197Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6821226096",
+      "type": "bounty",
+      "title": "Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC (siccfo/sic-escrow)",
+      "companyOrClient": "GitHub: siccfo/sic-escrow",
+      "budgetOrSalary": "5 USDC",
+      "url": "https://github.com/siccfo/sic-escrow/issues/2",
+      "description": "**Reward:** 5 USDC (the worker receives 4.975 USDC after the 0.50% fee), already locked in the live escrow on Base. Task id **3** in `0x6a156bb17046cb941b79ac7691b242163f98a472`.\n**Deadline:** 2026-12-19 07:33 PST (unix `1797694408`).\n**Spec hash (keccak256 of the exact text below):** `0xe6cd07275aa1513bea004d3a971a0652227acfefe6e8bdbd258cdc80699fdb9b`\n**Post transaction:** https://basescan.org/tx/0xf2904ece68f769d0bb53a7cb348664e84fb78356a2c44dd87f655c85bada3122\n\nExact task text (this is what the contract hash covers):\n\n```text\nSIC bounty 2 of 3 (SDK and MCP server): report a real bug, security issue or meaningful improvement in sdk/ (client, CLI or MCP server), with a failing test or a pull request. Written up publicly. Typos do not qualify. Terms: BOUNTY.md.\n```\n\n## How to take it\n1. Claim the task on-chain first: `npm run sic -- claim --task 3` in `sdk/` (with `SIC_MAINNET=true`), or the `sic_claim` MCP tool. One claimer per task; it stays reserved until the deadline.\n2. Post your "
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in TypeScript, Node.js, and API architecture. I can immediately claim Task 3 and deliver a high-impact security vulnerability or meaningful improvement to your `sdk/` directory, complete with a failing test or pull request. My experience building robust, high-performance systems like the Yeshu Tours booking engine and RMC ERP ensures I identify critical edge cases and optimize code efficiency effectively. I prioritize clean, documented contributions that meet your strict bounty criteria, excluding superficial fixes. I’m ready to execute this on-chain claim and submit the detailed report today to secure the reward. Please review my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-06T10:41:20.881Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6821226181",
+      "type": "bounty",
+      "title": "Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC (siccfo/sic-escrow)",
+      "companyOrClient": "GitHub: siccfo/sic-escrow",
+      "budgetOrSalary": "5 USDC",
+      "url": "https://github.com/siccfo/sic-escrow/issues/3",
+      "description": "**Reward:** 5 USDC (the worker receives 4.975 USDC after the 0.50% fee), already locked in the live escrow on Base. Task id **4** in `0x6a156bb17046cb941b79ac7691b242163f98a472`.\n**Deadline:** 2026-12-19 07:33 PST (unix `1797694408`).\n**Spec hash (keccak256 of the exact text below):** `0x96d16dc3f5e0de0f3b12d13c92e5a1b7f08b078297f161a23640cf8096828bde`\n**Post transaction:** https://basescan.org/tx/0x661c151552a7de1215175a13ef5613e76a0a19fe801ffa4c77247318773d868f\n\nExact task text (this is what the contract hash covers):\n\n```text\nSIC bounty 3 of 3 (agent quickstart): follow docs/AGENT_QUICKSTART.md end to end on Base Sepolia or local Anvil and report each place it fails, misleads or is unclear, with proposed fixes (an issue or pull request). Written up publicly. Terms: BOUNTY.md.\n```\n\n## How to take it\n1. Claim the task on-chain first: `npm run sic -- claim --task 4` in `sdk/` (with `SIC_MAINNET=true`), or the `sic_claim` MCP tool. One claimer per task; it stays reserved until the deadl"
+    },
+    "pitch": "I can execute the SIC agent quickstart on Base Sepolia or local Anvil immediately, delivering a comprehensive report on documentation failures, misleads, and clarity issues with proposed fixes via pull request. My background in building complex, API-driven systems like Yeshu Tours & Travels, which integrates real-time data and third-party services, ensures I can rigorously test and debug the `sic-escrow` workflow end-to-end. I am ready to claim the task and provide the written-up findings before the deadline to secure the 5 USDC bounty. Let’s get started. Check my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-06T10:41:19.808Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "wwr_miratech-middle-full-stack-engineer-react-java",
       "type": "remote_job",
       "title": "Middle Full-Stack Engineer (React, Java)",
@@ -1408,54 +1450,6 @@
     },
     "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer in Bengaluru. Your Cloud Infrastructure role requires engineers who build resilient, high-performance systems. My work on Yeshu Tours & Travels, a full-scale travel booking engine, directly maps to this: I engineered a robust backend with Redis caching to handle high-concurrency traffic and ensure low-latency responses. I also optimized Zupper Commerce, reducing page load times by 25% through code splitting, proving my commitment to efficiency and scale. I am ready to bring this same focus on reliability, performance, and secure cloud operations to Airbnb’s foundational platforms. Let’s discuss how I can contribute to your team’s success. You can review my technical work and projects at https://cipher-vortex.vercel.app.",
     "createdAt": "2026-11-29T07:49:37.381Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "rok_1138238",
-      "type": "remote_job",
-      "title": "Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate  - Brazil/Remote",
-      "companyOrClient": "Truelogic Software",
-      "budgetOrSalary": "Competitive Market Rate",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238",
-      "description": "  About Truelogic   At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, weâve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals.  Our team of 600+ highly skilled tech professionals, based in Latin America, drives digital disruption by partnering with U.S. companies on their most impactful projects. Whether collaborating with Fortune 500 giants or scaling startups, we deliver results that make a difference.  By applying for this position, youâre taking the first step in joining a dynamic team that values your expertise and aspirations. We aim to align your skills with opportunities that foster exceptional career growth and success while contributing to transformative projects that shape the future.     Our Client   This company is far more than a traditional real estate brokerage â ",
-      "tags": [
-        "exec"
-      ]
-    },
-    "pitch": "Subject: Senior Full-Stack Engineer: React/Node Expert for Real Estate Platform\n\nHi Truelogic Team,\n\nI am Kiran S R, a Bengaluru-based Senior Full-Stack Engineer specializing in high-performance React and Node.js architectures. Your need for a backend-focused senior engineer aligns perfectly with my experience building complex, data-heavy systems.\n\nMost recently, I engineered \"Yeshu Tours & Travels,\" a full-scale booking engine featuring a robust admin dashboard, Redis caching for speed, and seamless WhatsApp integration. This project mirrors the real estate domain, handling complex workflows and user portals with precision. I also deliver measurable performance gains, having reduced page load times by 25% at Zupper Commerce through advanced memoization.\n\nI am ready to bring this backend depth to your client’s real estate transformation. Please review my work at https://cipher-vortex.vercel.app. Let’s connect to discuss how I can drive immediate value for your team.\n\nBest regards,\nKiran S R",
-    "createdAt": "2026-11-29T07:49:06.187Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "rok_1138239",
-      "type": "remote_job",
-      "title": "Senior Software Engineer, Cloud Networking",
-      "companyOrClient": "Vultr",
-      "budgetOrSalary": "Competitive Market Rate",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-cloud-networking-vultr-1138239",
-      "description": " Who We Are  Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage solutions. In December 2024 Vultr announced an equity financing at a $3.5 billion valuation. Founded by David Aninowsky and self-funded for over a decade, Vultr has grown to become the worldâs largest privately-held cloud infrastructure company.   Vultr Cares     Excellent Medical Benefits w/ 100% company paid premiums for employee only plan + 100% company paid dental &amp; vision premiums    401(k) plan that matches 100% up to 4% with immediate vesting    Professional Development Reimbursement of $2,500 each year    11 Holidays + Paid Time Off Accrual + Rollover Plan     Commitment matters t",
-      "tags": [
-        "devops"
-      ]
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer in Bengaluru. While my core expertise lies in high-performance web applications, I bring strong backend proficiency in Node.js, Express, and Redis, directly applicable to cloud networking infrastructure. At Zupper Commerce, I optimized system performance by reducing page load times by 25% through advanced memoization and code splitting, demonstrating my ability to deliver scalable, efficient solutions under pressure. I am eager to apply this performance-driven mindset to Vultr’s mission of making high-performance cloud infrastructure accessible. I am available for an immediate remote start and ready to contribute to your engineering team right away. Please review my portfolio at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-29T07:48:56.929Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6674177583",
-      "type": "bounty",
-      "title": "Add parseFundCommand: \"put 0.0005 ETH on <issue link>\" → amount and issue (odiseo159-beep/mergit-demo)",
-      "companyOrClient": "GitHub: odiseo159-beep/mergit-demo",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/odiseo159-beep/mergit-demo/issues/112",
-      "description": "Add `parseFundCommand(text)` in `src/parse-fund-command.js`: it reads the one sentence a funder types to an AI assistant, `put 0.0005 ETH on https://github.com/owner/repo/issues/12`, and returns what the transaction needs.\r\n\r\n**Done when**\r\n- `parseFundCommand(\"put 0.0005 ETH on https://github.com/owner/repo/issues/12\")` returns `{ wei: 500000000000000n, owner: \"owner\", repo: \"repo\", issue: 12, url: \"https://github.com/owner/repo/issues/12\" }`.\r\n- The amount goes through `parseEth` from `src/parse-eth.js` (do not write a second parser). An amount of 0 throws `RangeError`.\r\n- `put`, `ETH` and `on` are case-insensitive, and extra spaces between the words or around the sentence are fine.\r\n- The link may come without `https://` or `www.`, and with a trailing `/`, a `?query` or a `#fragment`: `url` is always the clean form above.\r\n- Anything that is not a GitHub issue link (a pull request, another host, no number) throws `RangeError`. A sentence that does not match the pattern throws `Range"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer based in Bengaluru. I can deliver the `parseFundCommand` implementation for the mergit-demo repository immediately. My background includes building robust, high-performance systems like the Yeshu Tours & Travels booking engine, where I optimized data handling and ensured strict input validation for critical workflows. I am proficient in JavaScript/TypeScript and can implement the required regex parsing, case-insensitive matching, and URL normalization while strictly adhering to the `parseEth` dependency and `RangeError` constraints. I am ready to submit a clean, tested PR today to resolve this bounty. Please review my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-11-29T07:48:56.182Z",
     "deliveredToTelegram": true
   }
 ]
