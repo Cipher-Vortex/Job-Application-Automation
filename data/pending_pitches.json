@@ -1,6 +1,93 @@
 [
   {
     "opportunity": {
+      "id": "hn_50808083",
+      "type": "freelance",
+      "title": "HN: Acquill | Accounting Product Specialist (CPA); engineers, designers, marketers |",
+      "companyOrClient": "Hacker News YC / Startup Founder",
+      "budgetOrSalary": "Direct Contract / Competitive",
+      "url": "https://news.ycombinator.com/item?id=50808083",
+      "description": "Acquill | Accounting Product Specialist (CPA); engineers, designers, marketers | REMOTE (Canada, US, UK, Australia, New Zealand) | Full-time |  https:&#x2F;&#x2F;acquill.com&#x2F;careers  Acquill is an AI agent for accounting firms. It runs on the accountant&#x27;s own Windows PC and works in the programs they already use: Excel, QuickBooks Online, Sage, tax software such as TaxCycle, and any website. It reconciles, prepares and drafts, with every figure sourced. Small, early team, built in Toronto. Accounting Product Specialist (CPA), US$85k-$120k: teach the agent to do bookkeeping, close and year-end work to a reviewer&#x27;s standard. You&#x27;ll write the procedures and checklists it follows, review its output on test files and build realistic test companies. CPA, CA or ACCA, with 4+ years in practice or industry. Apply:  https:&#x2F;&#x2F;acquill.com&#x2F;careers&#x2F;accounting-product-specialist-cp...  We&#x27;re also hiring engineers (full-stack, AI agent, Windows desktop autom"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer in Bengaluru specializing in building robust, scalable applications. I noticed Acquill is hiring engineers for their AI agent platform. My experience aligns directly with your needs for full-stack and Windows desktop automation. I recently built RMC ERP using Laravel, Vue 3, and Inertia.js, managing complex dispatch workflows and real-time sensor feeds. This project required precise data handling and automated processing, mirroring the rigorous standards needed for accounting automation. I also optimized Zupper Commerce, reducing page load times by 25% through advanced React techniques. I am ready to contribute to your Toronto-based team remotely, ensuring high-quality code delivery for your core product. Please review my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-08T21:43:04.683Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "wwr_seeq-senior-backend-software-engineer-ai",
+      "type": "remote_job",
+      "title": "Senior Backend Software Engineer - AI",
+      "companyOrClient": "Seeq",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/seeq-senior-backend-software-engineer-ai?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7486/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; United States\n&lt;/p&gt;\n\n&lt;p&gt;Seeq builds advanced analytics software for customers in process manufacturing industries such as pharmaceuticals, mining, renewables, and energy — organizations with massive amounts of time-series and event data from industrial operations.&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;We are a fully remote company that has operated this way from the start, using tools like Zoom, Slack, and our homegrown Qube virtual office to collaborate as if we were in the same building. Our teams iterate using agile practices and care deeply about clear communication, shared learning, and delivering software that exceeds customer expectations.&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Role Overview&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The Senior Backend Softw"
+    },
+    "pitch": "Hi Seeq Hiring Team,\n\nI am a Full Stack Engineer with deep experience in high-performance backend systems and data-intensive applications. For your Senior Backend AI role, my work on the RMC ERP is directly relevant; I architected a Laravel and Vue 3 system handling real-time sensor feeds and complex dispatch workflows, ensuring robust data processing for industrial operations. I also optimized performance by 25% using memoization and code splitting, a skillset that translates perfectly to efficient API design for massive time-series data. I thrive in remote, agile environments and am ready to contribute to your advanced analytics platform immediately. Please review my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-08T21:43:03.875Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "wwr_mercury-senior-software-engineer-treasury",
+      "type": "remote_job",
+      "title": "Senior Software Engineer - Treasury",
+      "companyOrClient": "Mercury",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-treasury?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7552/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States\n&lt;/p&gt;\n\n&lt;p&gt;In Renaissance Florence, wealthy merchants faced a dilemma: where could they safely store their gold without it sitting idle. The Medici family offered a radical alternative. They invited individuals to deposit their gold and other assets with their institution, promising not only secure storage but also active deployment in trade and finance and accessible when needed. This groundbreaking approach allowed depositors to earn tangible returns on their wealth, offering a sophisticated alternative to traditional, static storage. The spirit of innovation and financial ingenuity that defined Renaissance Florence finds a powerful echo in the modern startup world.&amp;nbsp;&lt"
+    },
+    "pitch": "Mercury’s treasury systems demand the same precision and robustness as enterprise-grade financial infrastructure. As a Full Stack Engineer, I specialize in building secure, high-performance applications using TypeScript, React, and Node.js. My work on RMC ERP, an enterprise system managing complex dispatch workflows and real-time sensor feeds with Laravel and Vue 3, directly mirrors the data integrity and workflow automation required for treasury operations. I also optimized Zupper Commerce, reducing page load times by 25% through strategic code splitting, ensuring your users experience seamless financial interactions. I am ready to deploy these skills to enhance Mercury’s platform immediately. Let’s discuss how I can contribute to your engineering team. View my work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-08T21:42:54.756Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "rok_1138728",
+      "type": "remote_job",
+      "title": "Full Stack Java Engineer",
+      "companyOrClient": "Miratech",
+      "budgetOrSalary": "Competitive Market Rate",
+      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-java-engineer-miratech-1138728",
+      "description": " Company Description  Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's largest enterprises. By partnering with both large and small players, we stay at the leading edge of technology, remain nimble even as a global leader, and create technology that helps our clients further enhance their business. We are a values-drivenÂ organizationÂ and our culture of Relentless Performance has enabled over 99% ofÂ Miratech'sÂ engagements to succeed by meeting or exceeding our scope, schedule, and/or budgetÂ objectivesÂ since ourÂ inceptionÂ in 1989.Â  \nMiratech has coverage across 5 continents andÂ operatesÂ in over 25 countries around the world. Miratech retainsÂ nearly 1000Â full-time professionals, and our annual growth rate exceeds 25%.  Job Description  We are looking for a  Full Stack Engineer  to design, develop, and support ",
+      "tags": [
+        "programming"
+      ]
+    },
+    "pitch": "Hi Miratech,\n\nI am a Full Stack Engineer based in Bengaluru, specializing in building scalable enterprise applications. While my core expertise lies in the JavaScript/TypeScript ecosystem, I bring proven experience in complex system architecture and performance optimization. For instance, at RMC ERP, I engineered a robust Laravel and Vue 3 platform managing critical sensor feeds and dispatch workflows, ensuring high availability for enterprise operations. I have also reduced page load times by 25% at Zupper Commerce through advanced memoization and code splitting. I am eager to bring this same rigor and speed to your digital transformation initiatives. Let’s connect to discuss how I can contribute to your team’s relentless performance goals. You can view my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-08T21:42:51.558Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6875685526",
+      "type": "bounty",
+      "title": "🎯 Bounty Alert: 17 New Opportunityies found (Rohank143/BountyScout)",
+      "companyOrClient": "GitHub: Rohank143/BountyScout",
+      "budgetOrSalary": "$50",
+      "url": "https://github.com/Rohank143/BountyScout/issues/180",
+      "description": "### Active Bounty Scan Results\n\n**Scan Time:** 2026-12-08 16:24 UTC\n\n#### 1. [Community bounty: Active inference and epistemic planning benchmark](https://github.com/hanzoai/research/issues/5)\n- **Repository:** [hanzoai/research](https://github.com/hanzoai/research)\n- **Comments:** 2\n- **Last Updated:** 2026-12-08T16:23:29Z\n\n#### 2. [SMTChecker false negative (CHC): internal function-pointer call silently modelled as a no-op](https://github.com/argotorg/solidity/issues/17400)\n- **Repository:** [argotorg/solidity](https://github.com/argotorg/solidity)\n- **Comments:** 0\n- **Last Updated:** 2026-12-08T16:22:36Z\n\n#### 3. [SMTChecker false negative (BMC): storage writes of a recursive internal call are dropped silently](https://github.com/argotorg/solidity/issues/17399)\n- **Repository:** [argotorg/solidity](https://github.com/argotorg/solidity)\n- **Comments:** 0\n- **Last Updated:** 2026-12-08T16:22:33Z\n\n#### 4. [SMTChecker false negative (CHC): cross-contract getter proved stable across a s"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance React and Node.js applications. I noticed your bounty regarding the new opportunities scan. While I primarily build robust web infrastructure, my experience optimizing complex data flows makes me a strong fit for frontend or API integration tasks within these projects. For instance, I engineered the Yeshu Tours & Travels booking engine, implementing Redis caching and WebSocket integrations to handle real-time data with zero downtime. I can deliver immediate, clean code contributions or PRs to address specific technical challenges in the listed repositories, ensuring you get rapid, high-quality results. Let’s discuss how I can help you secure this bounty efficiently. Check my work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-08T21:42:50.749Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6868314742",
+      "type": "bounty",
+      "title": "[100 JNZ] Discord bot example (janzeerOrg/janzeer-sdk-ts)",
+      "companyOrClient": "GitHub: janzeerOrg/janzeer-sdk-ts",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/janzeerOrg/janzeer-sdk-ts/issues/12",
+      "description": "**What to do:** `examples/discord-bot/` with its own `package.json`, `bot.ts` and `README.md` (discord.js, slash commands).\n\n- `/block`: the latest block (height, hash, transactions, age). `/balance <address>`: the JNZ balance, after validating the address with the SDK. `/tx <hash>`: status and, when final, the block.\n- An optional `/watch <address>` that posts in the channel when that address receives a transfer (WebSocket subscription, see `examples/02-subscribe-address-activity.ts`), with `/unwatch`.\n- Read-only: the bot holds no key and sends no transaction. The token comes from the environment; nothing secret in the repository.\n- README: creating the Discord application, the permissions needed, running it.\n\n**Acceptance:** `npm install && npm start` in the folder runs the bot against mainnet; a screenshot of each command's answer is in the pull request; `tsc --noEmit` passes for the example.\n\nNo AI attribution trailers in commits, please.\n\nQuestions before you start: https://t.me/"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer with deep expertise in TypeScript and Node.js. I can deliver the `janzeer-sdk-ts` Discord bot example immediately, ensuring `tsc --noEmit` passes and the bot runs against mainnet with zero secrets in the repo.\n\nMy recent work on Zupper Commerce, where I optimized React performance and built robust, reusable components, demonstrates my ability to write clean, maintainable code that meets strict acceptance criteria. I have extensive experience with REST APIs and real-time data handling, making me well-suited for implementing the required slash commands and WebSocket subscriptions.\n\nI can submit a ready-to-merge PR with all necessary documentation and screenshots today. Check my portfolio at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-08T21:42:49.908Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "wwr_mercury-senior-software-engineer-investments",
       "type": "remote_job",
       "title": "Senior Software Engineer - Investments",
@@ -1398,90 +1485,6 @@
     },
     "pitch": "Hi Airbnb Passport & Commerce team, I’m a Full Stack Engineer specializing in high-performance web applications using React, TypeScript, and Node.js. I recently built \"Yeshu Tours & Travels,\" a full-scale booking engine featuring a customer portal, admin dashboard, and Redis caching, directly mirroring the commerce and transaction flows your team manages. Additionally, my work on \"Zupper Commerce\" optimized page load times by 25% through code splitting, ensuring the scalability and speed critical for Airbnb’s global user base. I am ready to leverage my experience in building robust, high-traffic platforms to support your account and commerce infrastructure immediately. Please review my work at https://cipher-vortex.vercel.app to see how I can contribute to your next release.",
     "createdAt": "2026-12-02T03:55:55.433Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_airbnb-software-engineer-profile-community-web",
-      "type": "remote_job",
-      "title": "Software Engineer, Profile &amp; Community, Web",
-      "companyOrClient": "Airbnb",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/airbnb-software-engineer-profile-community-web",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote, USA\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;span&gt;Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;h4&gt;&lt;strong&gt;The Community You Will Join&amp;nbsp;&lt;/strong&gt;&lt;/h4&gt;\n&lt;p&gt;As a Web Engineer on the Profile &amp;amp; Community team within Airbnb’s Passport &amp;amp; Commerce organization, you’ll help build the social layer of Airbnb: a trusted social graph of real-world connections, the social features built on top of it, and the foundations that let people connect with the travelers they know and the people they meet along the way. The tea"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance web applications. Your focus on building Airbnb’s social layer and trusted community graph aligns perfectly with my experience. At Zupper Commerce, I engineered 20+ reusable React components and optimized page load times by 25% through memoization and code splitting, directly improving user engagement and retention. I also built the customer portal for Yeshu Tours & Travels, managing complex user interactions and real-time data via Redis. I am ready to leverage my expertise in React, TypeScript, and Next.js to enhance Airbnb’s social features and drive immediate value. I’d love to discuss how I can contribute to the Profile & Community team. Please view my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-02T03:55:45.237Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_clover-health-senior-software-engineer-agentic-ai",
-      "type": "remote_job",
-      "title": "Senior Software Engineer, Agentic AI",
-      "companyOrClient": "Clover Health",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-agentic-ai",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote - USA\n&lt;/p&gt;\n\n&lt;p&gt;&lt;em&gt;Clover is reinventing health insurance by working to keep people healthier.&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;We value diversity in backgrounds and experiences. Healthcare is a universal concern, and we need people from all backgrounds and walks of life to help build the future of healthcare. Clover's engineering team is empathetic, caring, and supportive. We are deliberate about the team and culture we are building. We seek engineers who are strong in their own work and care deeply about supporting each other's growth.&lt;/p&gt;\n&lt;p&gt;We are looking for a senior software engineer to make Counterpart Health's existing customer-facing platform agentic. You will build applied AI systems that retrieve relevant information, call tools, and help healthcare users complete meaningful work. You will work with engineers, data scientists, and healthcare professionals, with ownership across data pi"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance React, TypeScript, and AI-integrated systems. I see you need a senior engineer to make Counterpart Health’s platform agentic. My recent work on Cerebrum, an AI note-taking platform using RAG architecture and LLM APIs, directly aligns with building systems that retrieve relevant information and execute tool calls. Additionally, my experience optimizing complex data workflows in RMC ERP proves my ability to handle enterprise-grade reliability and real-time data processing. I am ready to leverage my full-stack expertise and AI integration skills to deliver robust, scalable agentic features for Clover Health. Let’s connect to discuss how I can contribute to your team’s mission. You can view my portfolio here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-02T03:55:35.039Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_clover-health-senior-software-engineer-interoperability",
-      "type": "remote_job",
-      "title": "Senior Software Engineer, Interoperability",
-      "companyOrClient": "Clover Health",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-interoperability",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote - USA\n&lt;/p&gt;\n\n&lt;p&gt;&lt;em&gt;Clover is reinventing health insurance by working to keep people healthier.&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;We value diversity — in backgrounds and in experiences. Healthcare is a universal concern, and we need people from all backgrounds and swaths of life to help build the future of healthcare. Clover's engineering team is empathetic, caring, and supportive. We are deliberate and self-reflective about the engineering team and culture that we are building, seeking engineers that are not only strong in their own aptitudes but care deeply about supporting each other's growth.&lt;/p&gt;\n&lt;p&gt;We are looking for senior software engineers that want to solve many different kinds of problems. You will work with other engineers, data scientists, and healthcare professionals and build tools to improve the health of real people.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;As a Senior Software Engineer, yo"
-    },
-    "pitch": "Clover Health’s mission to reinvent insurance through robust interoperability aligns perfectly with my expertise in building complex, data-heavy enterprise systems. At RMC ERP, I engineered a Laravel and Vue 3 platform handling real-time sensor feeds and intricate dispatch workflows, demonstrating my ability to manage high-stakes data integration and system reliability. My background in Node.js, Redis caching, and REST APIs ensures I can tackle the diverse technical challenges of connecting disparate healthcare systems efficiently. I am eager to bring this precision to your remote engineering team, ensuring seamless data flow that directly impacts patient health outcomes. Let’s discuss how I can contribute to Clover’s technical infrastructure. View my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-02T03:55:26.829Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_bounteous-ai-application-architect-engineer-ai-lead-backend-architecture-contract",
-      "type": "remote_job",
-      "title": "AI Application Architect/Engineer (AI Lead &amp; Backend Architecture) - (Contract)",
-      "companyOrClient": "Bounteous",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/bounteous-ai-application-architect-engineer-ai-lead-backend-architecture-contract",
-      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7260/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; United States\n&lt;/p&gt;\n\n&lt;div&gt;&lt;span&gt;Bounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products, platforms, and processes. With more than 5,000 team members worldwide, Bounteous delivers AI that sticks, powering adoption and outcomes that move organizations from experimentation to true transformation. Bounteous is backed by New Mountain Capital, a New York-based growth-oriented investment firm that emphasizes business building.&lt;/span&gt;&lt;/div&gt;&lt;div&gt;\n&lt;p&gt;This role will be responsible for driving the overall technology vision, AI strategy, solution architecture, and engineering executi"
-    },
-    "pitch": "Hi Bounteous team,\n\nI am Kiran S R, a Full Stack Engineer specializing in scalable backend architectures and AI integration. Your need for an AI Application Architect aligns perfectly with my experience building enterprise-grade systems. At RMC ERP, I architected a complex Laravel and Vue 3 platform handling real-time sensor feeds and intricate dispatch workflows, demonstrating my ability to manage high-stakes data pipelines. Additionally, I recently deployed Cerebrum, an AI note-taking platform leveraging RAG architecture and Grok API, proving my proficiency in modern AI solution design. I am ready to drive your technology vision and execute robust engineering solutions immediately. Please review my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-02T03:55:16.152Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_warner-music-group-senior-software-engineer-financial-operations-engineering",
-      "type": "remote_job",
-      "title": "Senior Software Engineer,  Financial Operations Engineering",
-      "companyOrClient": "Warner Music Group",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/warner-music-group-senior-software-engineer-financial-operations-engineering",
-      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7272/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Ontario\n&lt;/p&gt;\n\n&lt;div&gt;&lt;span&gt;At Warner Music Group, we’re a global collective of music makers and music lovers, tech innovators and inspired entrepreneurs, game-changing creatives and passionate team members. Here, we turn dreams into stardom and audiences into fans. We are guided by three core values that underpin everything we do across all our diverse businesses:&amp;nbsp;&lt;/span&gt;&lt;/div&gt;\n&lt;div&gt;&lt;span&gt;&amp;nbsp;&lt;/span&gt;&lt;/div&gt;\n&lt;div&gt;&lt;span&gt;• &lt;strong&gt;Curiosity&lt;/strong&gt;: We do our best work when we’re immersing ourselves in culture and breaking through barriers. Curiosity is the driving force behind creativity and ingenuity. It fuels innovation, and innovation is the key to our future.&amp;nbsp;&lt;/span&gt;&lt;"
-    },
-    "pitch": "Warner Music Group needs robust, high-performance engineering to scale financial operations. As a Full Stack Engineer based in Bengaluru, I bring proven expertise in building complex enterprise systems. My work on the RMC ERP platform demonstrates my ability to handle critical dispatch workflows and real-time sensor feeds using Laravel, Vue 3, and Inertia.js. Additionally, my optimization of Zupper Commerce reduced page load times by 25% through strategic memoization, ensuring the speed and reliability your financial tools demand. I am ready to leverage this technical precision to streamline your financial operations engineering immediately. Please review my portfolio at https://cipher-vortex.vercel.app to see how I can deliver value to your team.",
-    "createdAt": "2026-12-02T03:55:11.285Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_clover-health-senior-software-developer-r-d-canada",
-      "type": "remote_job",
-      "title": "Senior Software Developer (R&amp;D) - Canada",
-      "companyOrClient": "Clover Health",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-r-d-canada",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote - Canada\n&lt;/p&gt;\n\n&lt;p&gt;At Clover, we are transforming healthcare by building systems that improve real-world health outcomes for our members. Our R&amp;amp;D organization operates with high autonomy, fast delivery cadence, and a bias toward AI-native development: empowered individuals own business outcomes, not tasks.&lt;/p&gt;\n&lt;p&gt;We are looking for a Senior Software Engineer with expertise in full-stack engineering. In this role, you will collaborate with our operators, clinicians, and product managers to build tools that drive real change in healthcare. You won't just write code to spec — you'll understand the business problem, engage with stakeholders, and shape the solution.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;As a Senior Software Developer, you will:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Simplify the complexities of healthcare by building systems that enhance human efforts. Understand the business co"
-    },
-    "pitch": "Hi Clover Health team,\n\nI am a Senior Full Stack Engineer specializing in building scalable, AI-native systems that drive real business outcomes. Your focus on high-autonomy R&D aligns perfectly with my experience delivering complex enterprise solutions. At RMC ERP, I architected a robust Laravel and Vue 3 platform handling real-time sensor feeds and intricate dispatch workflows, proving my ability to simplify operational complexity. I also built Cerebrum, an AI note-taking platform using RAG architecture, demonstrating my proficiency in AI-native development. I am ready to own business outcomes, not just tasks, and collaborate directly with clinicians and operators to build tools that improve health outcomes. You can view my full portfolio here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-02T03:55:10.505Z",
     "deliveredToTelegram": true
   }
 ]
