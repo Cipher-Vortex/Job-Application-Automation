@@ -1,6 +1,96 @@
 [
   {
     "opportunity": {
+      "id": "wwr_mercury-senior-software-engineer-investments",
+      "type": "remote_job",
+      "title": "Senior Software Engineer - Investments",
+      "companyOrClient": "Mercury",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-investments?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7552/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States\n&lt;/p&gt;\n\n&lt;p&gt;During the Renaissance in Florence, affluent merchants sought a way to protect their gold while ensuring it remained productive. The Medici family introduced a groundbreaking solution: by depositing assets with them, wealth remained secure and earned steady returns while staying liquid. This marked the birth of intelligent wealth management. Today, that same drive for financial ingenuity and innovation is reflected in the modern startup ecosystem.&lt;/p&gt;\n&lt;p&gt;Mercury captures this innovative spirit to provide an exceptional banking* experience for everyone. Our Investments Team develops innovative solutions for founders deciding how to utilize idle capital. We ha"
+    },
+    "pitch": "Hi Mercury team, I’m Kiran S R, a Full Stack Engineer specializing in high-performance React and TypeScript applications. Your Investments team’s focus on innovative financial solutions resonates with my experience building complex, data-heavy platforms. At Zupper Commerce, I engineered 20+ reusable React components and implemented memoization and code splitting, reducing page load times by 25%. This performance-first approach ensures seamless user experiences for critical financial tools. I am confident my expertise in Next.js and scalable frontend architecture can deliver immediate value to your product roadmap. I would love to discuss how I can contribute to your engineering goals. Please review my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-08T09:54:45.862Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "wwr_mercury-senior-software-engineer-sre",
+      "type": "remote_job",
+      "title": "Senior Software Engineer - SRE",
+      "companyOrClient": "Mercury",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-sre?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7552/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States\n&lt;/p&gt;\n\n&lt;p&gt;When the Tarr Steps, a footbridge assembled of heavy stones in Exmoor National Park in England, washed away in a flood in 1942, the Royal Engineers rebuilt it. Then it washed away again in 1952. So the Royal Engineers heaved in more stones: on and on, like a Sisyphean lesson in absurdity.&lt;/p&gt;\n&lt;p&gt;Of course, they do this because the Tarr Steps are a historical monument, believed to be built during the Bronze Age. Modern bridge building looks a lot different and generally requires less upkeep. While we appreciate the charm of ancient things, Mercury is engineering the future of banking*. \"Quaint\" and \"archaic\" are not values we seek in our systems. Rebooting a "
+    },
+    "pitch": "Mercury’s commitment to engineering the future of banking demands robust, high-performance systems that refuse to wash away. As a Full Stack Engineer, I bring the architectural precision needed to build resilient infrastructure. At Zupper Commerce, I reduced page load times by 25% through strategic memoization and code splitting, proving my ability to optimize for speed and reliability. I also engineered the admin and customer portals for Yeshu Tours, integrating Redis caching to handle complex state and high-traffic scenarios seamlessly. I am ready to apply this same rigor to your SRE and backend challenges, ensuring your systems remain modern, scalable, and secure. Let’s discuss how I can help Mercury build the next generation of banking infrastructure. View my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-08T09:54:44.567Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "wwr_ecp-lead-software-engineer-clinical",
+      "type": "remote_job",
+      "title": "Lead Software Engineer, Clinical",
+      "companyOrClient": "ECP",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/ecp-lead-software-engineer-clinical?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7592/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Chicago, Illinois, United States\n&lt;/p&gt;\n\n&lt;h3&gt;About ECP&amp;nbsp;&lt;/h3&gt;&lt;p&gt;ECP is a market-leading SaaS solution that enables senior living communities to better care for their residents. ECP is used in over 8,000 communities. We're looking to further expand by increasing the number of customers that use our software and increasing the scope of how we serve our customers by developing and releasing new products.&amp;nbsp;&lt;/p&gt;&lt;p&gt;Senior living is deeply under-penetrated with software and ECP is one of the largest and fastest-growing software companies in the industry. We recently raised a growth round of equity to reinvest in our product, technology, and go-to-market. Our mission is to build world-class software that improves the quality of life fo"
+    },
+    "pitch": "Hi ECP team, I’m Kiran S R, a Full Stack Engineer in Bengaluru specializing in React, TypeScript, and Node.js. I see you’re scaling your SaaS platform to serve 8,000+ senior living communities, and I bring direct experience building complex, enterprise-grade systems. At RMC ERP, I architected a Laravel and Vue 3 application handling real-time sensor feeds and intricate dispatch workflows, ensuring high reliability for critical operations. My focus on performance and clean architecture aligns perfectly with your mission to improve resident care through robust software. I am ready to contribute immediately to your product expansion. Please review my work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-08T09:54:42.768Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "rok_1138690",
+      "type": "remote_job",
+      "title": "Senior Software Engineer - Databases SRE | Sweden | Remote",
+      "companyOrClient": "Grafana Labs",
+      "budgetOrSalary": "Competitive Market Rate",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-databases-sre-sweden-remote-grafana-labs-1138690",
+      "description": "  Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever it lives, and move at the speed of their ambitions. Customers, including Anthropic, Bloomberg, NVIDIA, Microsoft, and Salesforce, rely on Grafana Labs. We are a 100% remote company with team members across 40+ countries, backed by leading investors including Lightspeed Venture Partners, Sequoia Capital, GIC, Coatue, J.P. Morgan, CapitalG, and Lead Edge Capital. Learn more at    grafana.com    and follow us on    LinkedIn    and    X    .  \n Weâre scaling fast and staying true to what makes us",
+      "tags": [
+        "devops"
+      ]
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer in Bengaluru specializing in high-performance systems and database optimization. Your need for a Databases SRE aligns perfectly with my experience architecting scalable backends. At Zupper Commerce, I engineered solutions that reduced page load times by 25% through rigorous memoization and code splitting, directly impacting database query efficiency and response latency. Additionally, my work on Yeshu Tours & Travels involved implementing Redis caching to handle high-traffic booking engines, ensuring reliability under load. I bring a proven track record of optimizing data flow and system stability for enterprise-grade applications. I am eager to apply this expertise to Grafana’s infrastructure challenges. Let’s discuss how I can contribute to your team’s success. You can view my detailed work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-08T09:54:41.536Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "rok_1138691",
+      "type": "remote_job",
+      "title": "Senior Software Engineer - Databases SRE | Gemany | Remote",
+      "companyOrClient": "Grafana Labs",
+      "budgetOrSalary": "Competitive Market Rate",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-databases-sre-gemany-remote-grafana-labs-1138691",
+      "description": "  Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever it lives, and move at the speed of their ambitions. Customers, including Anthropic, Bloomberg, NVIDIA, Microsoft, and Salesforce, rely on Grafana Labs. We are a 100% remote company with team members across 40+ countries, backed by leading investors including Lightspeed Venture Partners, Sequoia Capital, GIC, Coatue, J.P. Morgan, CapitalG, and Lead Edge Capital. Learn more at    grafana.com    and follow us on    LinkedIn    and    X    .  \n Weâre scaling fast and staying true to what makes us",
+      "tags": [
+        "devops"
+      ]
+    },
+    "pitch": "Grafana Labs’ mission to unify observability at scale resonates with my experience building systems that handle high-volume data and complex workflows. As a Senior Software Engineer, I bring deep expertise in Node.js, Redis, and database optimization, proven by my work on RMC ERP, where I engineered Laravel and Vue 3 architectures to process real-time sensor feeds and dispatch logs without latency. I also optimized Zupper Commerce, reducing page loads by 25% through strategic code splitting, demonstrating my commitment to performance-critical infrastructure. I am eager to apply this precision to Grafana Cloud’s database SRE challenges, ensuring reliability for organizations like NVIDIA and Microsoft. I am available for an immediate technical discussion. Please review my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-08T09:54:40.027Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6865424384",
+      "type": "bounty",
+      "title": "[radar] SN open bounty 2026-12-08T07:35 (relayhop/sn-monetization-runtime)",
+      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1462",
+      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1627203\tConstruction_and_Engineering\t2\t66\t5000\t0\t17.1\t9274\t30459\ttop@Construction_and_Engineering\tOPEN_BOUNTY,LOW_COMP\tShow Your Build Weekly #13: Post Your Proof-of-Work 🔨 ⚡️\n```"
+    },
+    "pitch": "I am Kiran S R, a Full Stack Engineer in Bengaluru ready to deliver immediate, production-grade results for the relayhop/sn-monetization-runtime bounty. My focus is on robust API architecture and performance optimization, exemplified by my work on Yeshu Tours & Travels, where I engineered a high-traffic booking engine featuring Redis caching and seamless WhatsApp integration. I also significantly reduced page load times by 25% in previous React projects through strategic memoization. I can start immediately to ensure your proof-of-work is delivered with precision and speed, leveraging my expertise in Node.js and TypeScript to meet the bounty’s technical requirements. Let’s build something exceptional together. View my work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-08T09:54:38.583Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "hn_50799046",
       "type": "freelance",
       "title": "HN: Memorang | Staff Engineer + Design Engineer + Sales Engineer &#x2F; FDE &#x2F; S",
@@ -1392,96 +1482,6 @@
     },
     "pitch": "Hi Clover Health team,\n\nI am a Senior Full Stack Engineer specializing in building scalable, AI-native systems that drive real business outcomes. Your focus on high-autonomy R&D aligns perfectly with my experience delivering complex enterprise solutions. At RMC ERP, I architected a robust Laravel and Vue 3 platform handling real-time sensor feeds and intricate dispatch workflows, proving my ability to simplify operational complexity. I also built Cerebrum, an AI note-taking platform using RAG architecture, demonstrating my proficiency in AI-native development. I am ready to own business outcomes, not just tasks, and collaborate directly with clinicians and operators to build tools that improve health outcomes. You can view my full portfolio here: https://cipher-vortex.vercel.app",
     "createdAt": "2026-12-02T03:55:10.505Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "rok_1138367",
-      "type": "remote_job",
-      "title": "Intermediate Backend Engineer",
-      "companyOrClient": "GitLab",
-      "budgetOrSalary": "Competitive Market Rate",
-      "url": "https://remoteOK.com/remote-jobs/remote-intermediate-backend-engineer-gitlab-1138367",
-      "description": "  GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. \n The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our valuesÂ and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems.  Co-create the future with us  as we build technology that transforms how ",
-      "tags": [
-        "programming"
-      ]
-    },
-    "pitch": "Hi there, I am Kiran S R, a Full Stack Engineer in Bengaluru with deep expertise in Node.js, Express, and Redis. Your need for an Intermediate Backend Engineer aligns perfectly with my recent work on RMC ERP, where I engineered robust dispatch workflows and sensor feed processing using Laravel and Vue 3. I specialize in building scalable, high-performance systems that handle complex data structures efficiently. I am ready to apply this same rigor to GitLab’s DevSecOps infrastructure, leveraging AI-driven workflows to accelerate development and ensure operational efficiency. I am available for immediate onboarding and eager to contribute to your high-performance culture. Let’s discuss how I can add immediate value to your team. You can review my technical depth at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-02T03:55:01.303Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "rok_1138373",
-      "type": "remote_job",
-      "title": "Software Engineer in Test",
-      "companyOrClient": "Veeva Systems",
-      "budgetOrSalary": "Competitive Market Rate",
-      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-in-test-veeva-systems-1138373",
-      "description": " Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our last fiscal year with extensive growth potential ahead. \n Â  \n At the heart of Veeva are our values: Do the Right Thing, Customer Success, Employee Success, and Speed. We're not just any public company â we made history in 2021 by becoming a  public benefit corporation  (PBC), legally bound to balancing the interests of customers, employees, society, and investors. \n Â  \n As a  Work Anywhere  company, we support your flexibility to work from home or in the office, so you can thrive in your ideal environment. \n Â  \n Join us in  transforming the life sciences industry , committed to making a positive impact on its customers, employees, and communities.   The Role  \n Â  \n We are hiring Software Engineers in Test across multiple experience levels to joi",
-      "tags": [
-        "product"
-      ]
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer based in Bengaluru. I noticed Veeva is seeking a Software Engineer in Test to support your mission in life sciences. My background in building enterprise-grade systems directly aligns with the need for robust, scalable, and maintainable code. For instance, in the RMC ERP project, I engineered complex dispatch workflows and sensor feed integrations using Laravel and Vue 3, ensuring high reliability and performance under load. This experience has sharpened my ability to write clean, testable code and debug intricate issues efficiently. I am eager to bring this precision and technical depth to your team, contributing to the speed and quality that define Veeva’s success. I would love to discuss how I can add immediate value to your engineering goals. Please review my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-02T03:55:00.523Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6678743799",
-      "type": "bounty",
-      "title": "[wildcard] Let an existing Go function earn a Hybrid check through exact re-emission (limitlessprojects/Go-Hybrid)",
-      "companyOrClient": "GitHub: limitlessprojects/Go-Hybrid",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/4937",
-      "description": "### The idea, in a paragraph\n\nA team with a Go package could ask which of its existing functions Hybrid can already check, before writing its first `.hy` file. Give `hyb` a read-only command that tries to construct a Hybrid source for a selected Go function in a temporary directory. Run the existing checker, emit Go, and compare the result to the original function in its package. Report a candidate only when it passes both checks. The deliverable to the developer is a reviewable pair of source files and a replay command. They can keep their original Go file.\n\n### Which assumption it breaks\n\nToday the [module integration example](https://github.com/limitlessprojects/Go-Hybrid/tree/612440cddc1ae7f6c095db67f683f212074e19ca/examples/gomod-integration) starts with a Hybrid source and keeps its generated Go. Here the starting point is handwritten Go with no source map and no previous Hybrid file. The compiler would search for a witness that one function lies inside the image of the existing "
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer ready to tackle your Go-Hybrid bounty. My background in building robust, high-performance systems—like the RMC ERP where I managed complex dispatch workflows and sensor data pipelines—translates directly to the precision required for generating verifiable Hybrid source files. I can implement the `hyb` read-only command to construct temporary sources, run the checker, and validate exact re-emission against your existing Go functions. I prioritize clean, reviewable code pairs and immediate PR delivery. Let’s get this logic verified and shipped. Check my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-02T03:54:59.701Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6733828017",
-      "type": "bounty",
-      "title": "[wildcard] Shrink every REJECT to a minimal witness: make the corpus measure which guarantee each program actually discriminates (limitlessprojects/Go-Hybrid)",
-      "companyOrClient": "GitHub: limitlessprojects/Go-Hybrid",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/4994",
-      "description": "### The idea, in a paragraph\n\nThe corpus already states, for every REJECT program, **which rule** it violates. It does not state, for any of them, that the rule is **the only reason** the program is rejected. Those are different properties, and only the second one makes the corpus a measurement of the checker instead of a set of programs it happens to dislike. Proposal: give every REJECT program a second, pre-registered column — a **discriminating witness**: the smallest edit that replaces the blamed construct with its documented legal substitute (the fix-it the diagnostic itself names), such that the edited program is accepted with zero diagnostics while the original is rejected with the cited code. Then publish one number per rule: how many programs are witnesses *for that rule*. Rules with zero such programs are cited but never exercised, and that list becomes the corpus backlog. The project did this once by hand — `01-shared-map-across-tasks.hy` exists because the earlier ten progr"
-    },
-    "pitch": "I can deliver the discriminant witness implementation for Go-Hybrid immediately. My experience building the Zupper Commerce platform, where I optimized page load times by 25% through rigorous code splitting and memoization, directly translates to the precision required for this corpus measurement task. I understand the critical distinction between a rule violation and a discriminating witness, and I am ready to implement the pre-registered column logic and publish the per-rule metrics. I can have a working PR ready for review within 24 hours, ensuring the corpus accurately measures checker guarantees rather than just listing dislikes. Let’s get this bounty closed efficiently. View my work at https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-02T03:54:58.971Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6718412158",
-      "type": "bounty",
-      "title": "[radar] SN open bounty 2026-12-01T10:43 (relayhop/sn-monetization-runtime)",
-      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1452",
-      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1623061\tConstruction_and_Engineering\t2\t326\t5000\t1\t20.2\t9274\t30233\ttop@Construction_and_Engineering\tOPEN_BOUNTY,LOW_COMP\tShow Your Build Weekly #12: Post Your Proof-of-Work 🔨 💰\n```"
-    },
-    "pitch": "Hello, I’m Kiran S R, a Full Stack Engineer specializing in high-performance React and Node.js architectures. Your bounty for the SN monetization runtime aligns perfectly with my experience in building scalable, data-intensive systems. For Zupper Commerce, I engineered 20+ reusable React components and optimized page loads by 25% through memoization and code splitting, ensuring the kind of robust, efficient build quality your project demands. I am ready to deliver immediate, high-impact contributions to prove my value. You can review my full portfolio and technical credentials here: https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-02T03:54:58.118Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6732661131",
-      "type": "bounty",
-      "title": "[Security] Prover/verifier service leakage checklist + contribution call (coreguard-global/CoreGuard)",
-      "companyOrClient": "GitHub: coreguard-global/CoreGuard",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/coreguard-global/CoreGuard/issues/192",
-      "description": "## The uncomfortable truth about \"private\" systems\n\nMost privacy incidents do not break the cryptography. They leak through the plumbing: an amount printed in a log line, a counterparty echoed in an error message, a metric label built from a value, a timing difference that reveals a band, a proof envelope that quietly widens its disclosure after sealing.\n\nA system that says \"private\" while leaking through its errors is not private. It is private-looking.\n\n## What is already tested (envelope level)\n\nThe binding layer ships with leak tests over every surface it can emit today:\n\n| Surface | Check |\n|---|---|\n| Envelope JSON | no witness value in any field |\n| Public inputs | commitment-only shape, enforced at seal **and** verify |\n| Error objects / messages | codes and field names only, never values |\n| Verdict metadata | no witness value in any refusal record |\n| CLI stdout / stderr | sentinel scan over the full report |\n\nTiming is declared **`NOT_MEASURED`** on purpose: there is no prov"
-    },
-    "pitch": "I specialize in securing application plumbing and eliminating data leakage through rigorous error handling and API hygiene. My work on RMC ERP, an enterprise system processing sensitive sensor feeds and dispatch workflows, required strict adherence to data isolation and secure state management. I understand that privacy relies on preventing leakage through logs, error messages, and metadata, not just cryptography. I can immediately audit your prover/verifier service against the specified checklist, ensuring no witness values, counters, or timing bands leak via JSON, CLI, or error objects. I am ready to submit a contribution PR with a complete leakage analysis and fixes. Let’s secure your core guardrails. View my work: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-02T03:54:57.406Z",
     "deliveredToTelegram": true
   }
 ]
