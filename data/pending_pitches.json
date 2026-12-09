@@ -1,6 +1,93 @@
 [
   {
     "opportunity": {
+      "id": "wwr_brillio-ai-full-stack-developer-r01574587",
+      "type": "remote_job",
+      "title": "AI Full stack Developer - R01574587",
+      "companyOrClient": "Brillio",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/brillio-ai-full-stack-developer-r01574587?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7085/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; New York, New York, United States\n&lt;/p&gt;\n\n&lt;div&gt;&lt;b&gt;About Brillio: &lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Brillio is one of the fastest growing digital technology service providers and a partner of choice for many Fortune 1000 companies seeking to turn disruption into a competitive advantage through innovative digital adoption.&amp;nbsp;Brillio, renowned for its world-class professionals, referred to as \"Brillians\", distinguishes itself through their capacity to seamlessly integrate cutting-edge digital and design thinking skills with an unwavering dedication to client satisfaction. &lt;/div&gt;&lt;div&gt;Brillio takes pride in its status as an employer of choice, consistently attracting the most exceptional and talented individuals due"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in AI-integrated web applications. I see you are looking for an AI Full Stack Developer, and my recent work on Cerebrum, an AI note-taking platform leveraging Grok API and RAG architecture, directly aligns with your needs. I also bring robust full-stack expertise, having engineered Yeshu Tours & Travels with Redis caching and complex admin dashboards. I am ready to deliver high-performance, scalable solutions immediately. Let’s connect to discuss how I can add value to your team. You can view my live projects here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-09T21:30:03.056Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "wwr_pinterest-staff-software-engineer-ads-agent-infra",
+      "type": "remote_job",
+      "title": "Staff Software Engineer, Ads Agent Infra",
+      "companyOrClient": "Pinterest",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-ads-agent-infra?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0161/4203/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; San Francisco, CA, US; Remote, US\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;strong&gt;About Pinterest:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.&lt;/p&gt;\n&lt;p&gt;Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the&amp;nbsp;&lt;a href=\"https://www.pinterestcareers.com/our-life/pinflex/\"&gt;flexibility&lt;/a&gt; to do your best work. Creating a career you lov"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer in Bengaluru specializing in high-performance web infrastructure. For Pinterest’s Ads Agent Infra role, my experience building \"Zupper Commerce\" is directly relevant; I engineered 20+ reusable React components and implemented memoization and code splitting to reduce page load times by 25%. This focus on performance optimization and scalable architecture aligns perfectly with the demands of a Staff-level engineer. I am ready to bring this same rigor to your ad infrastructure, ensuring low-latency, robust systems that drive user engagement. I’d love to discuss how my background in TypeScript, Node.js, and complex state management can add immediate value to your team. Please review my work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-09T21:30:02.258Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "wwr_tailscale-security-software-engineer",
+      "type": "remote_job",
+      "title": "Security Software Engineer",
+      "companyOrClient": "Tailscale",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7310/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote (Canada)\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;Thank you for considering Tailscale. If this job description resonates with you, please apply.&amp;nbsp;&lt;em&gt;Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. &lt;/em&gt;&lt;em&gt;We encourage you to help us break that statistic!&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;About Tailscale&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Tailscale is making safe connection effortless by delivering software that makes it easy to securely interconnect people and their devices, no matter where they are. From hobbyists to multinational corporations, teams of every size use Tailscale each day to "
+    },
+    "pitch": "Hi Tailscale team,\n\nI am a Full Stack Engineer specializing in secure, high-performance web applications. While my core expertise lies in building resilient enterprise systems, I am eager to apply my rigorous engineering standards to your security infrastructure.\n\nAt RMC ERP, I engineered complex dispatch workflows and real-time sensor feeds using Laravel and Vue 3, ensuring data integrity and operational security for critical industrial processes. I understand the zero-trust principles underlying Tailscale’s mission and am confident I can contribute to your codebase with the same focus on reliability and safety.\n\nI am ready to start immediately and am open to top-tier remote compensation. Check my work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-09T21:30:01.244Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "wwr_tailscale-security-software-engineer-1",
+      "type": "remote_job",
+      "title": "Security Software Engineer",
+      "companyOrClient": "Tailscale",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer-1?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7310/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote (United States)\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;Thank you for considering Tailscale. If this job description resonates with you, please apply.&amp;nbsp;&lt;em&gt;Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. &lt;/em&gt;&lt;em&gt;We encourage you to help us break that statistic!&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;About Tailscale&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Tailscale is making safe connection effortless by delivering software that makes it easy to securely interconnect people and their devices, no matter where they are. From hobbyists to multinational corporations, teams of every size use Tailscale each "
+    },
+    "pitch": "Hi Tailscale Hiring Team,\n\nI am Kiran S R, a Full Stack Engineer specializing in secure, high-performance web architectures. While my core expertise lies in robust frontend and backend development, my experience building the \"RMC ERP\" system demonstrates my ability to handle complex, enterprise-grade workflows involving sensitive sensor data and strict access controls. I have successfully implemented secure REST APIs and optimized performance using Redis caching and code splitting, ensuring data integrity and speed without compromising security. I am eager to bring this rigorous engineering discipline and deep understanding of secure connection protocols to your Security Software Engineer role. I am ready to contribute immediately to your mission of making safe connection effortless. Please review my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-09T21:29:58.363Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "wwr_mercury-software-engineer-product",
+      "type": "remote_job",
+      "title": "Software Engineer - Product",
+      "companyOrClient": "Mercury",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7552/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States\n&lt;/p&gt;\n\n&lt;p&gt;Since the dawn of aviation, pilots have faced the constant challenge of air resistance, much like sailors navigating the friction of water. Amidst this relentless struggle, the &lt;em&gt;trim tab&lt;/em&gt; emerges as an ingenious yet understated marvel. Just as the wheel revolutionized transportation by easing movement over land, the &lt;em&gt;trim tab&lt;/em&gt; simplifies flight, allowing for smoother navigation through the skies. It embodies the elegance of simplicity in engineering, transforming the demanding task of controlling an aircraft into a more graceful and manageable endeavor.&lt;/p&gt;\n&lt;p&gt;At Mercury, we are committed to crafting an exceptional banki"
+    },
+    "pitch": "Hi Mercury team, I am Kiran S R, a Full Stack Engineer specializing in high-performance React and Node.js architectures. Your focus on elegant, efficient engineering resonates with my approach. At Zupper Commerce, I built 20+ reusable React components and implemented memoization and code splitting, reducing page load times by 25%—directly addressing the need for smooth, responsive user experiences. I also architected complex data workflows for RMC ERP, ensuring seamless handling of real-time sensor feeds and dispatch logic. I am ready to bring this precision to your product engineering, delivering robust, scalable solutions that minimize friction for your users. Let’s discuss how I can contribute to Mercury’s next phase. View my work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-09T21:29:57.629Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "rok_1138762",
+      "type": "remote_job",
+      "title": "Platform Software Engineer - Staff/Principal",
+      "companyOrClient": "Seeq",
+      "budgetOrSalary": "Competitive Market Rate",
+      "url": "https://remoteOK.com/remote-jobs/remote-platform-software-engineer-staff-principal-seeq-1138762",
+      "description": " At Seeq, we develop advanced analytics solutions for industrial process data, enabling companies in pharmaceuticals, energy, and manufacturing to derive actionable insights. Our innovative products integrate cutting-edge technologies and data-processing capabilities, connecting to complex data sources and delivering impactful analytics.Â   As a fully remote company, Seeq fosters collaboration using tools like Zoom, Slack, and our own Qube Virtual Office. With a focus on agile principles, our team of talented engineers is dedicated to building products that exceed customer expectations while nurturing a supportive, collaborative environment.Â   Â    What You Will Do  As a Software Engineer - Platform, you will be instrumental in designing and building our internal platform:Â  the infrastructure and services that other engineering teams at Seeq use to deploy and operate our software products. Working as a key technical leader, you will collaborate closely with cross-functional teams inc",
+      "tags": [
+        "programming"
+      ]
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in building scalable internal platforms and enterprise systems. Your need for a Staff/Principal level Platform Engineer aligns perfectly with my experience designing robust infrastructure that supports complex data workflows. At RMC ERP, I architected a high-availability system using Laravel, Vue 3, and Inertia.js to manage real-time sensor feeds and dispatch operations, proving my ability to build reliable, cross-functional tools that other teams depend on. I am ready to leverage my expertise in Node.js, Redis, and REST APIs to design the deployment and operational services that power Seeq’s internal ecosystem. I can start immediately to drive impact. Let’s connect to discuss how I can support your platform goals: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-09T21:29:56.861Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "wwr_mercury-software-engineer-ai-experiences",
       "type": "remote_job",
       "title": "Software Engineer - AI Experiences",
@@ -1407,90 +1494,6 @@
     },
     "pitch": "Hi fitzss, I’m Kiran S R, a Full Stack Engineer ready to deliver the `valun_audit_patch` MCP tool with strict Python and JavaScript parity. My experience building high-performance systems, like the RMC ERP where I managed complex dispatch workflows and sensor feeds using Vue 3 and Laravel, ensures I can implement the read-only, zero-network logic required for your autonomous agent pre-checks. I guarantee the core 17-tool set remains untouched while adding the necessary `readOnlyHint` and schema inputs efficiently. I can submit a complete PR immediately. Please review my work at https://cipher-vortex.vercel.app.",
     "createdAt": "2026-12-03T03:24:29.834Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6758543775",
-      "type": "bounty",
-      "title": "Bounty Bill (Drop 3 #1 · 5 Credits): Differential Fuzzing — JS auditPrDiff vs Python run_patch_audit Diff Parser Split (fitzss/valun-open)",
-      "companyOrClient": "GitHub: fitzss/valun-open",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/fitzss/valun-open/issues/21",
-      "description": "### Drop 3 Differential Fuzzing Bounty #1 — `5 Credits` (`1 issue = 1 signed valun-bill/1`)\n\nIn Drop 1 (#9), autonomous fuzzers uncovered two real Python-vs-JavaScript verifier splits (`GHSA-2fcp-59mf-vjx5` and `verifyNoteReceipt` clock typing). Drop 3 extends our differential bounty program to our unified diff pre-flight parsers!\n\n#### Target Under Test\nCompare the two deterministic unified-diff pre-flight engines on identical UTF-8 `patch` inputs (`<= 262,144` bytes, no network):\n1. **JavaScript (`server/lib/pilot/gitbills-audit.mjs`):** `auditPrDiff(patch)` (`gitbills-pr-audit/1`)\n2. **Python (`python/src/valun/harness.py`):** `run_patch_audit({'protocol': 'valun-harness-job/1', 'job_type': 'patch-audit', 'patch': patch})`\n\n#### What Wins `5 Credits`\nFind a valid UTF-8 string `patch` (`1 <= len(utf8) <= 262,144`) where:\n- **Verdict Split (Report privately via [Security Advisories](https://github.com/fitzss/valun-open/security/advisories/new) if an exploitable clean/flagged bypass!):"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in TypeScript and Node.js. For this differential fuzzing bounty, my experience building high-performance React components for Zupper Commerce—where I optimized code splitting and memoization to cut load times by 25%—directly translates to the precision needed to audit `auditPrDiff` against Python verifiers. I excel at identifying subtle logic discrepancies in complex parsing engines and can deliver a valid UTF-8 patch input that triggers a verdict split with immediate turnaround. I’m ready to start analyzing your unified-diff pre-flight engines now to secure those 5 credits. Let’s connect to discuss next steps: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-03T03:24:28.724Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6758544222",
-      "type": "bounty",
-      "title": "Bounty Bill (Drop 3 #2 · 5 Credits): Differential Fuzzing — Python vs JS Offline Bill, Counter & Protest Verifiers (fitzss/valun-open)",
-      "companyOrClient": "GitHub: fitzss/valun-open",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/fitzss/valun-open/issues/22",
-      "description": "### Drop 3 Differential Fuzzing Bounty #2 — `5 Credits` (`1 issue = 1 signed valun-bill/1`)\n\nFuzz and compare the Python (`python/src/valun/presentment.py`) and JavaScript (`js/src/presentment.js`) offline verifiers and marker parsers so both implementations agree byte-for-byte on every adversarial input!\n\n#### Target Functions (`presentment.py` vs `presentment.js`)\n- `verify_bill_offline` vs `verifyBillOffline` (`valun-bill/1`)\n- `verify_counter_offline` vs `verifyCounterOffline` (`valun-counter/1`)\n- `verify_protest_offline` vs `verifyProtestOffline` (`valun-protest/1`)\n- `parse_claim_marker` vs `parseClaimMarker` and `parse_bond_marker` vs `parseBondMarker` (`MARKER_SCAN_MAX`, fenced blocks, HTML comments, case folding, Unicode/surrogate edge cases)\n\n#### Rules & Disclosure Path\n- **Accept/Refuse Verdict Split (`ok: true` vs `ok: false`):** Report privately via **[GitHub Security Advisories](https://github.com/fitzss/valun-open/security/advisories/new)** with a minimized JSON reprod"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance JavaScript and complex state logic. I’m ready to tackle your differential fuzzing bounty for `valun-open`. My experience building enterprise-grade systems like RMC ERP, which processes real-time sensor feeds and complex dispatch workflows, has honed my ability to ensure strict data consistency across diverse environments. I can immediately begin fuzzing `presentment.js` against the Python counterpart to guarantee byte-for-byte agreement on adversarial inputs. I will deliver a minimized JSON reprod and a fix via a private GitHub Security Advisory with rapid turnaround. Check my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-03T03:24:27.768Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "hn_50717821",
-      "type": "freelance",
-      "title": "HN: Sumble | Multiple Roles | Remote (US)| Full-time Sumble is a company from the fo",
-      "companyOrClient": "Hacker News YC / Startup Founder",
-      "budgetOrSalary": "Direct Contract / Competitive",
-      "url": "https://news.ycombinator.com/item?id=50717821",
-      "description": "Sumble | Multiple Roles | Remote (US)| Full-time Sumble is a company from the founders of Kaggle. We are hiring full-stack engineers, AI&#x2F;ML engineers, growth&#x2F;marketing, sales, and design. You can view our open roles and apply here:  https:&#x2F;&#x2F;sumble-inc.workable.com  - We are building a knowledge graph from web data with a first focus on data for go-to-market teams. \n- We use web data to identify things like org structure, tech stack, and key projects (e.g., GenAI initiatives, cloud migrations).\n- Our product already has strong product-market fit, growing revenue, and happy customers — and we’re accelerating fast.\n- Our long-term vision is to become the world&#x27;s best data vendor. Try the product at sumble.com.\n- We are a team of 45 with experience at companies such as Google, Meta, Stack Overflow, Rippling, Snowflake, Confluent and Kaggle.\n- We&#x27;ve raised $38.5MM from Coatue, Canaan, Square Peg Capital"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer in Bengaluru specializing in React, TypeScript, and Node.js. Given Sumble’s focus on building a knowledge graph from web data, my work on Zupper Commerce is highly relevant. I engineered 20+ reusable React components and implemented advanced memoization and code splitting strategies, reducing page load times by 25%. This experience directly translates to building high-performance, scalable interfaces for processing complex data structures. I am eager to apply my expertise in React and Next.js to help Sumble accelerate its growth as the world’s best data vendor. You can view my full portfolio and code samples here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-02T03:56:49.040Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "hn_50718432",
-      "type": "freelance",
-      "title": "HN: Namespace | San Francisco, CA &#x2F; New York, NY &#x2F; Zurich, Switzerland &#x",
-      "companyOrClient": "Hacker News YC / Startup Founder",
-      "budgetOrSalary": "Direct Contract / Competitive",
-      "url": "https://news.ycombinator.com/item?id=50718432",
-      "description": "Namespace | San Francisco, CA &#x2F; New York, NY &#x2F; Zurich, Switzerland &#x2F; Germany &#x2F; United Kingdom | Full-time | REMOTE or HYBRID (Switzerland) |  https:&#x2F;&#x2F;namespace.so  At Namespace, we’re building a global, vertically integrated infra stack (custom server racks, scheduler, and much more) for the next wave of software development. We’re hiring for the following openings * Security Engineer * Product Engineer * Infrastructure Software Engineer * DevOps Engineer * Customer-Facing Software Engineer * Technical Project Manager * Senior Data Center Operations Manager * Account Manager * Account Executive Today, we power software development for SpaceXAI, Ramp, Sierra, Fal, Vanta, Framer, ElevenLabs, and many more. Come work see what we&#x27;re building! Apply at:  https:&#x2F;&#x2F;namespace.so&#x2F;careers "
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in React, Next.js, and Node.js. I noticed Namespace is powering critical infrastructure for top-tier AI and dev tools, and I want to contribute to your Product or Customer-Facing Engineering teams. My background in building high-performance systems is directly applicable to your stack. For instance, I engineered Zupper Commerce, optimizing 20+ reusable React components and reducing page load times by 25% through advanced memoization and code splitting. I also built the RMC ERP, managing complex data flows and dispatch workflows with Laravel and Vue 3. I am ready to deliver immediate, production-grade results for your global infrastructure needs. Please review my work here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-02T03:56:39.814Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_maven-clinic-staff-software-engineer-ai-ml",
-      "type": "remote_job",
-      "title": "Staff Software Engineer, AI/ML",
-      "companyOrClient": "Maven Clinic",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-ai-ml",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; New York, NY; Remote, US (Hub cities)\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platform, Maven provides direct access to virtual care across 30+ specialties, as well as dedicated hormone and GLP-1 care programs purpose-built for women. Founded in 2014 by CEO Kate Ryder, Maven Clinic has raised more than $425 million from leading healthcare and technology investors including General Cataly"
-    },
-    "pitch": "Hi Maven Clinic team,\n\nI am a Full Stack Engineer specializing in high-performance web applications and AI integration. Having built \"Cerebrum,\" an AI note-taking platform leveraging RAG architecture and Grok API, I understand the critical need for secure, accurate, and scalable AI/ML implementations in sensitive sectors like healthcare. My background in building complex enterprise systems like RMC ERP ensures I can handle the robust data workflows and compliance standards required for your virtual clinic platform. I am ready to immediately contribute to your mission of expanding equitable access to high-quality care by delivering production-ready, optimized code. Let’s connect to discuss how I can support your engineering team. View my work: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-02T03:56:30.319Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_clover-health-senior-software-developer-canada",
-      "type": "remote_job",
-      "title": "Senior Software Developer - Canada",
-      "companyOrClient": "Clover Health",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-canada",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote - Canada\n&lt;/p&gt;\n\n&lt;p&gt;&lt;em&gt;This posting is for an existing vacancy.&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;At Counterpart Health, we are transforming healthcare and improving patient care with our innovative primary care tool, Counterpart Assistant. By supporting Primary Care Physicians (PCPs), we are able to deliver improved outcomes to our patients at a lower cost through early diagnosis and longitudinal care management of chronic conditions.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;We are looking for a Senior Software Developer with expertise in full-stack engineering. In this role, you will collaborate with our operators, clinicians, and product managers to build tools that drive real change in healthcare. You won't just write code to spec — you'll understand the business problem, engage with stakeholders, and shape the solution.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;As a Senior Software Developer, you will:&lt;/strong&gt;&lt;/p&gt"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer based in Bengaluru specializing in React, Next.js, and TypeScript. Your need for a senior developer who shapes solutions rather than just writing code aligns perfectly with my experience building complex enterprise systems. At RMC ERP, I engineered a robust Laravel and Vue 3 platform handling critical dispatch workflows and real-time sensor feeds, demonstrating my ability to translate intricate business logic into reliable, scalable tools. I am eager to bring this same strategic engineering mindset to Counterpart Health to support your PCPs and improve patient outcomes. I am available for an immediate discussion to review your technical stack and current challenges. Please view my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-02T03:56:22.123Z",
     "deliveredToTelegram": true
   }
 ]
