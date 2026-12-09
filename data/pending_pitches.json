@@ -1,6 +1,54 @@
 [
   {
     "opportunity": {
+      "id": "wwr_mercury-software-engineer-ai-experiences",
+      "type": "remote_job",
+      "title": "Software Engineer - AI Experiences",
+      "companyOrClient": "Mercury",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-ai-experiences?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7552/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States\n&lt;/p&gt;\n\n&lt;p&gt;In 1965, an engineer in Scotland was given a mundane task with a tricky problem to it - banks wanted to close on Saturdays and still serve customers, but they didn’t know how to solve authentication of the right user. James Goodfellow, working at Smiths Industries, uncovered the insight that you needed something you have (a card) and something you know (a PIN). Because someone told him they could only remember 4 digits instead of his proposed 6, today over 3 million ATMs use a card+4 digit PIN over 60 years later.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Like the ATM, Mercury is building technology that pushes forward financial interfaces for the long term. Command is Mercury's LLM"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance React and TypeScript applications. Your focus on pushing financial interfaces forward resonates with my recent work on Zupper Commerce, where I engineered 20+ reusable React components and reduced page load times by 25% through advanced memoization and code splitting. I bring the same precision to AI-driven experiences, having built Cerebrum, a note-taking platform leveraging RAG architecture and Grok API. I am ready to deliver scalable, low-latency frontend solutions for Mercury’s Command platform immediately. Please review my work at https://cipher-vortex.vercel.app and let’s discuss how I can contribute to your engineering team.",
+    "createdAt": "2026-12-09T06:23:13.369Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "rok_1138740",
+      "type": "remote_job",
+      "title": "Staff, Software Engineer (L4)",
+      "companyOrClient": "Twilio",
+      "budgetOrSalary": "Competitive Market Rate",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-l4-twilio-1138740",
+      "description": "   Who we areÂ   \n At Twilio, weâre shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to Â hundreds of thousands of businessesÂ  and empower millions of developers worldwide to craft personalized customer experiences. \n Our dedication to  remote-first work , and strong culture of connection and global inclusion means that no matter your location, youâre part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, weâre acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.  .  \n  Hiring and how we work  \n We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!Â  \n Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or custom",
+      "tags": [
+        "programming"
+      ]
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance React, Node.js, and scalable API architectures. Your need for robust communication infrastructure resonates with my work on Yeshu Tours & Travels, where I engineered a real-time booking engine featuring Redis caching and seamless WhatsApp integration to handle high-traffic user interactions. I also optimized Zupper Commerce, reducing page load times by 25% through advanced memoization and code splitting. I am ready to bring this same focus on performance, scalability, and clean architecture to Twilio’s remote-first team immediately. Please review my portfolio at https://cipher-vortex.vercel.app to see my recent work and let’s discuss how I can contribute to your engineering goals.",
+    "createdAt": "2026-12-09T06:23:11.709Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "rok_1138748",
+      "type": "remote_job",
+      "title": "Engineering Manager â Backend",
+      "companyOrClient": "Jitterbit",
+      "budgetOrSalary": "Competitive Market Rate",
+      "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-backend-jitterbit-1138748",
+      "description": " Company Description  Jitterbit is a leading data, application, and process workflow automation solution. Rooted in iPaaS and fueled by an ambitious vision, we integrate critical business processes to deliver the experiences and insights needed by enterprises of all sizes to accelerate their digital journey and future proof their business. Simply put, we power people to perform their best.  Jitterbit empowers business transformation by automating critical business processes for faster, more informed decision-making. Jitterbit is the only provider to seamlessly combine and simplify the power of integration, APIM, and no-code app creation to amplify the value of your tech stack and speed up your digital journey. Organizations worldwide rely on Jitterbitâs experience and expertise to help them save time and money, while creating exceptional experiences, now and into the future.  Job Description  Â   Jitterbit is a recognized leader in Integration Platform as a Service (iPaaS) and API Ma",
+      "tags": [
+        "programming"
+      ]
+    },
+    "pitch": "Hi Jitterbit, I am Kiran S R, a Full Stack Engineer specializing in high-performance backend architectures and enterprise integration. Your focus on iPaaS and API management aligns perfectly with my experience building complex, scalable systems. At RMC ERP, I engineered a robust Laravel and Vue 3 platform handling real-time sensor feeds, batching logs, and intricate dispatch workflows, demonstrating my ability to manage heavy data processing and seamless API interactions. I bring deep expertise in Node.js, Redis, and TypeScript to help streamline your integration capabilities and accelerate digital transformation. I am ready to contribute immediately to your engineering goals with a focus on efficiency and reliability. Let’s connect to discuss how I can add value to your backend team. View my work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-09T06:23:10.642Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "hn_50808083",
       "type": "freelance",
       "title": "HN: Acquill | Accounting Product Specialist (CPA); engineers, designers, marketers |",
@@ -1443,48 +1491,6 @@
     },
     "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer based in Bengaluru specializing in React, Next.js, and TypeScript. Your need for a senior developer who shapes solutions rather than just writing code aligns perfectly with my experience building complex enterprise systems. At RMC ERP, I engineered a robust Laravel and Vue 3 platform handling critical dispatch workflows and real-time sensor feeds, demonstrating my ability to translate intricate business logic into reliable, scalable tools. I am eager to bring this same strategic engineering mindset to Counterpart Health to support your PCPs and improve patient outcomes. I am available for an immediate discussion to review your technical stack and current challenges. Please view my work at https://cipher-vortex.vercel.app.",
     "createdAt": "2026-12-02T03:56:22.123Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_clover-health-senior-software-engineer",
-      "type": "remote_job",
-      "title": "Senior Software Engineer",
-      "companyOrClient": "Clover Health",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote - USA\n&lt;/p&gt;\n\n&lt;p&gt;At Counterpart Health, we are transforming healthcare and improving patient care with our innovative primary care tool, Counterpart Assistant. By supporting Primary Care Physicians (PCPs), we are able to deliver improved outcomes to our patients at a lower cost through early diagnosis and longitudinal care management of chronic conditions.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;We are looking for a Senior Software Engineer with expertise in full-stack engineering. In this role, you will collaborate with developers, data scientists, healthcare professionals, and product managers to build tools that improve real-world health outcomes.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;As a Senior Software Engineer, you will:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Simplify the complexities of healthcare by building scalable, efficient systems that enhance human efforts.&lt;/li&gt;\n&lt;li&gt;Stay up-to-date with new tool"
-    },
-    "pitch": "Hi Clover Health team, I’m Kiran S R, a Senior Full Stack Engineer specializing in building scalable systems that simplify complex workflows. Your need for efficient healthcare tools aligns perfectly with my recent work on RMC ERP, where I architected a Laravel and Vue 3 platform handling real-time sensor feeds and dispatch logic. I also optimized Zupper Commerce’s React architecture, reducing page loads by 25% via memoization. I excel at collaborating with cross-functional teams to deliver robust, high-performance applications that drive tangible outcomes. I am ready to bring this same precision to Counterpart Assistant. Please review my portfolio at https://cipher-vortex.vercel.app for more details.",
-    "createdAt": "2026-12-02T03:56:13.777Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_maven-clinic-staff-software-engineer-identity-platform",
-      "type": "remote_job",
-      "title": "Staff Software Engineer, Identity Platform",
-      "companyOrClient": "Maven Clinic",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-identity-platform",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; New York, NY; Remote, US (Hub cities)\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platform, Maven provides direct access to virtual care across 30+ specialties, as well as dedicated hormone and GLP-1 care programs purpose-built for women. Founded in 2014 by CEO Kate Ryder, Maven Clinic has raised more than $425 million from leading healthcare and technology investors including General Cataly"
-    },
-    "pitch": "Maven Clinic’s mission to scale equitable healthcare is a challenge I’m eager to help solve. As a Full Stack Engineer in Bengaluru, I specialize in building secure, high-performance identity and data systems using Next.js, TypeScript, and Node.js.\n\nMy recent work on RMC ERP demonstrates my ability to manage complex enterprise workflows and sensitive data, while my performance optimizations at Zupper Commerce—reducing page loads by 25%—highlight my commitment to user experience and system efficiency. I am prepared to bring this same rigor to your Identity Platform, ensuring robust security and seamless integration across your virtual care ecosystem.\n\nI would welcome the chance to discuss how my background aligns with your technical needs. Please review my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-02T03:56:03.647Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_airbnb-software-engineer-passport-commerce-web",
-      "type": "remote_job",
-      "title": "Software Engineer, Passport &amp; Commerce, Web",
-      "companyOrClient": "Airbnb",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/airbnb-software-engineer-passport-commerce-web",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote, USA\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;span&gt;Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;The Community You Will Join:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Passport &amp;amp; Commerce builds the trusted account and commerce foundation that lets anyone, anywhere, become part of the Airbnb community — from their first sign-up, through the profile and connections they build, to every booking, benefit, and business transaction along the way.&lt;/li&gt;\n&lt;li&gt;We're a newly formed org within Guest &amp;amp; Host that brings"
-    },
-    "pitch": "Hi Airbnb Passport & Commerce team, I’m a Full Stack Engineer specializing in high-performance web applications using React, TypeScript, and Node.js. I recently built \"Yeshu Tours & Travels,\" a full-scale booking engine featuring a customer portal, admin dashboard, and Redis caching, directly mirroring the commerce and transaction flows your team manages. Additionally, my work on \"Zupper Commerce\" optimized page load times by 25% through code splitting, ensuring the scalability and speed critical for Airbnb’s global user base. I am ready to leverage my experience in building robust, high-traffic platforms to support your account and commerce infrastructure immediately. Please review my work at https://cipher-vortex.vercel.app to see how I can contribute to your next release.",
-    "createdAt": "2026-12-02T03:55:55.433Z",
     "deliveredToTelegram": true
   }
 ]
