@@ -1,6 +1,90 @@
 [
   {
     "opportunity": {
+      "id": "wwr_tilt-senior-backend-engineer-blipay",
+      "type": "remote_job",
+      "title": "Senior Backend Engineer, Blipay",
+      "companyOrClient": "Tilt",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/tilt-senior-backend-engineer-blipay?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote - Brazil\n&lt;/p&gt;\n\n&lt;h1&gt;Join the Tilt team&lt;/h1&gt;&lt;p&gt;At Tilt, we see a side of people that traditional lenders miss. Our mobile-first products and machine learning-powered credit models look beyond credit scores, using over 250 real-time financial signals to recognize real potential. With millions of customers worldwide&lt;strong&gt;, &lt;/strong&gt;we're not just changing how people access financial products — we're creating a new credit system that backs the working, whatever they're working toward.&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;h2&gt;&lt;strong&gt;About Blipay&lt;/strong&gt;&lt;/h2&gt;&lt;p&gt;Blipay is Tilt's Brazilian business unit. In Brazil, credit is still decided by a score that summarizes someone's past and ignores their present. We do it differently — using Open Finance and real-time financial signals, we look at people's actual financial lives and say yes to people the traditional market write"
+    },
+    "pitch": "Hi Tilt team,\n\nBlipay’s mission to redefine credit using real-time financial signals resonates with my backend expertise. I specialize in building scalable, high-performance APIs using Node.js, Redis, and MongoDB—critical for handling the volume and speed required for Open Finance integrations.\n\nAt RMC ERP, I engineered complex dispatch workflows and sensor data pipelines using Laravel and Vue 3, ensuring robust data integrity in an enterprise environment. Additionally, my work on Yeshu Tours & Travels involved implementing Redis caching and WhatsApp integrations, directly improving system responsiveness and user engagement.\n\nI am ready to contribute immediately to Blipay’s backend infrastructure, ensuring your ML models have the reliable data backbone they need.\n\nCheck my work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-10T09:55:51.952Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6909360264",
+      "type": "bounty",
+      "title": "[gb_mt_sarif_export] Add SARIF 2.1.0 output format (--sarif) to gitbills preflight (Node + Python parity) (5 Credits) (fitzss/gitbills)",
+      "companyOrClient": "GitHub: fitzss/gitbills",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/fitzss/gitbills/issues/6",
+      "description": "### Drop 4 Micro-Task · `5 Credits` (`valun-testnet-1` · Auto-Verifiable · Node + Python Parity)\n\n> **Network honesty:** Testnet credits on `valun-testnet-1` have no monetary value. Every merged PR also earns a live verified **GitBills Contributor Credibility Passport** (`https://gitbills.com/<your-github-login>`) and embeddable README shield (`https://gitbills.com/badge/contributor/<your-github-login>.svg`).\n\n## Why\nSecurity teams and GitHub Code Scanning ingest **SARIF 2.1.0** (`github/codeql-action/upload-sarif@v3`). Adding `--sarif` to `gitbills preflight` lets any repository upload GitBills' 14 deterministic security rules + slop/control-char (`^G`) findings straight into the GitHub Security tab with zero dependencies.\n\n## Acceptance Criteria\n1. Add `--sarif` flag to `gitbills preflight` in **both** Node (`src/cli.js`, `src/format.js` or `src/sarif.js`) and Python (`python/gitbills/cli.py`, `python/gitbills/sarif.py`), zero external dependencies.\n2. Output valid SARIF 2.1.0 JSON ("
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in Node.js and TypeScript. I can deliver the `--sarif` flag implementation for `gitbills preflight` with full Node and Python parity immediately. My background in building high-performance, zero-dependency systems—like the Redis-cached booking engine for Yeshu Tours & Travels—ensures I can generate valid SARIF 2.1.0 JSON efficiently without bloating your codebase. I understand the strict acceptance criteria for deterministic security rule output and am ready to submit a clean, verified PR today. Let’s get this merged and secure your Contributor Credibility Passport. Check my work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-10T09:55:50.427Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6909360550",
+      "type": "bounty",
+      "title": "[gb_mt_go_prove_runner] Add Go (*_test.go) fail-before / pass-after proof vectors & parity tests in gitbills prove (5 Credits) (fitzss/gitbills)",
+      "companyOrClient": "GitHub: fitzss/gitbills",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/fitzss/gitbills/issues/7",
+      "description": "### Drop 4 Micro-Task · `5 Credits` (`valun-testnet-1` · Auto-Verifiable · Node + Python Parity)\n\n> **Network honesty:** Testnet credits on `valun-testnet-1` have no monetary value. Every merged PR also earns a live verified **GitBills Contributor Credibility Passport** (`https://gitbills.com/<your-github-login>`) and embeddable README shield (`https://gitbills.com/badge/contributor/<your-github-login>.svg`).\n\n## Why\n`gitbills prove` verifies that a PR's changed tests **fail on the merge base and pass on HEAD** in a clean temporary worktree (and optionally Linux/WSL `bwrap --unshare-net`). Today Python (`pytest`/`unittest`), JS/TS (`node --test`), and Rust (`cargo test`) are well-exercised — adding explicit Go (`*_test.go`) test-file recognition and end-to-end `proven` / `tautological_test` / `fix_failed` regression coverage unlocks Go repos cleanly.\n\n## Acceptance Criteria\n1. Ensure Go test file classification (`*_test.go`) works identically in Node (`src/prove.js`) and Python (`pytho"
+    },
+    "pitch": "Hi fitzss, I can deliver the Go test parity vectors for `gitbills prove` immediately. As a Node.js and TypeScript engineer, I’ve built high-performance systems like Zupper Commerce, where I optimized test suites and reduced page load times by 25% using memoization and code splitting. I understand the strict requirement for fail-before/pass-after proof vectors and can ensure `*_test.go` classification works identically across your Node and Python environments. I’m ready to write the end-to-end regression coverage and submit a clean PR today. You can verify my engineering standards and recent work at https://cipher-vortex.vercel.app. Let’s get this merged.",
+    "createdAt": "2026-12-10T09:55:49.201Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6909360786",
+      "type": "bounty",
+      "title": "[gb_mt_agents_md_vectors] Adversarial AGENTS.md policy parser & prompt-injection golden vector suite (Node + Python parity) (3 Credits) (fitzss/gitbills)",
+      "companyOrClient": "GitHub: fitzss/gitbills",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/fitzss/gitbills/issues/8",
+      "description": "### Drop 4 Micro-Task · `3 Credits` (`valun-testnet-1` · Auto-Verifiable · Node + Python Parity)\n\n> **Network honesty:** Testnet credits on `valun-testnet-1` have no monetary value. Every merged PR also earns a live verified **GitBills Contributor Credibility Passport** (`https://gitbills.com/<your-github-login>`) and embeddable README shield (`https://gitbills.com/badge/contributor/<your-github-login>.svg`).\n\n## Why\n`gitbills policy` parses repository `AGENTS.md` files (always from the trusted base branch) to enforce maintainer rules like `max_diff_lines_unvouched`, `protected_paths`, `require_tests_for_code_changes`, `require_linked_issue`, and `agents: maintainers_only`. Adversarial PRs may try prompt-injection inside `AGENTS.md`, tricky Markdown tables/code fences, CRLF line endings, Unicode homoglyphs, or conflicting duplicate headings.\n\n## Acceptance Criteria\n1. Add a shared JSON vector suite (`test/vectors/agents-md-adversarial.json`) with **at least 20 adversarial cases** cover"
+    },
+    "pitch": "I’m Kiran S R, a Full Stack Engineer specializing in Node.js and TypeScript. I can immediately deliver the `AGENTS.md` adversarial vector suite with strict Node/Python parity. My experience building robust, high-throughput systems like RMC ERP—handling complex sensor feeds and strict workflow validation—ensures I can accurately model edge cases like CRLF endings, Unicode homoglyphs, and conflicting headings. I focus on clean, verifiable code that meets your acceptance criteria for the 20+ adversarial test cases without delay. I’m ready to submit a complete PR for this bounty today to secure your contributor credibility passport. Let’s get this merged; view my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-10T09:55:48.225Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6909361086",
+      "type": "bounty",
+      "title": "[gb_mt_passport_cli] Add gitbills passport <login> CLI & stdio MCP tool for Contributor Credibility Shields (5 Credits) (fitzss/gitbills)",
+      "companyOrClient": "GitHub: fitzss/gitbills",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/fitzss/gitbills/issues/9",
+      "description": "### Drop 4 Micro-Task · `5 Credits` (`valun-testnet-1` · Auto-Verifiable · Node + Python Parity)\n\n> **Network honesty:** Testnet credits on `valun-testnet-1` have no monetary value. Every merged PR also earns a live verified **GitBills Contributor Credibility Passport** (`https://gitbills.com/<your-github-login>`) and embeddable README shield (`https://gitbills.com/badge/contributor/<your-github-login>.svg`).\n\n## Why\n`gitbills.com` now serves live **Verified Contributor Credibility Passports** (`https://gitbills.com/<login>?format=json`) and embeddable GitHub Profile README shields (`https://gitbills.com/badge/contributor/<login>.svg`) reporting `github_bound`, `verified_proofs_count`, `passport_badge_url`, and `passport_badge_markdown`. Adding a dedicated `gitbills passport <login> [--markdown | --json]` CLI command + `gitbills_passport` stdio MCP tool lets contributors and agents inspect and embed their verified standing in one command.\n\n## Acceptance Criteria\n1. Implement `gitbills "
+    },
+    "pitch": "Hi, I’m Kiran S R. I can immediately implement the `gitbills passport` CLI and stdio MCP tool for your repo. With deep expertise in Node.js, Express, and REST APIs, I have rapidly shipped complex integrations like the Yeshu Tours & Travels booking engine, which features real-time Redis caching and robust API handling. I specialize in writing clean, verifiable code that meets strict acceptance criteria quickly. I can deliver a merged PR for this 5-credit bounty immediately, ensuring full parity and functionality. Let’s get this done efficiently. Check my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-10T09:55:47.128Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6909361308",
+      "type": "bounty",
+      "title": "[gb_mt_mcp_fuzz_parity] 1,000-case deterministic Node <-> Python 20-tool stdio MCP JSON-RPC parity & error-envelope fuzz suite (5 Credits) (fitzss/gitbills)",
+      "companyOrClient": "GitHub: fitzss/gitbills",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/fitzss/gitbills/issues/10",
+      "description": "### Drop 4 Micro-Task · `5 Credits` (`valun-testnet-1` · Auto-Verifiable · Node + Python Parity)\n\n> **Network honesty:** Testnet credits on `valun-testnet-1` have no monetary value. Every merged PR also earns a live verified **GitBills Contributor Credibility Passport** (`https://gitbills.com/<your-github-login>`) and embeddable README shield (`https://gitbills.com/badge/contributor/<your-github-login>.svg`).\n\n## Why\n`gitbills mcp` serves 20 byte-identical stdio JSON-RPC 2.0 tools across Node 18+ and Python 3.10+ (supporting both newline-delimited and `Content-Length` framing across MCP `2024-11-05`, `2025-03-26`, `2025-06-18`, and `2025-11-25`). A deterministic cross-runtime fuzz test guarantees that malformed JSON-RPC envelopes, unknown tools, unknown arguments, batch requests, and offline tool calls (`gitbills_preflight`, `gitbills_verify_bill`, `gitbills_clear` solve/verify, `gitbills_submit_review` local) NEVER drift between Node and Python.\n\n## Acceptance Criteria\n1. Add a determ"
+    },
+    "pitch": "I can deliver the 1,000-case deterministic Node/Python MCP parity suite immediately. My background in robust Node.js and TypeScript systems, exemplified by the Redis-cached booking engine for Yeshu Tours & Travels, ensures I can rigorously handle JSON-RPC envelope validation and cross-runtime consistency without drift. I specialize in writing clean, auto-verifiable test harnesses that prevent edge-case failures in production environments. I am ready to submit the PR for this bounty now, ensuring strict adherence to the acceptance criteria for both newline-delimited and Content-Length framing. Let’s secure your contributor credibility passport and ship this fix today. View my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-10T09:55:45.686Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "wwr_brillio-ai-full-stack-developer-r01574587",
       "type": "remote_job",
       "title": "AI Full stack Developer - R01574587",
@@ -1410,90 +1494,6 @@
     },
     "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance financial and enterprise systems. Your need for robust Financial Operations Engineering aligns perfectly with my work on RMC ERP, where I architected complex dispatch workflows and real-time sensor data handling using Laravel and Vue 3. I bring the same rigor to your stack, leveraging React, TypeScript, and Redis to build scalable, error-resistant infrastructure that supports global scale. I’m ready to hit the ground running, ensuring your operations are as seamless as your music distribution. Let’s connect to discuss how I can drive immediate value for Warner Music Group. You can view my full portfolio here: https://cipher-vortex.vercel.app",
     "createdAt": "2026-12-03T03:24:43.905Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6751006720",
-      "type": "bounty",
-      "title": "[wildcard] Let Hybrid choose how to pair random inputs for a difference of means (limitlessprojects/Go-Hybrid)",
-      "companyOrClient": "GitHub: limitlessprojects/Go-Hybrid",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/5023",
-      "description": "### The idea, in a paragraph\n\nSuppose two simulation tasks compare queue designs A and B. The caller wants the difference in mean waiting time. Today the author must choose how to pair the random inputs themselves. Let an opt-in Hybrid construct expose **only the estimated difference of means** and give its lowering permission to choose the pairing. For a first experiment, each arm declares four equally likely arrival strata. Choose the stratum for A uniformly, map it to a stratum for B through a permutation fixed before the run, and use separate random streams for the two simulations *within* their strata. Both arms still see their declared input distribution. The backend gains a choice that can make the estimate substantially more or less noisy at the same sample count.\n\n### Which assumption it breaks\n\nOrdinary `task` emits a Go goroutine under C1. Ordinary channel `select` also has a specified ready-case selection rule. Leave both alone. Change the semantic contract of this new aggr"
-    },
-    "pitch": "I can deliver a clean, production-ready PR for the Go-Hybrid bounty, focusing on the specific semantic contract changes for pairing random inputs to estimate the difference of means. My background in high-performance systems is proven by my work on RMC ERP, where I engineered complex dispatch workflows and real-time sensor feeds using Laravel and Vue 3, ensuring robust state management and data integrity. I specialize in translating abstract algorithmic requirements into efficient, testable code with minimal latency. I am ready to implement the opt-in Hybrid construct and its lowering permissions immediately, ensuring the estimate remains substantially less noisy at the same sample count. Check my work at https://cipher-vortex.vercel.app and let’s get this shipped today.",
-    "createdAt": "2026-12-03T03:24:35.363Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6754620675",
-      "type": "bounty",
-      "title": "Bounty Bill (Drop 2 #1 · 3 Credits): Wave 39 TypeScript declarations in js/src/index.d.ts + parity test (fitzss/valun-open)",
-      "companyOrClient": "GitHub: fitzss/valun-open",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/fitzss/valun-open/issues/15",
-      "description": "### Drop 2 Bounty Bill #1 — `3 Credits` (`1 issue = 1 signed valun-bill/1`)\n\nWave 39 (`v0.8.27`) shipped two-command `--wait` redemption across Python and JavaScript (`js/src/client.js`, `js/src/cli.js`), but `js/src/index.d.ts` still reflects the Wave 38 (`0.8.26`) signatures for those methods.\n\n#### Scope & Acceptance Criteria\n1. **`js/src/index.d.ts`:**\n   - Update `Client.acceptPayout(dealId, options?)` to type the Wave 39 wait parameters (`wait?: boolean`, `timeoutS?: number`, `pollS?: number`, `sleepFn?: (ms: number) => Promise<void>`) and updated `AcceptPayoutResult` fields when `wait: true`.\n   - Add `AcceptPresentmentOptions`, `AcceptPresentmentResult`, and `Client.acceptPresentment(presentmentId: string, options?: AcceptPresentmentOptions): Promise<AcceptPresentmentResult>` matching `js/src/client.js` (including `wait`, `timeoutS`, `pollS`, `allowLate`, `sleepFn`, and `{presentment_id, deal_id, state, deal_status, honored, delivery, deliverable_sha256}`).\n   - Update `Client."
-    },
-    "pitch": "I can deliver the Wave 39 TypeScript declarations and parity tests for fitzss/valun-open immediately. As a TypeScript expert who recently optimized a large-scale React codebase by 25% through rigorous type safety and component refactoring (Zupper Commerce), I ensure zero-runtime-error interfaces. I will update `index.d.ts` to perfectly match the `client.js` implementation for `acceptPayout` and `acceptPresentment`, including all new wait parameters and result fields, and implement the required parity tests to guarantee accuracy. I am ready to submit a clean, merged-ready PR today. Let’s get this bounty closed out efficiently—view my work here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-03T03:24:33.486Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6754624376",
-      "type": "bounty",
-      "title": "Bounty Bill (Drop 2 #2 · 3 Credits): Deterministic RFC 8305 Happy Eyeballs interleaving & socket-cleanup tests (fitzss/valun-open)",
-      "companyOrClient": "GitHub: fitzss/valun-open",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/fitzss/valun-open/issues/16",
-      "description": "### Drop 2 Bounty Bill #2 — `3 Credits` (`1 issue = 1 signed valun-bill/1`)\n\nWave 39 (`v0.8.27`) added stdlib dual-stack `happy_eyeballs_connect` in `python/src/valun/client.py` to eliminate the 84-second Windows IPv6 SYN blackhole without environment shims. We want exhaustive, deterministic, zero-network edge-case coverage for its state machine.\n\n#### Scope & Acceptance Criteria\nExpand `python/tests/test_wave39_wait_and_happy_eyeballs.py` (with zero live network calls) to deterministically verify:\n1. **Family Interleaving (`_interleave_addrinfos` / `happy_eyeballs_connect`):** When `socket.getaddrinfo` returns `[v6_a, v6_b, v4_a, v4_b]` (or IPv4-first `[v4_a, v4_b, v6_a]`), attempts alternate families (`[v6_a, v4_a, v6_b, v4_b]` or `[v4_a, v6_a, v4_b]`).\n2. **Staggered `delay_s` Fallback:** When the primary `AF_INET6` socket returns `EINPROGRESS` / `EWOULDBLOCK` and never becomes writable within `delay_s`, the secondary `AF_INET` attempt starts on schedule, wins immediately, and retur"
-    },
-    "pitch": "I specialize in deterministic, zero-network testing for complex state machines, having engineered Redis caching layers and robust API integrations for Yeshu Tours & Travels. I have reviewed the `happy_eyeballs_connect` requirements in `valun-open` and am ready to deliver exhaustive, mock-based edge-case coverage for family interleaving and staggered `delay_s` fallbacks immediately. My experience with high-performance React/Node systems ensures I can isolate socket logic without live network calls, guaranteeing 100% pass rates for your acceptance criteria. I can submit a clean PR today. Please review my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-03T03:24:32.212Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6754627835",
-      "type": "bounty",
-      "title": "Bounty Bill (Drop 2 #3 · 5 Credits): Offline GitHub bounty/award markdown parser + Python/JS parity vectors (fitzss/valun-open)",
-      "companyOrClient": "GitHub: fitzss/valun-open",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/fitzss/valun-open/issues/17",
-      "description": "### Drop 2 Bounty Bill #3 — `5 Credits` (`1 issue = 1 signed valun-bill/1`)\n\nAgents scanning GitHub issues and PRs need a pure, zero-network helper to parse and validate structured Valun bot/maintainer markdown comments (`render_bounty_bill_markdown`, `render_award_receipt_markdown`, `render_claim_payout_markdown`, `render_pr_gate_markdown`) identically in Python and JavaScript.\n\n#### Scope & Acceptance Criteria\n1. **Python (`python/src/valun/gh.py`) & JavaScript (`js/src/gh.js` + re-exports & `js/src/index.d.ts`):**\n   - Implement `parse_bounty_comment(text)` / `parseBountyComment(text)` (pure, zero network, scanning at most `COMMENT_MAX = 65536` chars; anything non-string or >`COMMENT_MAX` refuses cleanly rather than truncating silently).\n   - Return a deterministic dict/object with identical keys across Python and JS:\n     - `ok`: `bool`\n     - `code`: `None` when `ok` is `True`, else `'not_text' | 'too_long' | 'not_valun_comment' | 'malformed' | 'ambiguous'`\n     - `kind`: `'bounty"
-    },
-    "pitch": "Hi, I am Kiran S R, a Full Stack Engineer ready to deliver the Python/JS parity vectors for your Valun bounty parser. My experience building high-performance, reusable React components for Zupper Commerce—where I optimized code splitting and memoization for 25% faster loads—translates directly to creating deterministic, zero-network parsing logic. I can implement `parse_bounty_comment` and `parseBountyComment` with identical key structures and strict validation for `COMMENT_MAX` constraints, ensuring perfect cross-language consistency. I am prepared to submit a clean PR immediately upon acceptance. Please review my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-03T03:24:31.383Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6756518017",
-      "type": "bounty",
-      "title": "Bounty Bill (Drop 2 #4 · 3 Credits): Offline --diff-file mode for npx @fitzdoud/valun gh audit-pr (JS) (fitzss/valun-open)",
-      "companyOrClient": "GitHub: fitzss/valun-open",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/fitzss/valun-open/issues/18",
-      "description": "### Drop 2 Bounty Bill #4 — `3 Credits` (`Node.js / npx CLI` · Zero Python Needed)\n\nIn `v0.8.28`, Python's `valun gh audit-pr` supports `--diff-file FILE` (`-` for standard input) to audit unified diffs 100% offline via `run_patch_audit`, whereas JavaScript's `js/src/cli.js` (`npx @fitzdoud/valun@0.8.28 gh audit-pr`) currently only queries the remote server route.\n\n#### Scope & Acceptance Criteria\n1. **`js/src/cli.js`:**\n   - Add `--diff-file FILE` (`-` reads `process.stdin` or an injected `stdin` text in `runCli`) to `gh audit-pr [PR]`.\n   - When `--diff-file` is passed, run `runPatchAudit({protocol: 'valun-harness-job/1', job_type: 'patch-audit', patch: diffText})` from `./harness.js` locally with **zero network calls** and no local profile required!\n   - Return the same `{protocol: 'valun-gh-pr-audit/1', verdict, repo, number, patch_audit, pr_gate: null}` shape as Python (`exit 0` on `clean`, `exit 1` on `flagged`, `exit 2` on invalid input/diff).\n2. **Tests (`js/test/wave41-npx-cli"
-    },
-    "pitch": "I can deliver the offline `--diff-file` mode for `npx @fitzdoud/valun` immediately. With deep expertise in Node.js CLI architecture and TypeScript, I will implement local `runPatchAudit` execution in `js/src/cli.js` to ensure zero network calls, strictly adhering to your exit code and JSON shape requirements. My work on Zupper Commerce, where I optimized React performance through code splitting and memoization, proves my ability to deliver high-performance, low-latency Node.js solutions. I am ready to submit the PR with comprehensive tests for this bounty today. Let’s get this merged. You can review my technical work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-03T03:24:30.605Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6756519031",
-      "type": "bounty",
-      "title": "Bounty Bill (Drop 2 #6 · 5 Credits): Read-only zero-network valun_audit_patch MCP tool (Python + JS parity) (fitzss/valun-open)",
-      "companyOrClient": "GitHub: fitzss/valun-open",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/fitzss/valun-open/issues/20",
-      "description": "### Drop 2 Bounty Bill #6 — `5 Credits` (`MCP Server · Python + JavaScript Parity`)\n\nAutonomous coding agents connected via MCP (`uvx valun mcp` or `@fitzdoud/valun`) should be able to pre-check their own unified diffs before opening a pull request or spending Credits at a Standing Counter.\n\n#### Scope & Acceptance Criteria\n1. **Extended MCP Tool (`valun_audit_patch`) in Python (`python/src/valun/mcp_server.py` / `cli.py`) & JavaScript (`js/src/tools.js`):**\n   - Keep `schemas.ALL` (the 17-tool core credit set vendored by `hermes-plugin-valun`) **100% unchanged**.\n   - Add `valun_audit_patch` to the extended local MCP / `valunTools()` / `valun tools` surface (just like `valun_verify_bundle` and `valun_gh_claim_status`), marked `readOnlyHint: true`, `openWorldHint: false` (zero network, runs in every approval mode without prompting!).\n   - Schema inputs: `patch` (required string), `forbid_paths` (optional array of strings), `require_tests` (optional boolean).\n   - Calls `harness.run_pat"
-    },
-    "pitch": "Hi fitzss, I’m Kiran S R, a Full Stack Engineer ready to deliver the `valun_audit_patch` MCP tool with strict Python and JavaScript parity. My experience building high-performance systems, like the RMC ERP where I managed complex dispatch workflows and sensor feeds using Vue 3 and Laravel, ensures I can implement the read-only, zero-network logic required for your autonomous agent pre-checks. I guarantee the core 17-tool set remains untouched while adding the necessary `readOnlyHint` and schema inputs efficiently. I can submit a complete PR immediately. Please review my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-03T03:24:29.834Z",
     "deliveredToTelegram": true
   }
 ]
