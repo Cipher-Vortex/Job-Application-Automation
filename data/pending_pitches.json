@@ -1,6 +1,48 @@
 [
   {
     "opportunity": {
+      "id": "hn_50844602",
+      "type": "freelance",
+      "title": "HN: Multifactor (YC F25) | San Francisco | ONSITE | Full-time | Senior Software Engi",
+      "companyOrClient": "Hacker News YC / Startup Founder",
+      "budgetOrSalary": "Direct Contract / Competitive",
+      "url": "https://news.ycombinator.com/item?id=50844602",
+      "description": "Multifactor (YC F25) | San Francisco | ONSITE | Full-time | Senior Software Engineer, Agent Infrastructure; Senior Full-Stack Engineer | $160k–$230k + 0.25%–0.5% Multifactor is the best way to securely share online accounts with people and AI agents. You sign in to an account once, we keep that sign-in working, and a person or an agent uses the account through a link, without anyone being handed the password. I&#x27;m Vivek, the founder. We are hiring two senior engineers: Agent Infrastructure: own the AI agent that signs real people in to any website through a real browser, and the browsers it runs on. Signing in is the hardest step on the web to automate: every site does it differently, sites change without notice, and many treat any automated browser as an attack. You have shipped AI agents, automated real browsers at scale, and kept automation working on sites that fight it. Full-Stack: own our core product, a security product centered on end-to-end encryption, built by fleets of c"
+    },
+    "pitch": "Vivek, I am Kiran S R, a Full Stack Engineer from Bengaluru ready to own Multifactor’s core security product. My background in building resilient, high-performance systems directly aligns with your need for robust infrastructure. At Zupper Commerce, I engineered 20+ reusable React components and implemented strategic code splitting, reducing page load times by 25%—a testament to my ability to optimize complex applications for speed and reliability. I am confident in my capacity to deliver immediate value to your end-to-end encryption platform and agent infrastructure stack. I would welcome the opportunity to discuss how my expertise in TypeScript, Node.js, and secure architecture can support your YC F25 growth. Please review my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-11T03:00:54.471Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "wwr_upstart-senior-software-engineer-white-label-platform",
+      "type": "remote_job",
+      "title": "Senior Software Engineer, White Label Platform",
+      "companyOrClient": "Upstart",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-white-label-platform?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/6814/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; United States | Remote\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;strong&gt;About Upstart&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence.&lt;/p&gt;\n&lt;p&gt;As the leading AI lending marketplace, we partner with banks and credit unions to expand access to affordable credit through technology that’s both radically intelligent and deeply human. Our platform runs over one million predictions per borrower using more than 3,000 signals, powering smarter, fairer decisions for millions of custom"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance React, TypeScript, and Node.js architectures. Your need for a robust white label platform aligns perfectly with my recent work on Zupper Commerce, where I engineered 20+ reusable React components and optimized page load times by 25% through advanced memoization and code splitting. I build scalable, production-ready systems that handle complex data flows and ensure seamless user experiences at scale. I am ready to immediately contribute to Upstart’s mission of reducing borrowing complexity with efficient, intelligent code. Let’s connect to discuss how I can deliver immediate value to your engineering team. You can view my technical portfolio and case studies here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-11T03:00:52.432Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "wwr_6sense-staff-software-engineer-data-platform-entity-resolution",
+      "type": "remote_job",
+      "title": "Staff Software Engineer - Data Platform &amp; Entity Resolution",
+      "companyOrClient": "6sense",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/6sense-staff-software-engineer-data-platform-entity-resolution?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/6887/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; United States, Remote\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;strong&gt;Our Mission:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;6sense's mission is to multiply what matters: growth, retention, and efficiency.&amp;nbsp; We envision a future where companies, teams and people reach their full potential.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Our People:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;People are the heart and soul of 6sense. We serve with passion and purpose. We live by our Being 6sense values of Win as One Team, Stay Curious, Do The Right Thing, Own the Outcome, and Create Belonging. &amp;nbsp;Every 6sensor plays a part in deﬁning the future of our industry-leading technology.&amp;nbsp; 6sense is a place where difference-makers roll up their sleeves, take risks, act with in"
+    },
+    "pitch": "Hi 6sense Hiring Team,\n\nAs a Full Stack Engineer specializing in high-performance data pipelines and complex state management, I am eager to bring my expertise to your Data Platform team. My recent work on RMC ERP, an enterprise system handling real-time sensor feeds and intricate dispatch workflows using Laravel, Vue 3, and Inertia.js, directly mirrors the entity resolution and data integrity challenges 6sense faces. I have a proven track record of optimizing backend performance with Redis caching and building scalable architectures that ensure data accuracy at scale. I am ready to leverage my experience with REST APIs and TypeScript to immediately contribute to your mission of multiplying growth and efficiency. I would appreciate the opportunity to discuss how my background aligns with your needs. Please review my portfolio at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-11T03:00:49.763Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "wwr_tilt-senior-backend-engineer-blipay",
       "type": "remote_job",
       "title": "Senior Backend Engineer, Blipay",
@@ -1449,51 +1491,6 @@
     },
     "pitch": "Hi BeyondTrust team,\n\nI am a Senior Full Stack Engineer in Bengaluru, ready to drive immediate impact on your Endpoint Privilege Management solution. My background in building complex, high-stakes enterprise systems aligns perfectly with your need for robust, secure, and scalable development. Specifically, I architected the RMC ERP, a critical business application using Laravel and Vue 3 that processes real-time sensor feeds and dispatch workflows with zero downtime. This experience in handling sensitive operational data and ensuring system integrity directly translates to the precision required for your Windows security portfolio. I bring a proven track record of optimizing performance and leading dynamic teams to deliver cutting-edge results. I am eager to bring this same level of dedication to your remote UK team. Please review my work at https://cipher-vortex.vercel.app.",
     "createdAt": "2026-12-03T03:25:10.625Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_smartsheet-sr-software-engineer-ii-ai-experience-remote-eligible",
-      "type": "remote_job",
-      "title": "Sr. Software Engineer II, AI Experience (Remote Eligible)",
-      "companyOrClient": "Smartsheet",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-ii-ai-experience-remote-eligible",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt;  -REMOTE, USA-\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinking. That is magic at work, and it’s what we show up for every day.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;As a Senior Software Engineer II at Smartsheet, you will create the next generation of our platform while tackling meaningful distributed systems challenges alongside a talented engineering team. You will collaborate closely with product managers and fellow engineers through code reviews and architectural discussions, and you will have the opportunity to mentor other engineers. This role"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in React, TypeScript, and distributed systems. Your focus on orchestrating AI agents and scaling solutions aligns perfectly with my recent work on Cerebrum, an AI note-taking platform built on a RAG architecture with Grok API integration. Additionally, I engineered the RMC ERP system using Laravel and Vue 3, handling complex sensor feeds and dispatch workflows that demonstrate my ability to manage high-throughput enterprise data. I am ready to leverage my expertise in Next.js and Node.js to build the next generation of Smartsheet’s AI-experience platform, ensuring robust performance and seamless agent orchestration. I would love to discuss how my background in building scalable, intelligent systems can immediately contribute to your team’s goals. Please view my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-03T03:25:01.333Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_clover-health-senior-software-engineer-r-d",
-      "type": "remote_job",
-      "title": "Senior Software Engineer (R&amp;D)",
-      "companyOrClient": "Clover Health",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-r-d",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote - USA\n&lt;/p&gt;\n\n&lt;p&gt;At Clover, we are transforming healthcare by building systems that improve real-world health outcomes for our members. Our R&amp;amp;D organization operates with high autonomy, fast delivery cadence, and a bias toward AI-native development: empowered individuals own business outcomes, not tasks.&lt;/p&gt;\n&lt;p&gt;We are looking for a Senior Software Engineer with expertise in full-stack engineering. In this role, you will collaborate with our operators, clinicians, and product managers to build tools that drive real change in healthcare. You won't just write code to spec — you'll understand the business problem, engage with stakeholders, and shape the solution.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;As a Senior Software Engineer, you will:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Simplify the complexities of healthcare by building systems that enhance human efforts. Understand the business contex"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in building scalable, high-performance systems. For Clover’s Senior R&D role, my work on RMC ERP demonstrates my ability to handle complex enterprise workflows and sensor data using Laravel, Vue 3, and Inertia.js. This experience aligns perfectly with your need to simplify healthcare complexities and build robust internal tools. I thrive in autonomous environments where engineers own business outcomes, not just tickets. My focus on performance and clean architecture ensures rapid delivery of impactful solutions. I would welcome the chance to discuss how my full-stack expertise can drive immediate value for your team. Please view my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-03T03:24:52.135Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "rok_1138423",
-      "type": "remote_job",
-      "title": "Software Engineer,  Financial Operations Engineering",
-      "companyOrClient": "Warner Music Group",
-      "budgetOrSalary": "$89000k - $134000k",
-      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-financial-operations-engineering-warner-music-group-1138423",
-      "description": "  At Warner Music Group, weâre a global collective of music makers and music lovers, tech innovators and inspired entrepreneurs, game-changing creatives and passionate team members. Here, we turn dreams into stardom and audiences into fans. We are guided by three core values that underpin everything we do across all our diverse businesses:Â   \n  Â   \n  â¢  Curiosity : We do our best work when weâre immersing ourselves in culture and breaking through barriers. Curiosity is the driving force behind creativity and ingenuity. It fuels innovation, and innovation is the key to our future.Â   \n Â  \n  â¢  Collaboration : Making music and bringing it to the world is all about the power of originality amplified by teamwork. A great idea, like a great song, travels globally. We ignite passions and build connections across our diverse community of artists, songwriters, partners, and fans.  \n Â  \n  â¢  Commitment : We pursue excellence for our team and our talent. Everything in music starts ",
-      "tags": [
-        "programming"
-      ]
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance financial and enterprise systems. Your need for robust Financial Operations Engineering aligns perfectly with my work on RMC ERP, where I architected complex dispatch workflows and real-time sensor data handling using Laravel and Vue 3. I bring the same rigor to your stack, leveraging React, TypeScript, and Redis to build scalable, error-resistant infrastructure that supports global scale. I’m ready to hit the ground running, ensuring your operations are as seamless as your music distribution. Let’s connect to discuss how I can drive immediate value for Warner Music Group. You can view my full portfolio here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-03T03:24:43.905Z",
     "deliveredToTelegram": true
   }
 ]
