@@ -1,6 +1,51 @@
 [
   {
     "opportunity": {
+      "id": "wwr_pinterest-staff-software-engineer-batch-processing-platform",
+      "type": "remote_job",
+      "title": "Staff Software Engineer, Batch Processing Platform",
+      "companyOrClient": "Pinterest",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-batch-processing-platform?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0161/4203/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Seattle, WA, US; Remote, US\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;strong&gt;About Pinterest:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.&lt;/p&gt;\n&lt;p&gt;Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the&amp;nbsp;&lt;a href=\"https://www.pinterestcareers.com/our-life/pinflex/\"&gt;flexibility&lt;/a&gt; to do your best work. Creating a career you love? It’"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance backend systems and scalable frontend architectures. Your need for a Staff Software Engineer on a Batch Processing Platform aligns perfectly with my experience building RMC ERP, an enterprise system managing complex dispatch workflows and real-time sensor feeds using Laravel and Vue 3. I’ve also optimized performance significantly in Zupper Commerce, reducing page load times by 25% through memoization and code splitting. I bring deep expertise in Node.js, Redis caching, and efficient API design to ensure robust, scalable batch operations. I am ready to contribute immediately to your team’s technical goals. Let’s connect to discuss how I can drive value for Pinterest. You can view my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-11T19:57:18.158Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "wwr_gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk",
+      "type": "remote_job",
+      "title": "Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK",
+      "companyOrClient": "GitLab",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7068/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote, Canada\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.&lt;/p&gt;\n&lt;p&gt;The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is"
+    },
+    "pitch": "Hi, I am Kiran S R, a Full Stack Engineer specializing in TypeScript, React, and Node.js. Your focus on developer productivity and AI integration aligns perfectly with my work on Cerebrum, an AI note-taking platform built using RAG architecture and API orchestration. Additionally, at Zupper Commerce, I engineered 20+ reusable React components that reduced page load times by 25% through memoization and code splitting, directly impacting performance and user experience. I am eager to bring this precision to GitLab’s Duo Client SDK, leveraging my proficiency in Next.js and modern frontend patterns to accelerate your development goals. I am ready to start immediately and deliver high-impact results. Please review my portfolio at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-11T19:57:17.373Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "rok_1138839",
+      "type": "remote_job",
+      "title": "Staff Software Engineer - Data Platform & Entity Resolution",
+      "companyOrClient": "6sense",
+      "budgetOrSalary": "Competitive Market Rate",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-data-platform-entity-resolution-6sense-1138839",
+      "description": "   Our Mission:  \n 6sense's mission is to multiply what matters: growth, retention, and efficiency.Â  We envision a future where companies, teams and people reach their full potential. \n  Our People:  \n People are the heart and soul of 6sense. We serve with passion and purpose. We live by our Being 6sense values of Win as One Team, Stay Curious, Do The Right Thing, Own the Outcome, and Create Belonging. Â Every 6sensor plays a part in deï¬ning the future of our industry-leading technology.Â  6sense is a place where difference-makers roll up their sleeves, take risks, act with integrity, and measure success by the value we create for our customers.Â  We want 6sense to be the best chapter of your career.Â    Staff Software Engineer â Data Platform &amp; Entity Resolution \n  About the Role  \n 6sense's data platform powers our company and people intelligence products, including trusted company and people profiles, the identity graph, and company and people matching. The Core Data team o",
+      "tags": [
+        "programming"
+      ]
+    },
+    "pitch": "Hi 6sense team, I am a Full Stack Engineer specializing in building scalable data-driven platforms. Your need for robust entity resolution and identity graph management aligns perfectly with my experience engineering the RMC ERP. There, I built complex dispatch workflows and sensor feed handlers using Laravel and Vue 3, ensuring precise data integrity and efficient state management for enterprise-scale operations. I also optimize performance heavily, as seen in Zupper Commerce where I reduced page load times by 25% through strategic memoization. I am ready to leverage my expertise in REST APIs and backend architecture to help your Core Data team scale their matching engine. I would love to discuss how I can contribute to your data platform’s growth. Please check my work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-11T19:57:16.589Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "hn_50844602",
       "type": "freelance",
       "title": "HN: Multifactor (YC F25) | San Francisco | ONSITE | Full-time | Senior Software Engi",
@@ -1449,48 +1494,6 @@
     },
     "pitch": "Viamo’s mission to bridge the information gap in emerging markets requires robust, scalable infrastructure. I am a Senior Full Stack Engineer specializing in high-performance React, TypeScript, and Node.js architectures. My work on RMC ERP, an enterprise platform handling complex sensor feeds and dispatch workflows, directly mirrors the need for reliable data processing in mission-critical environments. Additionally, my optimization of Zupper Commerce reduced page load times by 25%, ensuring seamless user experiences even on limited bandwidths. I am ready to leverage this expertise to build the next generation of mobile-first solutions for Viamo. Let’s discuss how I can contribute to your team immediately. You can view my full portfolio here: https://cipher-vortex.vercel.app",
     "createdAt": "2026-12-03T03:25:39.441Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_bounteous-aem-front-end-architect",
-      "type": "remote_job",
-      "title": "AEM Front End Architect",
-      "companyOrClient": "Bounteous",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/bounteous-aem-front-end-architect",
-      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7318/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; United States\n&lt;/p&gt;\n\n&lt;div&gt;&lt;span&gt;Bounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products, platforms, and processes. With more than 5,000 team members worldwide, Bounteous delivers AI that sticks, powering adoption and outcomes that move organizations from experimentation to true transformation. Bounteous is backed by New Mountain Capital, a New York-based growth-oriented investment firm that emphasizes business building.&lt;/span&gt;&lt;/div&gt;&lt;div&gt;\n&lt;p&gt;We are seeking an experienced AEM Full Stack Architect to lead the architectural design, development, and migration of enterprise-sc"
-    },
-    "pitch": "Subject: AEM Front End Architect Application: Enterprise-Scale Performance & Architecture\n\nHi Bounteous Team,\n\nI am a Full Stack & Frontend Engineer specializing in high-performance enterprise architectures. Your search for an AEM Architect aligns perfectly with my experience building scalable systems like RMC ERP, where I engineered complex dispatch workflows and real-time sensor data handling using Vue 3 and Inertia.js. I bring a proven track record of optimizing frontend performance, having reduced page load times by 25% through advanced memoization and code splitting in my work with Zupper Commerce. I am ready to lead your architectural design and migration efforts, ensuring robust, AI-driven product scalability. I would welcome the chance to discuss how my technical expertise can accelerate your enterprise transformation goals. Please review my portfolio at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-03T03:25:30.357Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_carrot-software-engineer",
-      "type": "remote_job",
-      "title": "Software Engineer",
-      "companyOrClient": "Carrot",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/carrot-software-engineer",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;strong&gt;About Carrot: &lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;a href=\"https://c212.net/c/link/?t=0&amp;amp;l=en&amp;amp;o=4420559-1&amp;amp;h=3535232987&amp;amp;u=https%3A%2F%2Fwww.carrotfertility.com%2F&amp;amp;a=Carrot+Fertility\"&gt;Carrot&lt;/a&gt; is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand multinational employers, health plans, and health systems trust Carrot to support millions of members across 195 countries – from pre-pregnancy through menopause and major life moments in between. Carrot's comprehensive clinical program delivers industry-leading cost savings for plan sponsors and award-winning experiences and improved outcomes for millions of people worldwide.&lt;br&gt;&lt;br&gt;Carrot is widely r"
-    },
-    "pitch": "Hi Carrot team, I am a Full Stack Engineer specializing in React, TypeScript, and Node.js, ready to enhance your intelligent care orchestration platform. I recently built Zupper Commerce, where I engineered 20+ reusable React components and reduced page load times by 25% through advanced memoization and code splitting. This performance-first approach directly aligns with Carrot’s need for seamless, high-availability experiences for millions of global members. I bring proven expertise in scaling complex applications with robust state management and optimized APIs. I am eager to contribute to your mission of delivering top-tier fertility care. Let’s discuss how I can immediately add value to your engineering team. You can view my work here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-03T03:25:22.467Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_beyondtrust-sr-software-engineer",
-      "type": "remote_job",
-      "title": "Sr Software Engineer",
-      "companyOrClient": "BeyondTrust",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-engineer",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote United Kingdom\n&lt;/p&gt;\n\n&lt;p&gt;BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio.&lt;/p&gt;\n&lt;p&gt;Our culture of flexibility, trust, and continual learning means you will be recognized for your growth, and for the impact you make on our success. You will be surrounded by people who challenge, support, and inspire you to be the best version of yourself.&lt;/p&gt;\n&lt;p&gt;The Role&lt;/p&gt;\n&lt;p&gt;As a Senior Software Development Engineer, you will play a pivotal role in developing our Endpoint Privilege Management Solution for Windows. You will be part of a dynamic team responsible for designing, developing, delivering, and maintaining the solution using cutting-edge technologies. This is an exceptional opportunity for you to assume a leadership position in a rapidly evolving and leading-edge domain.&lt;/p&"
-    },
-    "pitch": "Hi BeyondTrust team,\n\nI am a Senior Full Stack Engineer in Bengaluru, ready to drive immediate impact on your Endpoint Privilege Management solution. My background in building complex, high-stakes enterprise systems aligns perfectly with your need for robust, secure, and scalable development. Specifically, I architected the RMC ERP, a critical business application using Laravel and Vue 3 that processes real-time sensor feeds and dispatch workflows with zero downtime. This experience in handling sensitive operational data and ensuring system integrity directly translates to the precision required for your Windows security portfolio. I bring a proven track record of optimizing performance and leading dynamic teams to deliver cutting-edge results. I am eager to bring this same level of dedication to your remote UK team. Please review my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-03T03:25:10.625Z",
     "deliveredToTelegram": true
   }
 ]
