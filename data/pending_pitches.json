@@ -1,6 +1,34 @@
 [
   {
     "opportunity": {
+      "id": "gh_bounty_6960256777",
+      "type": "bounty",
+      "title": "[wildcard] Compile a retry-tolerant channel tally into the fewest bits that can remember its history (limitlessprojects/Go-Hybrid)",
+      "companyOrClient": "GitHub: limitlessprojects/Go-Hybrid",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/5661",
+      "description": "### The idea, in a paragraph\n\nA coordinator tracks 1,024 shards. A shard can report completion more than once. The coordinator exposes a running count of distinct completions, capped at three. How much state must it keep between receives? **Exactly 20 bits** suffice, including the tally. I propose that Hybrid accept a pure fold over a finite set of IDs and a persistent bit budget, then generate the receiver or explain why the budget is impossible. The compiler can do this for positive integer weights too. A useful first target is a large array of independent coordinators with a small cap.\n\n### Which assumption it breaks\n\n[Channel rule C3](https://github.com/limitlessprojects/Go-Hybrid/blob/bbb21844144d57b01a6dfa656a106ceb6a17fec0/SPEC-LANGUAGE.md) gives us ordinary Go channels. Today the author picks the state that lives across receives. Let the author specify exactly what a later observer can ask and have the compiler derive what the receiver has to remember.\n\nFor the first experiment"
+    },
+    "pitch": "Hi, I’m Kiran S R. I specialize in high-performance system design and state optimization, directly addressing your challenge to compile retry-tolerant channel tallies into minimal bit budgets. My work on RMC ERP involved architecting complex dispatch workflows and sensor feed processing using Laravel and Vue 3, where I rigorously managed state consistency and data integrity under load. I can immediately tackle the Go-Hybrid specification to generate the receiver logic for the 1024-shard coordinator, ensuring the 20-bit constraint is met while maintaining pure fold purity. I am ready to deliver a working PR or detailed explanation of the budget feasibility within 48 hours. Let’s solve this efficiently. View my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-12T10:26:30.361Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6956112229",
+      "type": "bounty",
+      "title": "[radar] SN open bounty 2026-12-11T23:16 (relayhop/sn-monetization-runtime)",
+      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1466",
+      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1629405\tStacker_Sports\t3\t903\t2100\t14\t7.7\t1448206\t3127\trecent@Stacker_Sports|top@Stacker_Sports\tOPEN_BOUNTY,SIGNAL,SELF_POST_OPP\t🏈 Sunday Leaders Bounty • 2,100 sats\n```"
+    },
+    "pitch": "Hi Stacker_Sports, I’m Kiran S R, a Full Stack Engineer ready to tackle your SN monetization-runtime bounty. I specialize in high-performance React and Node.js architectures, demonstrated by my work on Zupper Commerce where I reduced page load times by 25% through advanced memoization and code splitting. I can deliver a clean, optimized PR for this task with immediate turnaround, ensuring your runtime meets strict performance benchmarks. Let’s get this shipped efficiently. Check my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-12T10:26:29.534Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "wwr_pinterest-staff-software-engineer-batch-processing-platform",
       "type": "remote_job",
       "title": "Staff Software Engineer, Batch Processing Platform",
@@ -1466,34 +1494,6 @@
     },
     "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer based in Bengaluru. I noticed Affirm is scaling its Marketplace and need robust, high-performance infrastructure. I specialize in building complex, data-heavy platforms that handle real-time sensor feeds and intricate dispatch workflows, similar to the enterprise ERP I architected using Laravel, Vue 3, and Inertia.js. My experience optimizing large-scale applications for speed and reliability ensures I can immediately contribute to your analytics and full-stack development goals. I am ready to start remotely and deliver top-tier results. Please review my work at https://cipher-vortex.vercel.app.",
     "createdAt": "2026-12-03T03:25:57.712Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_vetsez-senior-backend-engineer-remote-opportunity",
-      "type": "remote_job",
-      "title": "Senior Backend Engineer (Remote Opportunity)",
-      "companyOrClient": "VetsEZ",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/vetsez-senior-backend-engineer-remote-opportunity",
-      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7291/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; San Antonio, TX\n&lt;/p&gt;\n\n&lt;p&gt;&lt;span&gt;We are currently looking for a &lt;/span&gt;&lt;b&gt;&lt;strong&gt;Senior Backend Engineer&lt;/strong&gt;&lt;/b&gt;&lt;span&gt; for a 100% remote position on a large federal government healthcare technology project. This role will support the design, development, and modernization of enterprise backend services, APIs, and integration solutions that enable secure, scalable, and maintainable healthcare applications. The engineer will collaborate closely with architects, product owners, QA teams, and DevSecOps personnel to deliver high-quality backend capabilities and support platform reliability across enterprise environments.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;The candidate must reside within the continental US.&lt;/span&"
-    },
-    "pitch": "Hi, I am Kiran S R, a senior engineer specializing in building secure, scalable enterprise backend systems. Your need for a Senior Backend Engineer aligns perfectly with my recent work on RMC ERP, where I architected complex dispatch workflows and real-time sensor feeds using Node.js, Express, and Redis. I have deep experience designing robust REST APIs and managing high-volume data integration, ensuring platform reliability and maintainability. Although I am based in Bengaluru, my hybrid stack of Node.js and Laravel allows me to deliver immediate, high-quality backend solutions that meet strict enterprise standards. I am ready to discuss how my expertise in API modernization and system architecture can support your federal healthcare project. Please review my portfolio at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-03T03:25:48.568Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_viamo-senior-full-stack-engineer",
-      "type": "remote_job",
-      "title": "Senior Full Stack Engineer",
-      "companyOrClient": "Viamo",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/viamo-senior-full-stack-engineer",
-      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7296/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Canada, CA\n&lt;/p&gt;\n\n&lt;p&gt;&lt;strong&gt;Senior Full Stack Engineer&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;About Viamo&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Mobile technology is revolutionizing how organizations engage with their end users. More than 96% of the world’s population has access to a mobile phone, meaning it is now &lt;strong&gt;possible to reach nearly every single person on the planet&lt;/strong&gt;. Yet &lt;strong&gt;3 billion people living in emerging markets&lt;/strong&gt; still lack access to relevant, timely, and engaging information in their local languages, and their voices remain underheard. The organizations that serve them lack the technology and capacity to reach them, and many are unaware of &lt;strong&gt;the power of mobile technology &lt;/"
-    },
-    "pitch": "Viamo’s mission to bridge the information gap in emerging markets requires robust, scalable infrastructure. I am a Senior Full Stack Engineer specializing in high-performance React, TypeScript, and Node.js architectures. My work on RMC ERP, an enterprise platform handling complex sensor feeds and dispatch workflows, directly mirrors the need for reliable data processing in mission-critical environments. Additionally, my optimization of Zupper Commerce reduced page load times by 25%, ensuring seamless user experiences even on limited bandwidths. I am ready to leverage this expertise to build the next generation of mobile-first solutions for Viamo. Let’s discuss how I can contribute to your team immediately. You can view my full portfolio here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-03T03:25:39.441Z",
     "deliveredToTelegram": true
   }
 ]
