@@ -1,6 +1,23 @@
 [
   {
     "opportunity": {
+      "id": "rok_1138896",
+      "type": "remote_job",
+      "title": "Staff Software Engineer, Blockchain",
+      "companyOrClient": "Paxos",
+      "budgetOrSalary": "$240000k - $274950k",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-blockchain-paxos-1138896",
+      "description": "   Applying to Paxos? Our only careers site is      paxos.com/careers     , and we only recruit via @     paxos.com      email. Details below.   ___   About Paxos   Todayâs financial infrastructure is archaic, expensive, inefficient and risky â supporting a system that leaves out more people than it lets in. So weâre rebuilding it.  Weâre on a mission to open the worldâs financial system to everyone by enabling the instant movement of any asset, any time, in a trustworthy way. For over a decade, weâve built blockchain infrastructure that tokenizes, custodies, trades and settles assets for the world's leading financial institutions, like PayPal, Venmo, Mastercard, Interactive Brokers and Charles Schwab.   About the team   The Blockchain team builds the foundational infrastructure that powers Paxos's custody, stablecoin issuance, asset transfer, and staking products across a growing set of blockchain networks. We're a group of engineers working at the intersection of distribu",
+      "tags": [
+        "programming"
+      ]
+    },
+    "pitch": "Hi Paxos Hiring Team,\n\nI am a Full Stack Engineer specializing in high-performance, distributed systems, and I am eager to contribute to your Blockchain team’s mission of rebuilding financial infrastructure. My experience building the RMC ERP—a complex enterprise system handling real-time sensor feeds and intricate dispatch workflows using Laravel and Vue 3—demonstrates my ability to manage stateful, high-stakes data pipelines with precision. I bring a proven track record of optimizing system performance, including a 25% reduction in page load times through advanced memoization and code splitting strategies. I am confident my expertise in robust API architecture and scalable frontend engineering will allow me to deliver immediate value to your foundational infrastructure projects. I would welcome the opportunity to discuss how my technical background aligns with your current needs. Please review my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-13T16:24:08.833Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "hn_50841946",
       "type": "freelance",
       "title": "HN: Taskdesk | Software Engineer, Student Software Engineer (part-time), Open Source",
@@ -1483,20 +1500,6 @@
     },
     "pitch": "Hi SentiLink team,\n\nI am an experienced Full Stack Engineer specializing in high-performance web applications and complex data workflows. While your role focuses on mobile, my architecture expertise directly supports the robust backend infrastructure required to handle 3M+ daily identity verifications. I recently built an enterprise ERP system processing real-time sensor feeds and complex dispatch workflows, ensuring data integrity and low-latency performance. Additionally, I optimized a large-scale React application, reducing page load times by 25% through rigorous code splitting and memoization. I thrive in environments demanding deep domain expertise and rigorous analysis, and I am ready to contribute to your mission of protecting consumer identities.\n\nI would love to discuss how my technical background aligns with SentiLink’s engineering standards. Please view my work at https://cipher-vortex.vercel.app.\n\nBest regards,\nKiran S R",
     "createdAt": "2026-12-04T04:40:35.364Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_kit-senior-software-engineer-ii-agentic-apps",
-      "type": "remote_job",
-      "title": "Senior Software Engineer II, Agentic Apps",
-      "companyOrClient": "Kit",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/kit-senior-software-engineer-ii-agentic-apps",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote\n&lt;/p&gt;\n\n&lt;p&gt;&lt;a href=\"https://kit.com/\"&gt;Kit&lt;/a&gt; is the email marketing platform experts choose to grow their audience, deepen their relationships, and build a business around the work they love. For coaches, YouTubers, authors, podcasters, and other creatives, there isn't a better marketing hub to rely on to grow audiences, automate email marketing, and sell digital products — all within one platform. &lt;br&gt;&lt;br&gt;More importantly, there isn't a team more committed to helping creators earn a living. We're on a mission to help creators earn $1 billion using our creator marketing platform. We have always been 100% independent and 100% remote.&lt;br&gt;&lt;br&gt;We are proud to have built a product that our customers love, and we look for people who have enthusiasm and belief in our mission, vision, and values to join our team. We're also embracing AI thoughtfully — both in how we build and how we h"
-    },
-    "pitch": "Hi Team Kit,\n\nI am a Full Stack Engineer specializing in high-performance React, Next.js, and TypeScript architectures. Your focus on agentic apps resonates with my recent work on Cerebrum, an AI platform leveraging RAG, and my optimization of Zupper Commerce, where I reduced page load times by 25% through advanced memoization and code splitting. I bring robust experience in building scalable SaaS products, including a full-scale travel booking engine for Yeshu Tours with Redis caching and complex admin dashboards. I am ready to immediately contribute to Kit’s mission of helping creators earn $1 billion by delivering efficient, AI-integrated frontend solutions. Let’s connect to discuss how I can accelerate your engineering goals. You can view my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-04T04:40:33.695Z",
     "deliveredToTelegram": true
   }
 ]
