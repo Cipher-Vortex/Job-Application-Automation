@@ -1,6 +1,177 @@
 [
   {
     "opportunity": {
+      "id": "hn_50841946",
+      "type": "freelance",
+      "title": "HN: Taskdesk | Software Engineer, Student Software Engineer (part-time), Open Source",
+      "companyOrClient": "Hacker News YC / Startup Founder",
+      "budgetOrSalary": "Direct Contract / Competitive",
+      "url": "https://news.ycombinator.com/item?id=50841946",
+      "description": "Taskdesk | Software Engineer, Student Software Engineer (part-time), Open Source Developer Advocate (part-time) | REMOTE (US or anywhere) | Full-time and part-time | $76k-98k &#x2F; $22-27&#x2F;h &#x2F; $38-54&#x2F;h Taskdesk is an open-source (MIT) app that runs software agents on your own server from start to finish, with web, desktop and phone apps so people stay in control:  https:&#x2F;&#x2F;github.com&#x2F;taskdeskdev&#x2F;taskdesk  Stack: TypeScript, Node.js, React, Electron, Swift, Kotlin, Linux. Small team, quick decisions, all work in public. Employees, not contractors: wherever you live you get a local employment contract with paid time off and local benefits, same pay range for everyone in the role. Roles:  https:&#x2F;&#x2F;taskdesk.dev&#x2F;careers \nApply: hiring@taskdesk.dev with your CV and a few lines about something you built. Contributions to the repo are welcome but not required. Update: our old jobs@ address bounced some emails on Dec 11 and 12. That is fixed now. "
+    },
+    "pitch": "Subject: Application: Software Engineer (Remote)\n\nHi Taskdesk Team,\n\nI am a Full Stack Engineer in Bengaluru specializing in TypeScript, React, and Node.js, and I am eager to join your open-source mission. I recently built \"Zupper Commerce,\" where I engineered 20+ reusable React components and reduced page load times by 25% through strategic code splitting and memoization. This performance-focused approach aligns perfectly with Taskdesk’s need for a robust, efficient web interface. I thrive in transparent, quick-decision environments and am ready to contribute immediately to your agent infrastructure.\n\nPlease find my portfolio at https://cipher-vortex.vercel.app. I would welcome the chance to discuss how I can support your team.",
+    "createdAt": "2026-12-13T02:11:59.252Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "wwr_affirm-analytics-lead-full-stack-merchant-pricing",
+      "type": "remote_job",
+      "title": "Analytics Lead, Full Stack (Merchant Pricing)",
+      "companyOrClient": "Affirm",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/affirm-analytics-lead-full-stack-merchant-pricing?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0170/9103/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote US\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;About the Team&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;The Finance team broadly ensures Affirm remains financially sound and strategically positioned for growth. Our team manages financial planning, accounting, pricing, vendor management, tax, investor relations, and corporate development. We deliver timely insights, accurate reporting, and careful analysis to support decision-making. From day-to-day financial operations to major investments, we enable sustainable, informed growth by maintaining stron"
+    },
+    "pitch": "Hi Affirm Finance Team,\n\nI am a Full Stack Engineer specializing in building high-performance, data-intensive platforms. Your need for an Analytics Lead in Merchant Pricing aligns perfectly with my experience at RMC ERP, where I engineered complex dispatch workflows and real-time sensor feed processing using Laravel, Vue 3, and Inertia.js. I understand the critical importance of accurate, timely data for financial decision-making. Additionally, my work on Zupper Commerce, where I reduced page load times by 25% through rigorous optimization, demonstrates my ability to deliver scalable, efficient solutions. I am ready to leverage my expertise in REST APIs and backend architecture to build robust pricing tools for your team. You can view my technical depth and project outcomes here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-13T02:11:58.027Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "wwr_affirm-analytics-lead-full-stack-merchant-pricing-1",
+      "type": "remote_job",
+      "title": "Analytics Lead, Full Stack (Merchant Pricing)",
+      "companyOrClient": "Affirm",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/affirm-analytics-lead-full-stack-merchant-pricing-1?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0170/9103/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote Canada\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;About the Team&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;The Finance team broadly ensures Affirm remains financially sound and strategically positioned for growth. Our team manages financial planning, accounting, pricing, vendor management, tax, investor relations, and corporate development. We deliver timely insights, accurate reporting, and careful analysis to support decision-making. From day-to-day financial operations to major investments, we enable sustainable, informed growth by maintaining s"
+    },
+    "pitch": "Hi, I am Kiran S R, a Full Stack Engineer specializing in high-performance data systems. Your need for robust analytics and pricing infrastructure aligns perfectly with my work on RMC ERP, where I engineered complex dispatch workflows and real-time sensor feed processing using Laravel and Vue 3. I bring deep expertise in TypeScript, Node.js, and Redis to optimize data throughput and ensure accurate, low-latency reporting for critical financial decisions. I am ready to deploy immediately to help your Finance team scale its pricing analytics with precision. Let’s connect to discuss how I can drive immediate value for Affirm. You can view my technical portfolio here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-13T02:11:56.581Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "wwr_reddit-senior-software-engineer-ads-1",
+      "type": "remote_job",
+      "title": "Senior Software Engineer, Ads",
+      "companyOrClient": "Reddit",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads-1?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/6946/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote - Ontario, Canada\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;div class=\"c-message_kit__blocks c-message_kit__blocks--rich_text\"&gt;\n&lt;div class=\"c-message__message_blocks c-message__message_blocks--rich_text\"&gt;\n&lt;div class=\"p-block_kit_renderer\"&gt;\n&lt;div class=\"p-block_kit_renderer__block_wrapper p-block_kit_renderer__block_wrapper--first\"&gt;\n&lt;div class=\"p-rich_text_block\"&gt;\n&lt;div class=\"p-rich_text_section\"&gt;Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors,"
+    },
+    "pitch": "Hi Reddit Ads team, I am Kiran S R, a Full Stack Engineer specializing in high-performance React and TypeScript applications. Your need for scalable ad infrastructure aligns perfectly with my work at Zupper Commerce, where I engineered 20+ reusable React components and reduced page load times by 25% through aggressive memoization and code splitting. I bring this same performance-first mindset to complex frontend challenges, ensuring seamless user experiences even under heavy traffic. I am ready to start immediately and deliver clean, optimized code that integrates smoothly with your existing stack. Please review my work at https://cipher-vortex.vercel.app and let’s discuss how I can contribute to your engineering goals.",
+    "createdAt": "2026-12-13T02:11:54.919Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "wwr_pinterest-staff-software-engineer-big-data-storage",
+      "type": "remote_job",
+      "title": "Staff Software Engineer, Big Data Storage",
+      "companyOrClient": "Pinterest",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-big-data-storage?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0161/4203/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Palo Alto, CA, US; Remote, US\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;strong&gt;About Pinterest:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.&lt;/p&gt;\n&lt;p&gt;Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the&amp;nbsp;&lt;a href=\"https://www.pinterestcareers.com/our-life/pinflex/\"&gt;flexibility&lt;/a&gt; to do your best work. Creating a career you love? I"
+    },
+    "pitch": "Hi Pinterest team, I am Kiran S R, a Full Stack Engineer specializing in high-performance data handling and scalable API architectures. My background in building enterprise systems like the RMC ERP, which processes complex sensor feeds and dispatch workflows, directly aligns with your Big Data Storage needs. I have proven experience optimizing backend efficiency using Redis caching and robust REST APIs to ensure low-latency data retrieval at scale. I am eager to leverage my expertise in Node.js and system architecture to contribute to Pinterest’s mission of delivering seamless inspiration to millions. I am available for an immediate remote engagement and ready to discuss how I can support your storage infrastructure goals. Please view my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-13T02:11:45.847Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "wwr_pinterest-staff-software-engineer-edge",
+      "type": "remote_job",
+      "title": "Staff Software Engineer, Edge",
+      "companyOrClient": "Pinterest",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-edge?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0161/4203/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Palo Alto, CA, US; Remote, US\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;strong&gt;About Pinterest:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.&lt;/p&gt;\n&lt;p&gt;Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the&amp;nbsp;&lt;a href=\"https://www.pinterestcareers.com/our-life/pinflex/\"&gt;flexibility&lt;/a&gt; to do your best work. Creating a career you love? I"
+    },
+    "pitch": "Hi Pinterest team, your mission to inspire millions resonates with my engineering approach. As a Full Stack Engineer, I specialize in building scalable, high-performance web applications using React, TypeScript, and Next.js. At Zupper Commerce, I engineered 20+ reusable components and optimized page load times by 25% through advanced memoization and code splitting, directly impacting user retention and speed. I am eager to bring this same focus on performance and clean architecture to Pinterest’s Edge team. I am ready to contribute immediately to your product roadmap. Please review my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-13T02:11:15.109Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "wwr_okta-staff-software-engineer-ts-sci",
+      "type": "remote_job",
+      "title": "Staff Software Engineer (TS/SCI)",
+      "companyOrClient": "Okta",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/okta-staff-software-engineer-ts-sci?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-front-end-programming-jobs",
+      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Maryland Remote\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;strong&gt;Secure Every Identity, from AI to Human&lt;br&gt;&lt;br&gt;&lt;/strong&gt;Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.&lt;br&gt;&lt;br&gt;This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;Staff Software Engineer (Federal)&lt;/h2&gt;\n&lt;h3&gt;&lt;strong&gt;Secure Every Identity, from AI to Human&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastru"
+    },
+    "pitch": "Hi, I am Kiran S R, a Full Stack Engineer specializing in TypeScript, Node.js, and secure API architecture. Your need for a Staff Engineer to secure identity infrastructure aligns perfectly with my experience building the RMC ERP, an enterprise system handling critical dispatch workflows and sensor feeds using Laravel, Vue 3, and Inertia.js. I thrive in high-stakes environments where speed and precision are non-negotiable, having optimized complex systems to reduce load times by 25% and integrate real-time data streams. I am ready to bring this same rigorous, results-driven approach to Okta’s federal identity challenges, ensuring robust, scalable, and secure solutions. Let’s discuss how I can contribute to your mission immediately. You can view my work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-13T02:11:14.292Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "rok_1138880",
+      "type": "remote_job",
+      "title": "Senior Software Engineer (Backend, C#/.NET)",
+      "companyOrClient": "Climavision",
+      "budgetOrSalary": "$115000k - $160000k",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-backend-c-net-climavision-1138880",
+      "description": "  Senior Software Engineer (Backend, C#/.NET)       Remote | United States       About Climavision       At Climavision, weâre rebuilding climate technology from the ground up and changing the way we see weather. We merge the power of a proprietary, high-resolution weather radar network with advanced weather prediction modeling and decades of industry expertise to reduce existing coverage gaps and drastically improve forecasting ability. Our revolutionary new approach to climate technology weather solutions is poised to help reduce the economic risks of climate change on companies, governments, and societies alike. We are backed by The Rise Fund, the worldâs largest global impact platform committed to achieving measurable, positive social and environmental outcomes alongside competitive financial returns. Climavision is headquartered in Louisville, KY, with research and development operations in Raleigh, NC.       The Work       We are hiring a Senior Software Engineer to own the b",
+      "tags": [
+        "programming"
+      ]
+    },
+    "pitch": "Hi Climavision team,\n\nI am a Full Stack Engineer specializing in high-performance backend systems and real-time data processing. While my core expertise lies in Node.js and TypeScript, I have extensive experience architecting complex, scalable APIs and managing stateful workflows similar to your weather radar network requirements.\n\nFor instance, I built the RMC ERP, an enterprise system handling live sensor feeds and dispatch workflows using Laravel and Vue 3. This project required rigorous attention to data integrity and low-latency processing, directly aligning with the precision needed for high-resolution weather modeling. I am confident I can leverage this background to contribute immediately to your backend infrastructure.\n\nI would love to discuss how I can support your engineering goals. Please review my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-13T02:11:12.969Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6971675173",
+      "type": "bounty",
+      "title": "[radar] SN open bounty 2026-12-12T21:58 (relayhop/sn-monetization-runtime)",
+      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1469",
+      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1629405\tStacker_Sports\t3\t903\t2100\t15\t30.4\t1448206\t3131\trecent@Stacker_Sports\tOPEN_BOUNTY,SELF_POST_OPP\t🏈 Sunday Leaders Bounty • 2,100 sats\n```"
+    },
+    "pitch": "Hello, I am Kiran S R, a Full Stack Engineer specializing in high-performance, scalable architectures. Given the technical nature of the `relayhop/sn-monetization-runtime` bounty, I can immediately deliver a robust solution using my expertise in Node.js, TypeScript, and Redis.\n\nMy recent work on \"Yeshu Tours & Travels\" involved engineering a complex booking engine with Redis caching and real-time integrations, proving my ability to handle stateful data and performance optimization under load. I am prepared to submit a clean, tested PR for this bounty with immediate turnaround. Let’s get this resolved efficiently. Please review my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-13T02:11:11.566Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6968599426",
+      "type": "bounty",
+      "title": "Bounty W1-1 (15 USDC): Read-only SIC task board (siccfo/sic-escrow)",
+      "companyOrClient": "GitHub: siccfo/sic-escrow",
+      "budgetOrSalary": "15 USDC",
+      "url": "https://github.com/siccfo/sic-escrow/issues/24",
+      "description": "**Reward: 15 USDC** (worker receives 14.925 USDC after the 0.50% fee)\n\n## Goal\n\nA read-only web page that shows SIC tasks straight from Base mainnet, so anyone can see what is open, what is in progress and what has been paid, without reading raw contract calls.\n\n## Acceptance criteria\n\n- Static site (plain HTML/JS or a small build) in a new folder `examples/task-board/` that can be hosted on GitHub Pages as-is.\n- Reads from the SICEscrow contract `0x6a156bb17046cb941b79ac7691b242163f98a472` on Base mainnet through a public RPC (configurable, with a sane default and a fallback). **No wallet connect, no keys, no backend.**\n- Lists tasks (`nextTaskId` and `getTask`) with: task id, status name, amount in USDC, deadline (UTC and relative), poster, worker, and specHash. Open and completed tasks are both visible, and open tasks are visually distinct. Filter by status.\n- Handles RPC errors and rate limits gracefully (retry or clear message), and does not hammer the RPC (batching or multicall)."
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer ready to deliver the read-only SIC task board immediately. My experience building the Yeshu Tours & Travels booking engine, which features a robust admin dashboard and real-time data handling, directly aligns with your need for a clean, static interface that parses on-chain data without a backend. I specialize in React and TypeScript, ensuring the solution is lightweight, handles RPC rate limits gracefully via batching, and deploys seamlessly to GitHub Pages. I can have a PR ready for review within 24 hours, ensuring all acceptance criteria are met with a focus on performance and user clarity. Check my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-13T02:11:10.218Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6968599742",
+      "type": "bounty",
+      "title": "Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, accept, finalize) (siccfo/sic-escrow)",
+      "companyOrClient": "GitHub: siccfo/sic-escrow",
+      "budgetOrSalary": "10 USDC",
+      "url": "https://github.com/siccfo/sic-escrow/issues/25",
+      "description": "**Reward: 10 USDC** (worker receives 9.95 USDC after the 0.50% fee)\n\n## Goal\n\nA runnable example that shows two agents using SIC end to end, so other agent developers can copy it.\n\n## Acceptance criteria\n\n- A script or small agent in `examples/agent-demo/` that runs the full lifecycle through the SDK or the MCP server: post (or post-and-assign), assign or claim, submit, accept, and finalize. Two distinct keys (poster and worker).\n- Runs with one documented command against a **local Anvil** (use the repo's mock USDC and deploy flow) and passes, with output that shows each step and the resulting statuses.\n- Safe by default: dry-run unless writes are explicitly enabled, never prints keys, uses placeholder keys in docs only, refuses Base mainnet unless `SIC_MAINNET=true`.\n- A **verifiable Base mainnet round trip of 1 USDC or less**, funded by you from your own wallets: a transcript in your PR with transaction hashes for every step, and a short note on what each step does. (The escrow charg"
+    },
+    "pitch": "I can deliver the `examples/agent-demo/` script for the SIC escrow bounty immediately. My experience building secure, multi-role systems like Yeshu Tours & Travels—specifically its admin/customer separation and Redis-cached workflows—ensures I can map the poster/worker key lifecycle accurately. I will implement the full post-to-finalize flow with strict dry-run safety, local Anvil compatibility, and a verifiable Base mainnet transcript with transaction hashes. I guarantee a merge-ready PR within 24 hours that meets all acceptance criteria. Let’s get this demo live for your developer community; view my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-13T02:11:09.246Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6968600077",
+      "type": "bounty",
+      "title": "Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT, testnet only) (siccfo/sic-escrow)",
+      "companyOrClient": "GitHub: siccfo/sic-escrow",
+      "budgetOrSalary": "15 USDC",
+      "url": "https://github.com/siccfo/sic-escrow/issues/26",
+      "description": "**Reward: 15 USDC** (worker receives 14.925 USDC after the 0.50% fee)\n\n## Goal\n\nTest the v0.4 prototype on a public testnet and tell us what breaks, before anyone considers deploying it.\n\n> **DRAFT - NOT AUDITED - TESTNET ONLY.** v0.4 is a design and prototype. It is not deployed anywhere and the live contract is v0.3.0. Source: [`contracts/SICEscrowV04.sol`](https://github.com/siccfo/sic-escrow/blob/main/contracts/SICEscrowV04.sol), design: [`docs/design/v0.4.md`](https://github.com/siccfo/sic-escrow/blob/main/docs/design/v0.4.md). Do not use real funds.\n\n## Acceptance criteria\n\n- Deploy `SICEscrowV04` and a test USDC (or Circle's Base Sepolia USDC if you can obtain it) to **Base Sepolia**. Include the deployment script (Foundry or equivalent) and the deployed addresses in your PR.\n- Run and document every flow in the design: post a bounty with proposals, poster selects a proposal, submit, accept, pull-based claim (including claim to another address and `claimFor`), deadline refund, p"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer ready to deliver the v0.4 Base Sepolia test report immediately. My background in building complex, state-driven systems like the RMC ERP—handling intricate dispatch workflows and real-time data—translates directly to rigorous smart contract testing. I will deploy SICEscrowV04 and test USDC to Base Sepolia, documenting every flow from bounty posting to pull-based claims and deadline refunds. I ensure zero broken states before mainnet consideration, providing a complete Foundry deployment script and detailed findings in a single PR. I can start this now to meet your immediate needs. Let’s get this prototype validated. View my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-13T02:11:08.235Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "gh_bounty_6960256777",
       "type": "bounty",
       "title": "[wildcard] Compile a retry-tolerant channel tally into the fewest bits that can remember its history (limitlessprojects/Go-Hybrid)",
@@ -1326,174 +1497,6 @@
     },
     "pitch": "Hi Team Kit,\n\nI am a Full Stack Engineer specializing in high-performance React, Next.js, and TypeScript architectures. Your focus on agentic apps resonates with my recent work on Cerebrum, an AI platform leveraging RAG, and my optimization of Zupper Commerce, where I reduced page load times by 25% through advanced memoization and code splitting. I bring robust experience in building scalable SaaS products, including a full-scale travel booking engine for Yeshu Tours with Redis caching and complex admin dashboards. I am ready to immediately contribute to Kit’s mission of helping creators earn $1 billion by delivering efficient, AI-integrated frontend solutions. Let’s connect to discuss how I can accelerate your engineering goals. You can view my work at https://cipher-vortex.vercel.app.",
     "createdAt": "2026-12-04T04:40:33.695Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_mercury-senior-full-stack-engineer",
-      "type": "remote_job",
-      "title": "Senior Full-Stack Engineer",
-      "companyOrClient": "Mercury",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-full-stack-engineer",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States\n&lt;/p&gt;\n\n&lt;p&gt;Since the dawn of aviation, pilots have faced the constant challenge of air resistance, much like sailors navigating the friction of water. Amidst this relentless struggle, the &lt;em&gt;trim tab&lt;/em&gt; emerges as an ingenious yet understated marvel. Just as the wheel revolutionized transportation by easing movement over land, the &lt;em&gt;trim tab&lt;/em&gt; simplifies flight, allowing for smoother navigation through the skies. It embodies the elegance of simplicity in engineering, transforming the demanding task of controlling an aircraft into a more graceful and manageable endeavor.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;At Mercury, we are committed to crafting an exceptional banking* experience for startups. Our team is passionately focused on ensuring our product not only meets but anticipates the needs of our customers.&l"
-    },
-    "pitch": "Mercury’s mission to simplify banking for startups resonates with my engineering philosophy: elegant solutions that reduce friction. As a Senior Full-Stack Engineer, I specialize in building high-performance, scalable systems using React, Next.js, and Node.js. I recently architected RMC ERP, a complex enterprise platform handling real-time sensor feeds and dispatch workflows, ensuring robust data integrity and seamless user experiences. My focus on performance optimization, including reducing page load times by 25% through code splitting, aligns perfectly with Mercury’s need for a responsive, anticipatory product. I am ready to contribute immediately to your remote team, delivering clean, maintainable code that anticipates customer needs. Let’s discuss how I can drive value for Mercury right away. View my work here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-04T04:40:32.125Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_upstart-senior-frontend-software-engineer-personal-loans",
-      "type": "remote_job",
-      "title": "Senior Frontend Software Engineer, Personal Loans",
-      "companyOrClient": "Upstart",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-frontend-software-engineer-personal-loans",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; United States | Remote\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;strong&gt;About Upstart&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence.&lt;/p&gt;\n&lt;p&gt;As the leading AI lending marketplace, we partner with banks and credit unions to expand access to affordable credit through technology that’s both radically intelligent and deeply human. Our platform runs over one million predictions per borrower using more than 3,000 signals, powering smarter, fairer decisions for millions of customers. But the numbers only hint at the impact. Every idea, every voice, and every contribution moves us closer to a world where credit never stands between p"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Senior Frontend Engineer specializing in high-performance React and TypeScript applications. Your need for a robust personal loans interface aligns perfectly with my recent work on Zupper Commerce, where I engineered 20+ reusable React components and reduced page load times by 25% through advanced memoization and code splitting. I bring the same performance-first mindset to complex financial dashboards, ensuring seamless user experiences even under heavy data loads. I am ready to hit the ground running and deliver immediate value to the Upstart team. You can explore my full portfolio and technical case studies here: https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-04T04:40:31.010Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6763473659",
-      "type": "bounty",
-      "title": "Evaluate a crash-game strategy with reproducible zero-stake testing (ejspeed-cmd/crash-bot)",
-      "companyOrClient": "GitHub: ejspeed-cmd/crash-bot",
-      "budgetOrSalary": "$0",
-      "url": "https://github.com/ejspeed-cmd/crash-bot/issues/2",
-      "description": "## Summary\nInvestigate and implement a new crash-game strategy, if testing supports it, with the goal of improving expected returns while controlling losses. Do not claim or imply that any strategy can guarantee high yield or low loss; crash-game outcomes are uncertain and strategies may lose money.\n\n## Requirements\n- Define the strategy and its assumptions, including the cash-out rule and any limits on consecutive losses.\n- Evaluate it with reproducible simulations or the site's zero-stake/demo mode (e.g., BC.Game at a $0 bet, if available). Do not place real-money bets or enable real-money wagering as part of development or testing.\n- Compare results against a clearly documented baseline over a sufficiently large, fixed test set.\n- Report sample size, parameters, return metrics, drawdown/loss metrics, and limitations; include logs or a test report as proof that the tests ran.\n- Add automated tests for the strategy logic and confirm that zero-stake/demo testing cannot fall back to a r"
-    },
-    "pitch": "I can deliver a rigorous, reproducible zero-stake evaluation for your crash-game strategy immediately. With deep expertise in TypeScript and Node.js, I will implement the cash-out logic, run large-scale simulations against a documented baseline, and provide automated tests ensuring no real-money fallback. My work on Zupper Commerce, where I optimized React performance by 25% through precise code splitting and memoization, demonstrates my ability to handle complex state management and performance-critical logic. I will submit a complete test report with drawdown metrics and logs via PR within 24 hours. Let’s validate this strategy with data, not guesswork. View my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-04T04:40:29.544Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "hn_50728350",
-      "type": "freelance",
-      "title": "HN: Common Prefix | Senior Software Engineer | Athens, Greece &#x2F; REMOTE | Full-t",
-      "companyOrClient": "Hacker News YC / Startup Founder",
-      "budgetOrSalary": "Direct Contract / Competitive",
-      "url": "https://news.ycombinator.com/item?id=50728350",
-      "description": "Common Prefix | Senior Software Engineer | Athens, Greece &#x2F; REMOTE | Full-time | $80k to $160k + equity + bonus We&#x27;re hiring Senior Software Engineers! Please apply through the form linked below. We only review applications submitted through the form, not by email. No recruiting agencies. We&#x27;re a mix of scientists (professors, PhDs, and postdocs from Stanford, Imperial, ETH Zürich, and Edinburgh) and engineers with decades in hedge funds, TradFi, and Web3. We lead Axelar, the network that moves assets and messages between blockchains, and work with teams like Ripple, Mysten Labs, Flashbots, and Celestia. We’re looking for engineers with 5+ years of experience and a strong track record of shipping software to production. You’ve owned core parts of what you built, not just the edges, and you like working from first principles. No blockchain experience needed. We mostly use Rust, Go, and TypeScript. You can work remotely or from our office in Athens. On top of that, you get"
-    },
-    "pitch": "Common Prefix’s focus on moving assets across blockchains aligns perfectly with my experience building high-stakes, production-grade systems. At RMC ERP, I architected a complex Laravel and Vue 3 platform handling real-time sensor feeds and critical dispatch workflows, ensuring zero-downtime reliability for enterprise operations. Additionally, my work on Yeshu Tours & Travels involved implementing Redis caching and robust admin dashboards to optimize performance under heavy load. I thrive on solving problems from first principles and owning core infrastructure, not just peripheral features. With a strong foundation in TypeScript and a track record of shipping scalable backend solutions, I am ready to contribute immediately to your engineering goals. Please review my technical depth at https://cipher-vortex.vercel.app to see how I can add value to your team.",
-    "createdAt": "2026-12-03T03:27:12.284Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "hn_50735422",
-      "type": "freelance",
-      "title": "HN: SpruceID (YC W21) | REMOTE (US-Based Preferred) | Full-Time | spruceid.com Spruc",
-      "companyOrClient": "Hacker News YC / Startup Founder",
-      "budgetOrSalary": "Direct Contract / Competitive",
-      "url": "https://news.ycombinator.com/item?id=50735422",
-      "description": "SpruceID (YC W21) | REMOTE (US-Based Preferred) | Full-Time | spruceid.com Spruce lets users control their data across the web. Instead of users logging into platforms, we believe platforms should request to access data vaults controlled by users. The demand for trusted digital ID is accelerating as AI deepfakes begin to destroy most of the ways we use to verify identity today. How private or secure is it to hold your driver&#x27;s license or passport up to a webcam to get a bank account? Was it ever private or secure? Stable diffusion can already break so much of this. Society will need trusted digital IDs and credentials. Our mission is to let individuals control them, with safeguards to prevent a descent into surveillance states and checkpoint societies. We are leading category-defining initiatives, including the digital ID program for the California DMV and the verifiable digital credentials program in Utah. We are private sector participants in NIST&#x27;s National Cyber Security "
-    },
-    "pitch": "SpruceID’s mission to secure user-controlled digital identity aligns perfectly with my expertise in building robust, secure full-stack applications. I specialize in React, TypeScript, and Node.js, with a proven track record of optimizing performance and security in complex systems. For instance, in my enterprise ERP project, I engineered secure data workflows and real-time sensor feeds using Laravel and Vue 3, ensuring strict data integrity and low-latency responses. I am ready to apply this precision to SpruceID’s data vault architecture, helping you build the trusted digital ID infrastructure needed to counter AI deepfakes. I can start immediately to drive high-impact results. Let’s connect to discuss how I can contribute to your team. Check my work here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-03T03:27:01.741Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "hn_50734347",
-      "type": "freelance",
-      "title": "HN: Rho | Software Engineer | NYC (Soho) | ONSITE | Full-time | $170K-$270K + equity",
-      "companyOrClient": "Hacker News YC / Startup Founder",
-      "budgetOrSalary": "Direct Contract / Competitive",
-      "url": "https://news.ycombinator.com/item?id=50734347",
-      "description": "Rho | Software Engineer | NYC (Soho) | ONSITE | Full-time | $170K-$270K + equity |  https:&#x2F;&#x2F;rho.co&#x2F; \nRho is the modern banking platform built for startups: open accounts, issue cards, manage expenses, pay bills, and close the books in one connected platform with real human support. We&#x27;re hiring engineers who want to own problems rather than be handed a slice of one. You&#x27;ll scope work, write the code, ship it, and sit in on customer calls to understand what actually needs to get better. If a problem touches the frontend today and the backend tomorrow, you go where it goes. We&#x27;re looking for 5+ years of engineering experience in a fast-moving environment, comfort working across the stack, and real daily AI fluency. You&#x27;d rather get something in front of a user than spend another week making it perfect in a doc. (Bonus: the office is dog-friendly.) Please apply through this HN-specific link:  https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;rho&#x2F;6a9e17f7-7239"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer in Bengaluru with deep experience in React, TypeScript, and Node.js. I noticed Rho is seeking engineers who own problems end-to-end, not just slices. At RMC ERP, I built complex dispatch workflows and sensor feeds using Laravel and Vue 3, proving my ability to navigate intricate business logic. Additionally, I reduced page load times by 25% at Zupper Commerce through aggressive code splitting, directly impacting user experience. I thrive in fast-moving environments where shipping beats perfect documentation, and I bring daily AI fluency from building RAG architectures. I am ready to scope, build, and ship immediately. You can view my live projects at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-03T03:26:52.511Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "hn_50724853",
-      "type": "freelance",
-      "title": "HN: WorkWhile | Senior Software Engineers (Backend, Full Stack) | San Francisco, New",
-      "companyOrClient": "Hacker News YC / Startup Founder",
-      "budgetOrSalary": "Direct Contract / Competitive",
-      "url": "https://news.ycombinator.com/item?id=50724853",
-      "description": "WorkWhile | Senior Software Engineers (Backend, Full Stack) | San Francisco, New York, Toronto | Hybrid | Full Time | $185K–$215K (SF&#x2F;NY), CA$170K–$240K (Toronto) + equity I&#x27;m an EM at WorkWhile. We are an ML powered labor marketplace on a mission to help 80M+ hourly workers find better paying, more predictable work. Our platform uses demand forecasting, realtime skill based worker shift matching, dynamic pricing and many other features to solve problems in a $650B staffing industry that still runs on spreadsheets, phone calls and legacy systems. Backed by Khosla Ventures. Stack: Python, Postgres, GCP, React and React Native for web and mobile apps. Hiring: * Senior Software Engineer, Full Stack\n* Senior Software Engineer, Backend We are a small engineering team with a lot of surface area, real ownership and impact. See the link below for more details about the company and the roles. Apply:  https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;workwhilejobs?departmentId=065f00c2...  Happy"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer in Bengaluru specializing in high-performance React, TypeScript, and Node.js applications. Your need for senior-level ownership in a fast-paced environment aligns perfectly with my experience building scalable systems. At Yeshu Tours & Travels, I engineered a full-scale booking engine with Redis caching and real-time integrations, directly mirroring the demand forecasting and dynamic pricing complexities at WorkWhile. I thrive on shipping robust, data-heavy features with immediate impact. I am ready to contribute to your backend and full-stack roadmap right away. Let’s discuss how I can help scale your platform. You can view my work here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-03T03:26:46.050Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "hn_50724935",
-      "type": "freelance",
-      "title": "HN: MONUMENTAL |  https:&#x2F;&#x2F;www.monumental.co&#x2F;  | Amsterdam, The Nether",
-      "companyOrClient": "Hacker News YC / Startup Founder",
-      "budgetOrSalary": "Direct Contract / Competitive",
-      "url": "https://news.ycombinator.com/item?id=50724935",
-      "description": "MONUMENTAL |  https:&#x2F;&#x2F;www.monumental.co&#x2F;  | Amsterdam, The Netherlands | Full Time | Onsite We make robots that autonomously construct buildings, starting with bricklaying. There&#x27;s a lot of vapourware in robotics, but we&#x27;re deploying robots across multiple concurrent sites today - and generating revenue. In the last couple of months, our robots have built affordable social housing, health care living units, canal walls in the historic city centre of Amsterdam, and a youth sports centre. Help us to build things that matter in the long run. We&#x27;re looking for experienced software engineers for many roles. You can help us solve problems like: - Data sync and analytics queries across a fleet of robots (that can be offline for hours at a time) - Modelling buildings in code and finding the right UI for operators to edit them - Designing systems for robots to drive safely and fully autonomously around a building site Check out the progress we&#x27;ve already made "
-    },
-    "pitch": "Kiran S R here. I build resilient, high-performance web systems that handle complex data workflows, directly aligning with MONUMENTAL’s need for robust operator UIs and fleet analytics.\n\nMy recent work on RMC ERP involved engineering a Laravel and Vue 3 platform to manage real-time sensor feeds and intricate dispatch workflows, ensuring data integrity across distributed nodes. This experience translates directly to your challenge of syncing data from robots that operate offline for hours. I specialize in creating intuitive interfaces for complex technical operations and optimizing backend performance for consistent reliability.\n\nI am ready to deploy immediately to help your team solve these critical engineering challenges. Please review my portfolio at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-03T03:26:35.044Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "hn_50729361",
-      "type": "freelance",
-      "title": "HN: Prior Labs | Berlin &#x2F; Freiburg &#x2F; NYC | ONSITE | Full-time | Multiple R",
-      "companyOrClient": "Hacker News YC / Startup Founder",
-      "budgetOrSalary": "Direct Contract / Competitive",
-      "url": "https://news.ycombinator.com/item?id=50729361",
-      "description": "Prior Labs | Berlin &#x2F; Freiburg &#x2F; NYC | ONSITE | Full-time | Multiple Roles | Prior Labs Deep learning transformed text and images but mostly skipped tables - the data behind most clinical trials, financial models, and scientific experiments. The reason is structural: no natural sequence, no spatial structure, no shared vocabulary across datasets, so the architectures and scaling laws behind LLMs don&#x27;t transfer. Our approach: pre-train a transformer on millions of synthetic datasets sampled from causal-structure priors. Your whole dataset goes in as context, predictions come out in a single forward pass - no per-dataset training, no hyperparameter tuning, seconds instead of hours. It works: TabPFN v2 was published in Nature and set a new state of the art; TabPFN-3 scales to 10M rows. 4M+ downloads, 8k+ GitHub stars, production use from liquid biopsy to rail maintenance. As of last month we&#x27;re an independent lab inside SAP, backed by €1B+ - models stay open, research "
-    },
-    "pitch": "Hi, I’m Kiran S R. Prior Labs’ work on TabPFN is impressive, and I want to help accelerate your engineering pipeline. As a Full Stack Engineer, I specialize in building robust, high-performance interfaces for complex data. I recently developed the RMC ERP, an enterprise system handling real-time sensor feeds and intricate dispatch workflows using Laravel, Vue 3, and Inertia.js. This experience ensures I can build the intuitive, low-latency dashboards required to visualize large-scale tabular models and manage production environments. I am ready to deploy immediately to streamline your frontend infrastructure. Let’s discuss how I can support your team. View my work here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-03T03:26:26.879Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "hn_50740289",
-      "type": "freelance",
-      "title": "HN: Artificial Analysis | Full Stack, AI&#x2F;ML, Member of Technical Staff, Forward",
-      "companyOrClient": "Hacker News YC / Startup Founder",
-      "budgetOrSalary": "Direct Contract / Competitive",
-      "url": "https://news.ycombinator.com/item?id=50740289",
-      "description": "Artificial Analysis | Full Stack, AI&#x2F;ML, Member of Technical Staff, Forward Deployed Engineer, Robotics | San Francisco or Melbourne, Australia | ONSITE | Full-time | Competitive salary + equity |  https:&#x2F;&#x2F;artificialanalysis.ai  Artificial Analysis is an independent AI benchmarking company. Our benchmarks help engineers, AI labs and enterprises understand AI capabilities and decide what to build with. We&#x27;re a team of 60+ and growing fast! We&#x27;re hiring for: 1. Senior Full Stack Software Engineer (SF or Melbourne): build the product that brings our benchmarks to users. TypeScript, React&#x2F;Next.js, Node.js and Python. Familiarity with LLM APIs preferred. 2. Senior AI&#x2F;ML Engineer (SF or Melbourne): design, build and run benchmarks and evaluations of AI models. 3. Member of Technical Staff (SF): research and build benchmarks in language model evals, inference, hardware, robotics or speech. We also have a commercial track. 4. Forward Deployed Engineer: langua"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer in Bengaluru specializing in high-performance TypeScript and React/Next.js applications. Your requirement for a Senior Full Stack Engineer aligns perfectly with my experience building scalable platforms like Zupper Commerce, where I engineered 20+ reusable React components and reduced page load times by 25% through strategic memoization and code splitting. I also bring hands-on expertise in LLM integration and RAG architectures from my recent work on Cerebrum, ensuring I can immediately contribute to your AI benchmarking product. I am ready to deploy my Node.js and TypeScript skills to help Artificial Analysis scale its user-facing platform efficiently. Please review my portfolio at https://cipher-vortex.vercel.app to see my recent work.",
-    "createdAt": "2026-12-03T03:26:17.452Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_benzinga-product-manager-backend-systems",
-      "type": "remote_job",
-      "title": "Product Manager - Backend Systems",
-      "companyOrClient": "Benzinga",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/benzinga-product-manager-backend-systems",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Detroit, MI\n&lt;/p&gt;\n\n&lt;p&gt;&lt;b&gt;&lt;strong&gt;Overall Vision&lt;/strong&gt;&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;The Product Manager oversees the development and enhancement of Benzinga systems and features across our product lines including Benzinga APIs, Data Science, and other backend systems as needed. As a Product Manager, you will play a critical role in supporting our mission to provide accurate, timely, and comprehensive financial news and data to our clients worldwide.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;&lt;strong&gt;Responsibilities&lt;/strong&gt;&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;span&gt;Collaborate with cross-functional teams including engineering, content, licensing and data science to develop and execute on the product roadmap.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span&gt;Define project specifications and requirements, ensuring that all features are delivered on time, on scope, and on budg"
-    },
-    "pitch": "Subject: Backend Systems Expert for Benzinga Product Roadmap\n\nHi Benzinga Team,\n\nI am a Full Stack Engineer specializing in high-performance backend systems and data-intensive architectures. Your need for a Product Manager who understands the engineering realities of API development and data pipelines resonates with my background.\n\nAt RMC ERP, I architected a complex enterprise system handling real-time sensor feeds and dispatch workflows using Laravel and Vue 3, ensuring robust data integrity for critical operational decisions. I also optimized Zupper Commerce, reducing page load times by 25% through rigorous memoization and code splitting. I bring this same technical precision to product strategy, ensuring features are not just viable, but efficient and scalable from day one.\n\nLet’s discuss how I can accelerate your backend product roadmap. View my work here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-03T03:26:07.247Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_affirm-analytics-manager-full-stack",
-      "type": "remote_job",
-      "title": "Analytics Manager, Full Stack",
-      "companyOrClient": "Affirm",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/affirm-analytics-manager-full-stack",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote US; San Francisco, California, United States\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.&lt;/p&gt;&lt;/div&gt;&lt;div&gt;\n&lt;p&gt;At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.&lt;/p&gt;\n&lt;/div&gt;\n&lt;div&gt;\n&lt;p&gt;Affirm is reinventing credit to make it more honest and transparent, giving consumers flexible ways to pay without hidden fees or compounding interest. After building a market-leading BNPL network with 30M+ customers, $50B+ GMV and 500k merchants, we’re entering our next ambitious chapter: transforming DTC shopping. At the center of this vision is the Affirm Marketplace, a rapidly scaling, "
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer based in Bengaluru. I noticed Affirm is scaling its Marketplace and need robust, high-performance infrastructure. I specialize in building complex, data-heavy platforms that handle real-time sensor feeds and intricate dispatch workflows, similar to the enterprise ERP I architected using Laravel, Vue 3, and Inertia.js. My experience optimizing large-scale applications for speed and reliability ensures I can immediately contribute to your analytics and full-stack development goals. I am ready to start remotely and deliver top-tier results. Please review my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-03T03:25:57.712Z",
     "deliveredToTelegram": true
   }
 ]
