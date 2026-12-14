@@ -1,6 +1,96 @@
 [
   {
     "opportunity": {
+      "id": "wwr_reddit-senior-software-engineer-agentic-ads-experience",
+      "type": "remote_job",
+      "title": "Senior Software Engineer, Agentic Ads Experience",
+      "companyOrClient": "Reddit",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-agentic-ads-experience?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/6946/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote - United States\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;div class=\"c-message_kit__blocks c-message_kit__blocks--rich_text\"&gt;\n&lt;div class=\"c-message__message_blocks c-message__message_blocks--rich_text\"&gt;\n&lt;div class=\"p-block_kit_renderer\"&gt;\n&lt;div class=\"p-block_kit_renderer__block_wrapper p-block_kit_renderer__block_wrapper--first\"&gt;\n&lt;div class=\"p-rich_text_block\"&gt;\n&lt;div class=\"p-rich_text_section\"&gt;Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, R"
+    },
+    "pitch": "Hi Reddit team, I’m Kiran S R, a Bengaluru-based Senior Engineer specializing in high-performance React, Next.js, and TypeScript architectures. Your focus on agentic ads aligns perfectly with my experience optimizing complex frontend systems. At Zupper Commerce, I engineered 20+ reusable React components and implemented advanced memoization and code splitting, reducing page load times by 25% to ensure seamless user interactions. I bring the same rigor to building scalable, low-latency interfaces for your 130M daily users. I am ready to start immediately and deliver production-ready code. Please review my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-14T06:37:49.029Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "wwr_reddit-senior-software-engineer-ai-science-platform",
+      "type": "remote_job",
+      "title": "Senior Software Engineer, AI &amp; Science Platform",
+      "companyOrClient": "Reddit",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ai-science-platform?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/6946/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote - United States\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;div class=\"c-message_kit__blocks c-message_kit__blocks--rich_text\"&gt;\n&lt;div class=\"c-message__message_blocks c-message__message_blocks--rich_text\"&gt;\n&lt;div class=\"p-block_kit_renderer\"&gt;\n&lt;div class=\"p-block_kit_renderer__block_wrapper p-block_kit_renderer__block_wrapper--first\"&gt;\n&lt;div class=\"p-rich_text_block\"&gt;\n&lt;div class=\"p-rich_text_section\"&gt;Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, R"
+    },
+    "pitch": "Hi Reddit Team,\n\nI am Kiran S R, a Full Stack Engineer specializing in high-performance React and TypeScript applications. I noticed your opening for a Senior Software Engineer on your AI & Science Platform. My recent work on Zupper Commerce, where I reduced page load times by 25% through aggressive memoization and code splitting, directly aligns with the performance standards required for serving 130M+ daily users. Additionally, my development of Cerebrum using RAG architectures demonstrates my practical experience integrating LLMs into scalable web products. I am ready to contribute immediately to your engineering goals. Please review my portfolio at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-14T06:37:47.791Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "rok_1138905",
+      "type": "remote_job",
+      "title": "Senior Backend Engineer, GitLab Orbit",
+      "companyOrClient": "GitLab",
+      "budgetOrSalary": "Competitive Market Rate",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-gitlab-orbit-gitlab-1138905",
+      "description": "  GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. \n The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our valuesÂ and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems.  Co-create the future with us  as we build technology that transforms how ",
+      "tags": [
+        "programming"
+      ]
+    },
+    "pitch": "Hi GitLab Hiring Team,\n\nI am Kiran S R, a Full Stack Engineer specializing in high-performance backend architectures. I understand GitLab’s need for robust DevSecOps infrastructure and am eager to apply my expertise in Node.js, Express, and Redis to your platform.\n\nMy work on the RMC ERP demonstrates my ability to build complex enterprise systems using Laravel and Vue 3, managing real-time sensor feeds and intricate dispatch workflows. This experience aligns perfectly with GitLab’s mission to orchestrate complex development environments efficiently. I am ready to leverage these skills to enhance your backend scalability and security immediately.\n\nPlease review my portfolio here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-14T06:37:46.457Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "rok_1138907",
+      "type": "remote_job",
+      "title": "Staff Backend Engineer, Unified Search and Query API",
+      "companyOrClient": "GitLab",
+      "budgetOrSalary": "Competitive Market Rate",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-unified-search-and-query-api-gitlab-1138907",
+      "description": "  GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. \n The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our valuesÂ and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems.  Co-create the future with us  as we build technology that transforms how ",
+      "tags": [
+        "programming"
+      ]
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance backend systems. Your need for a robust Unified Search API aligns perfectly with my work on RMC ERP, where I engineered complex dispatch workflows and real-time sensor feeds using Laravel and Vue 3, ensuring seamless data integrity at scale. I bring deep expertise in Node.js, Redis caching, and REST API architecture, ready to immediately optimize GitLab’s query performance and scalability. I am eager to apply these proven patterns to your DevSecOps platform, leveraging AI-driven workflows to accelerate delivery. I am available for immediate remote collaboration and would welcome a brief chat to discuss how I can contribute to your team’s success. Please review my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-14T06:37:45.671Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6983961540",
+      "type": "bounty",
+      "title": "[radar] SN open bounty 2026-12-13T17:25 (relayhop/sn-monetization-runtime)",
+      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1470",
+      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1630193\tStacker_Stocks\t2\t1161\t10000\t11\t5.6\t9274\t30620\ttop@Stacker_Stocks\tOPEN_BOUNTY,HOT,SIGNAL,SELF_POST_OPP\tStacker Stocks Weekly Close Contest 🟩 or 🟥 - Week #23 Win up to 30k Sats! ⚡️\n```"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance React, Next.js, and TypeScript applications. I noticed your open bounty for the sn-monetization-runtime and I’m ready to deliver a clean, production-ready PR immediately. My recent work on Zupper Commerce, where I optimized page load times by 25% using memoization and code splitting, aligns perfectly with the performance and reliability standards required for this runtime. I focus on shipping robust, self-contained solutions that integrate seamlessly with existing codebases. I can start right now and ensure the code meets all technical specifications without delay. Check out my portfolio at https://cipher-vortex.vercel.app to see my latest work, and let’s get this bounty closed out efficiently.",
+    "createdAt": "2026-12-14T06:37:44.848Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6986852771",
+      "type": "bounty",
+      "title": "[radar] SN open bounty 2026-12-13T21:19 (relayhop/sn-monetization-runtime)",
+      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1471",
+      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1630193\tStacker_Stocks\t2\t1161\t10000\t12\t9.5\t9274\t30629\ttop@Stacker_Stocks\tOPEN_BOUNTY,HOT,SIGNAL,SELF_POST_OPP\tStacker Stocks Weekly Close Contest 🟩 or 🟥 - Week #23 Win up to 30k Sats! ⚡️\n```"
+    },
+    "pitch": "Hi Stacker_Stocks, I’m Kiran S R, a Full Stack Engineer specializing in high-performance React and Node.js applications. I see your open bounty for the SN monetization runtime and can deliver a robust, optimized implementation immediately. My experience includes building complex, real-time systems like Yeshu Tours & Travels, where I engineered a scalable booking engine with Redis caching and integrated third-party APIs for seamless data flow. I am ready to tackle this bounty with precision, ensuring clean code and rapid turnaround. Let’s get this done efficiently. Check my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-14T06:37:43.905Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "rok_1138896",
       "type": "remote_job",
       "title": "Staff Software Engineer, Blockchain",
@@ -1416,90 +1506,6 @@
     },
     "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in transforming complex, messy data into robust, production-ready applications. Your need for staff-level AI engineers to handle ERP exports and build traceable agent harnesses aligns perfectly with my experience. I recently architected the RMC ERP, a Laravel and Vue 3 system processing real-time sensor feeds and complex dispatch workflows, proving my ability to manage high-stakes data pipelines. I also built Cerebrum, an AI platform using RAG architecture, giving me direct hands-on experience with LLM integration and evaluation. I am ready to apply this full-stack and AI expertise to turn Watershed’s raw utility data into audit-ready climate reports. Let’s connect to discuss how I can contribute to your Reporting team. You can view my work here: https://cipher-vortex.vercel.app",
     "createdAt": "2026-12-04T04:41:11.215Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "hn_50749969",
-      "type": "freelance",
-      "title": "HN: SentiLink |  https:&#x2F;&#x2F;www.sentilink.com&#x2F;  | Engineering &amp; Data",
-      "companyOrClient": "Hacker News YC / Startup Founder",
-      "budgetOrSalary": "Direct Contract / Competitive",
-      "url": "https://news.ycombinator.com/item?id=50749969",
-      "description": "SentiLink |  https:&#x2F;&#x2F;www.sentilink.com&#x2F;  | Engineering &amp; Data Science | REMOTE, HYBRID, and ONSITE (UNITED STATES ONLY) | Full Time\nPrimarily hiring in the U.S. for more senior level roles. We’re hiring across Engineering (Backend&#x2F;Data Platform, Full Stack, and Mobile) and Data Science &#x2F; ML roles. Hiring primarily Senior IC levels. We’re language-agnostic and hire for fundamentals. Across the team you’ll see: • Python, Go, Rust, Scala • PostgreSQL, Snowflake • Kafka, Redis • Terraform, Kubernetes • ML: XGBoost, PyTorch, Feature stores, real-time scoring pipelines If you love solving complex distributed systems challenges, building customer-facing ML products, or working on detection systems that must be both high-precision and low-latency, you’ll fit right in. Apply for roles here:  https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;sentilink?utm_source=hacker_news  At SentiLink, we stop identity fraud at scale. Our products protect banks, fintechs, marketplaces, and "
-    },
-    "pitch": "SentiLink’s focus on high-precision, low-latency fraud detection demands robust backend architecture and efficient data handling. As a Full Stack Engineer in Bengaluru, I specialize in building scalable systems using Node.js, Redis, and TypeScript. My work on RMC ERP involved managing real-time sensor feeds and complex dispatch workflows, mirroring the distributed systems challenges you face. Additionally, my optimization work at Zupper Commerce reduced page load times by 25% through memoization, proving my ability to deliver performance-critical results. I bring strong fundamentals and a proven track record in building resilient, high-throughput applications. I am ready to contribute immediately to your engineering team. Please review my portfolio at https://cipher-vortex.vercel.app to see my work.",
-    "createdAt": "2026-12-04T04:41:01.763Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "hn_50753328",
-      "type": "freelance",
-      "title": "HN: Nova Credit | Remote (US, Canada) We&#x27;re building a unified platform for cre",
-      "companyOrClient": "Hacker News YC / Startup Founder",
-      "budgetOrSalary": "Direct Contract / Competitive",
-      "url": "https://news.ycombinator.com/item?id=50753328",
-      "description": "Nova Credit | Remote (US, Canada) We&#x27;re building a unified platform for credit and financial data to power financial inclusion globally. Our mission is to unlock economic opportunities for consumers historically excluded from traditional credit systems by transforming diverse data into actionable risk insights. We are YC company backed by investors from Canapi Ventures, Kleiner Perkins, General Catalyst, and Index Ventures -&gt; Hiring software engineers from Senior to Staff -&gt; Tech stack: Node.js, React, TypeScript, Python, PostgreSQL, AWS You&#x27;ll work on enterprise-grade APIs, data integrations, advanced analytics, and seamless user experiences. We&#x27;re looking for engineers who thrive in fast-paced environments and want to make a meaningful impact on financial inclusion. Apply at  https:&#x2F;&#x2F;job-boards.greenhouse.io&#x2F;novacredit  and mention &quot;HN&quot;."
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer in Bengaluru specializing in Node.js, React, and TypeScript—the exact core of Nova Credit’s stack. I build enterprise-grade systems that handle complex data flows and high-performance user interfaces. At Zupper Commerce, I engineered 20+ reusable React components and optimized page load times by 25% through memoization and code splitting, directly mirroring the seamless UX and robust API requirements for your unified financial platform. I thrive in fast-paced environments and am ready to contribute immediately to your mission of global financial inclusion. You can review my technical depth and live projects here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-04T04:40:53.546Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_mercury-senior-frontend-engineer-design-systems",
-      "type": "remote_job",
-      "title": "Senior Frontend Engineer - Design Systems",
-      "companyOrClient": "Mercury",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-frontend-engineer-design-systems",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States\n&lt;/p&gt;\n\n&lt;p&gt;\"We may say most aptly that the Analytical Engine weaves algebraic patterns just as the Jacquard loom weaves flowers and leaves.\"&lt;/p&gt;\n&lt;p&gt;— Ada Lovelace, 1843&lt;/p&gt;\n&lt;p&gt;What Lovelace saw in the loom was the pattern — flowers and leaves, repeated faithfully, each one begun by a hand that chose it. Mercury is built from patterns too. Every component, every interaction our customers come to trust, starts with someone deciding how it should go, and making it good enough to be used again and again. Tending those patterns, and giving everyone at Mercury the means to weave with them, is the work of our Design System team, and the north star of this role.&lt;/p&gt;\n&lt;p&gt;As a Senior Frontend Engineer on the Design Systems team, you will build and care for those patterns: the components and foundations that e"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in scalable frontend architecture. Your need for reusable, high-performance patterns aligns perfectly with my recent work at Zupper Commerce, where I engineered 20+ reusable React components and reduced page load times by 25% through strategic memoization and code splitting. I bring deep expertise in React.js, TypeScript, and Next.js, ensuring your design system is not just visually consistent but technically robust and maintainable. I am ready to hit the ground running and immediately contribute to Mercury’s component library. Please review my portfolio at https://cipher-vortex.vercel.app to see my work in action.",
-    "createdAt": "2026-12-04T04:40:43.941Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_doximity-senior-software-engineer",
-      "type": "remote_job",
-      "title": "Senior Software Engineer",
-      "companyOrClient": "Doximity",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; San Francisco, CA or Remote (U.S.)\n&lt;/p&gt;\n\n&lt;p&gt;&lt;strong&gt;Location&lt;/strong&gt;: This role is remote in the United States, Canada, or some countries in South America.&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;&lt;strong&gt;Visa sponsorship is not available for this role.&amp;nbsp;&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;At Doximity, we’re revolutionizing how doctors connect, collaborate and care for patients. As the largest medical network in the U.S., we’re empowering over a million healthcare professionals with tools that boost their knowledge and productivity. We help our members focus on what matters most: delivering excellent patient care.&lt;/p&gt;\n&lt;p&gt;Doximity Dialer helps healthcare professionals connect with patients through voice, video, and text. We’re looking for a pragmatic senior full-stack Software Engineer to help build and maintain it as part of our fully remote team.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;A"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance React, TypeScript, and Node.js applications. I see Doximity Dialer requires a pragmatic senior engineer to maintain critical voice, video, and text infrastructure for over a million healthcare professionals.\n\nMy work on Yeshu Tours & Travels directly aligns with this need, where I engineered a full-scale booking engine featuring a customer portal, admin dashboard, and Redis caching to ensure low-latency performance under high traffic. I also optimized Zupper Commerce by reducing page load times by 25% through memoization and code splitting, proving my ability to deliver immediate, measurable results.\n\nI am ready to contribute to your remote team immediately. Please review my portfolio at https://cipher-vortex.vercel.app to discuss how I can support the Dialer team.",
-    "createdAt": "2026-12-04T04:40:38.910Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_reddit-full-stack-software-engineer-signals",
-      "type": "remote_job",
-      "title": "Full-Stack Software Engineer, Signals",
-      "companyOrClient": "Reddit",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote - United States\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;div class=\"c-message_kit__blocks c-message_kit__blocks--rich_text\"&gt;\n&lt;div class=\"c-message__message_blocks c-message__message_blocks--rich_text\"&gt;\n&lt;div class=\"p-block_kit_renderer\"&gt;\n&lt;div class=\"p-block_kit_renderer__block_wrapper p-block_kit_renderer__block_wrapper--first\"&gt;\n&lt;div class=\"p-rich_text_block\"&gt;\n&lt;div class=\"p-rich_text_section\"&gt;Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit &lt;a class=\"c-link\" href=\"http://www.redditinc.com/\"&gt;www.redd"
-    },
-    "pitch": "Hi Reddit Signals team,\n\nI am a Full Stack Engineer specializing in high-scale data systems and real-time workflows. Your need for robust backend infrastructure aligns perfectly with my experience building RMC ERP, an enterprise system handling complex sensor feeds and dispatch workflows using Laravel, Vue 3, and Redis. I also optimized Zupper Commerce by reducing page load times by 25% through strategic code splitting, ensuring the performance standards required for a platform with 130M daily users. I am ready to deliver immediate, production-ready contributions to your codebase. Please review my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-04T04:40:36.312Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_sentilink-founding-mobile-software-engineer",
-      "type": "remote_job",
-      "title": "Founding Mobile Software Engineer",
-      "companyOrClient": "SentiLink",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/sentilink-founding-mobile-software-engineer",
-      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7342/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; United States\n&lt;/p&gt;\n\n&lt;p&gt;&lt;a href=\"https://www.sentilink.com/\"&gt;SentiLink&lt;/a&gt; helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and solving them takes deep domain expertise, rigorous analysis, and a willingness to dig into the details.&lt;/p&gt;&lt;p&gt;At SentiLink, you'll work alongside smart, highly collaborative colleagues who respect each other's time and judgment, take ownership, and follow through on their commitments. Together, we do truly meaningful work protecting the identities of innocent consumers and flagging the fraudsters attempting to exploit them.&lt;/"
-    },
-    "pitch": "Hi SentiLink team,\n\nI am an experienced Full Stack Engineer specializing in high-performance web applications and complex data workflows. While your role focuses on mobile, my architecture expertise directly supports the robust backend infrastructure required to handle 3M+ daily identity verifications. I recently built an enterprise ERP system processing real-time sensor feeds and complex dispatch workflows, ensuring data integrity and low-latency performance. Additionally, I optimized a large-scale React application, reducing page load times by 25% through rigorous code splitting and memoization. I thrive in environments demanding deep domain expertise and rigorous analysis, and I am ready to contribute to your mission of protecting consumer identities.\n\nI would love to discuss how my technical background aligns with SentiLink’s engineering standards. Please view my work at https://cipher-vortex.vercel.app.\n\nBest regards,\nKiran S R",
-    "createdAt": "2026-12-04T04:40:35.364Z",
     "deliveredToTelegram": true
   }
 ]
