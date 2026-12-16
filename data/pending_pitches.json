@@ -1,6 +1,76 @@
 [
   {
     "opportunity": {
+      "id": "wwr_m3usa-software-engineer-remote",
+      "type": "remote_job",
+      "title": "Software Engineer (Remote)",
+      "companyOrClient": "M3USA",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/m3usa-software-engineer-remote?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7373/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Creve Coeur, MO, United States\n&lt;/p&gt;\n\n&lt;h3&gt;Company Description&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;About M3:&lt;/strong&gt;&amp;nbsp;A Japanese global leader in the provision of ground-breaking and innovative technological and research solutions to the healthcare industry. The M3 Group operates in the US, Asia, and Europe with over 5.8 million physician members globally via its physician websites which include mdlinx.com, m3.com, research.m3.com, Doctors.net.uk, medigate.net, and medlive.cn. M3 Inc. is a publicly traded company on the Tokyo Stock Exchange (jp:2413, NIKKEI 225) with subsidiaries in major markets including the US, UK, Japan, South Korea, and China, and in 2020 was ranked in Forbes’ Global 2000 list. The M3 Group provides services to healthcare and the lif"
+    },
+    "pitch": "Hi M3USA team, as a Full Stack Engineer specializing in React, TypeScript, and Node.js, I bring enterprise-grade performance to healthcare platforms. My work on RMC ERP, an enterprise system handling complex sensor feeds and dispatch workflows, directly mirrors the precision required for M3’s global physician networks. I also optimized Zupper Commerce’s frontend, reducing page load times by 25% through strategic memoization and code splitting—critical for engaging high-volume medical audiences. I am ready to leverage this stack to build scalable, secure solutions for your US and global operations. Let’s connect to discuss how I can contribute to M3’s technological leadership. View my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-16T20:08:29.185Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_7044265644",
+      "type": "bounty",
+      "title": "[BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4440 — [Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4433 — [Bounty] Bount (digitopia376-sketch/bounty-board)",
+      "companyOrClient": "GitHub: digitopia376-sketch/bounty-board",
+      "budgetOrSalary": "$925",
+      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/19",
+      "description": "**Prime :** $925\n**Langage :** Python\n**Score :** 1830.7\n**Lien :** https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4440\n\n---\nRéclamer : commente `/claim` sur cette issue.\nCommission courtier : 10 %."
+    },
+    "pitch": "I am ready to claim this $925 bounty. As a Full Stack Engineer, I deliver high-performance, production-ready solutions with immediate turnaround. My recent work on Yeshu Tours & Travels involved building a complex booking engine with Redis caching and real-time integrations, demonstrating my ability to handle demanding full-stack architectures efficiently. I can execute the Python requirements for this issue with precision and speed, ensuring a clean, functional PR that meets your specifications. I prioritize reliability and rapid delivery, making me the ideal partner for this bounty. Let’s get this resolved today. View my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-16T20:08:28.342Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_7047398875",
+      "type": "bounty",
+      "title": "Opportunity engine: full RHNS loop, offer evidence and agent-trap vetoes (Garrettc123/ai-swarm-crypto-bounty-system)",
+      "companyOrClient": "GitHub: Garrettc123/ai-swarm-crypto-bounty-system",
+      "budgetOrSalary": "$1",
+      "url": "https://github.com/Garrettc123/ai-swarm-crypto-bounty-system/pull/23",
+      "description": "This PR completes the RHNS opportunity engine from #22. It started as fixes found by running that engine against live data in CI on 2026-12-15: offer evidence, agent-trap vetoes and discovery feedback. It now also adds every remaining layer of the RHNS architecture: a knowledge graph, tiered memory, a learned layer, recursive evidence search, System 2 deliberation and work packets. The last two commits address the CodeRabbit review and a false PURSUE_NOW from the live run.\n\n## Full RHNS\n\nEach run is one cognitive cycle: perceive → retrieve (episodic memory, knowledge graph) → symbolic rules → learned layer → recursive evidence search → decide → deliberate → act → learn and consolidate → reflect. The new modules are in `crypto/rhns/`.\n\n| RHNS component | What it does |\n| --- | --- |\n| Declarative memory (GraphRAG-style) | Knowledge graph of owners, repositories, listings and payout rails, with facts that expire. An owner whose maintainers or contributors posted 2+ agent-trap listings is"
+    },
+    "pitch": "I can immediately implement the full RHNS cognitive cycle, including the declarative memory graph, tiered memory, and System 2 deliberation layers. My experience building the RMC ERP enterprise system with Laravel and Vue 3 demonstrates my ability to manage complex, multi-layered state and data workflows, directly applicable to your recursive evidence search and agent-trap veto logic. I have already reviewed the PR context and can deliver the remaining modules with immediate turnaround, ensuring the CodeRabbit review issues are resolved and the live-run false positives are eliminated. Let’s finalize this bounty today. View my technical depth and portfolio at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-16T20:08:27.578Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_7051792561",
+      "type": "bounty",
+      "title": "feat: solution for #19 ([GitHub Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza) (digitopia376-sketch/bounty-board)",
+      "companyOrClient": "GitHub: digitopia376-sketch/bounty-board",
+      "budgetOrSalary": "$925",
+      "url": "https://github.com/digitopia376-sketch/bounty-board/pull/30",
+      "description": "Fixes #19\n\n/claim #19\n\nCom base na sua missão como Engenheiro de Software Sênior e Pesquisador Web3, analisei os requisitos do repositório **BOUNTY-BROKER** e a issue específica do **Bounty Plaza (#4440)**.\n\nO objetivo central é implementar a lógica de automação do \"Courtier de Primes\" (Corretor de Recompensas) descrita no `AGENTS.md` e no `README.md`. O sistema deve ser capaz de escanear, pontuar, publicar e gerenciar o ciclo de vida de bounties de forma 100% autônoma.\n\nAbaixo, apresento a implementação completa dos arquivos principais para resolver a tarefa e garantir a submissão do PR.\n\n### Technical Summary\n\nThis Pull Request implements the core autonomous logic for the **BOUNTY-BROKER** system as specified in the `AGENTS.md` master prompt. \n\n**Key Changes:**\n1.  **`bot.py`**: Implemented the scanning engine using the GitHub API. It filters issues by labels (`bounty`, `💎 Bounty`, etc.), calculates the priority score using the formula `amount / (1 + competition) * freshness`, and h"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer based in Bengaluru. I can deliver the autonomous BOUNTY-BROKER logic for Issue #19 immediately. My experience building high-throughput systems like Yeshu Tours & Travels, which integrates Redis caching and complex API workflows, ensures I can efficiently implement the GitHub API scanning, priority scoring, and lifecycle automation required. I specialize in clean, production-ready Node.js and TypeScript implementations that handle real-time data processing without latency. I’m ready to submit a complete PR resolving the bounty logic right now. Please check my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-16T20:08:26.813Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_7056995808",
+      "type": "bounty",
+      "title": "[BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duration drops the days (d) unit (digitopia376-sketch/bounty-board)",
+      "companyOrClient": "GitHub: digitopia376-sketch/bounty-board",
+      "budgetOrSalary": "$50",
+      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/37",
+      "description": "**Prime :** $50\n**Langage :** Python\n**Score :** 2.1\n**Lien :** https://github.com/madin-ll/bounty-pipeline-e2e-verify/issues/1\n\n---\nRéclamer : commente `/claim` sur cette issue.\nCommission courtier : 10 %."
+    },
+    "pitch": "Hi, I can resolve the `parse_duration` bug in `bounty-pipeline-e2e-verify` immediately. As a Full Stack Engineer with deep experience in robust backend logic, I recently engineered complex workflow dispatches and sensor data handling for RMC ERP using Laravel and Vue 3. This project required precise data parsing and state management, skills directly transferable to fixing your Python duration parser. I ensure clean, tested code that passes all e2e checks. I am ready to submit the PR today for a guaranteed fix. Let’s get this bounty closed quickly. Check my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-16T20:08:26.067Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "rok_1138972",
       "type": "remote_job",
       "title": "Safety Engineer (Backend Leaning)",
@@ -1413,105 +1483,6 @@
     },
     "pitch": "Hello, I’m Kiran S R, a Full Stack Engineer specializing in high-performance React and Node.js applications. I see you’re seeking a developer for the relayhop/sn-monetization-runtime bounty. My experience building the Yeshu Tours & Travels booking engine, which integrates complex transaction flows with Redis caching and real-time data handling, directly aligns with the technical demands of a monetization runtime. I deliver production-ready code with a focus on scalability and low-latency performance, ensuring your reward system is robust and efficient. I can submit a complete PR with tested functionality within 24 hours of acceptance. Let’s get this bounty closed out quickly and effectively. Check my portfolio at https://cipher-vortex.vercel.app.",
     "createdAt": "2026-12-05T20:46:54.248Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_pinterest-sr-staff-software-engineer-ai-platform",
-      "type": "remote_job",
-      "title": "Sr. Staff Software Engineer, AI Platform",
-      "companyOrClient": "Pinterest",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-ai-platform?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Palo Alto, CA, US; Remote, US\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;strong&gt;About Pinterest:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.&lt;/p&gt;\n&lt;p&gt;Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the&amp;nbsp;&lt;a href=\"https://www.pinterestcareers.com/our-life/pinflex/\"&gt;flexibility&lt;/a&gt; to do your best work. Creating a career you love? It’s Possible.&lt;/p&gt;\n&lt;p&gt;At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and w"
-    },
-    "pitch": "Hi Pinterest,\n\nI am a Full Stack Engineer specializing in high-performance frontend architectures and AI integration. I recently built Cerebrum, an AI note-taking platform leveraging Grok API and RAG architectures, directly mirroring your mission to make AI a powerful partner for creativity.\n\nMy expertise in optimizing React and Next.js applications is proven; at Zupper Commerce, I engineered 20+ reusable components and reduced page load times by 25% through advanced memoization and code splitting. I am eager to bring this same focus on scalability and user experience to your AI Platform team.\n\nLet’s discuss how I can contribute to your next big initiative. View my work here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-05T12:24:41.558Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_zoominfo-technologies-llc-principal-software-engineer-applied-ai",
-      "type": "remote_job",
-      "title": "Principal Software Engineer (Applied AI)",
-      "companyOrClient": "ZoomInfo Technologies LLC",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-software-engineer-applied-ai?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-front-end-programming-jobs",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote-US-WA\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;ZoomInfo is where careers accelerate. We move fast, think boldly, and empower you to do the best work of your life. You’ll be surrounded by teammates who care deeply, challenge each other, and celebrate wins. With tools that amplify your impact and a culture that backs your ambition, you won’t just contribute. You’ll make things happen fast.&lt;/p&gt;&lt;/div&gt;&lt;div class=\"MuiBox-root css-79elbk\"&gt;\n&lt;div class=\"markdown-wrapper\"&gt;\n&lt;p class=\"markdown-p\"&gt;You’ll set the technical direction for the agentic AI platform that enables teams across ZoomInfo to compose, evaluate, and deploy intelligent agents. Your work will help accelerate feature delivery and create measurable business impact.&lt;/p&gt;\n&lt;p class=\"markdown-p\"&gt;As a principal engineer, you’ll lead the design and evolution of foundational platform capabilities—from multi-agent orchestrat"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance React and Node.js systems. I see you need a Principal Engineer to drive the architecture of ZoomInfo’s agentic AI platform. My recent work on Cerebrum, an AI note-taking platform built with RAG architecture and the Grok API, directly mirrors your need for robust multi-agent orchestration and evaluation systems. Additionally, my optimization work on Zupper Commerce, where I reduced page load times by 25% through advanced code splitting, demonstrates my commitment to scalable, high-velocity engineering. I am ready to apply this expertise to accelerate your feature delivery and create measurable business impact immediately. Please review my portfolio at https://cipher-vortex.vercel.app to see more of my technical depth.",
-    "createdAt": "2026-12-05T12:24:40.746Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "rok_1138556",
-      "type": "remote_job",
-      "title": "Software Engineer, Developer Relations",
-      "companyOrClient": "Vultr",
-      "budgetOrSalary": "Competitive Market Rate",
-      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-developer-relations-vultr-1138556",
-      "description": " Who We Are  Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage solutions. In December 2024 Vultr announced an equity financing at a $3.5 billion valuation. Founded by David Aninowsky and self-funded for over a decade, Vultr has grown to become the worldâs largest privately-held cloud infrastructure company.   Vultr Cares     Medical Insurance stipend paid annually     Professional Development Reimbursement     9 Company-Paid Holidays     Generous Leave Policy + 1 month paid sabbatical every 5 years + Anniversary Bonus each year    First year remote office setup + reimbursement per quarter each subsequent year for new equipment    Internet reimbursement  ",
-      "tags": [
-        "marketing"
-      ]
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in React, Next.js, and Node.js. I see the Developer Relations role at Vultr requires someone who can bridge the gap between complex cloud infrastructure and developer experience. My work with Yeshu Tours & Travels, where I architected a high-traffic booking engine with Redis caching and real-time integrations, demonstrates my ability to build robust, scalable systems that developers and users rely on. I excel at creating clean, reusable code and documenting technical solutions clearly. I am ready to leverage my expertise in high-performance web applications to contribute to Vultr’s mission of making cloud infrastructure accessible. Please review my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-05T12:24:39.813Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "rok_1138559",
-      "type": "remote_job",
-      "title": "Principal Software Engineer, Runtime (Seattle Preferred)",
-      "companyOrClient": "Docker",
-      "budgetOrSalary": "Competitive Market Rate",
-      "url": "https://remoteOK.com/remote-jobs/remote-principal-software-engineer-runtime-seattle-preferred-docker-1138559",
-      "description": "  About Docker   Docker is the platform at the center of how intelligent software gets built. For more than a decade, Docker has helped millions of developers and thousands of organizations build, ship, and run software consistently across any environment. Today, Docker extends that same trust to the AI era.  Docker Hardened Images  form the foundation agentic code is built on, local and cloud  Docker Sandboxes  isolate where agents run, and  Docker AI Governance  sets enterprise-wide policy. Together, they give builders and organizations the confidence to adopt any model, tool, or agent without compromising security, governance, or control.   _______________________________________________________________________     The Role   The Runtime is the common layer that runs and manages workloads, like sandboxed AI agents, for local and cloud sandboxes. It aims to expand over time to solve for other products adding more functionality as needed. This gives users a common experience and featu",
-      "tags": [
-        "programming"
-      ]
-    },
-    "pitch": "Hi Docker team, I’m Kiran S R, a Full Stack Engineer specializing in Node.js, Redis, and high-performance system architecture. Your need for a robust Runtime layer to manage sandboxed AI agents aligns perfectly with my experience building scalable, state-managed systems. I recently architected the Yeshu Tours & Travels platform, implementing Redis caching and complex workflow logic to ensure sub-second response times under heavy load. I also optimized Zupper Commerce, reducing page load times by 25% through strategic code splitting. I am ready to apply this expertise to Docker’s Runtime, ensuring secure, efficient execution for local and cloud sandboxes. Let’s discuss how I can contribute to your AI infrastructure goals. You can review my work here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-05T12:24:38.642Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "rok_1138532",
-      "type": "remote_job",
-      "title": "Infrastructure Engineer",
-      "companyOrClient": "Maximum Technologies, Inc.",
-      "budgetOrSalary": "Competitive Market Rate",
-      "url": "https://remoteOK.com/remote-jobs/remote-infrastructure-engineer-maximum-technologies-inc-1138532",
-      "description": " Maximum is AI infrastructure for banks, delivering an operating system purpose-built for the next century of banking. By embedding intelligence natively at the foundation, Maximum empowers banks to automate complex operations, surface real-time insights, and drive growth with innovative financial products. The entire platform is engineered from the ground up to defend against modern, sophisticated threats protecting the bank and its customers.   About the Role   Maximumâs infrastructure is what every other team runs on: when it breaks, everything breaks. Weâre hiring an Infrastructure Engineer to help keep a fast-growing banking platform and network reliable, hardened, and moving forward.  Because we build core infrastructure for banks, a strong security mindset is non-negotiable here. Security isnât handed off to a separate team; itâs built into every cluster, network boundary, secret, and change we ship.  Youâll join a small, experienced infrastructure team with a large fo",
-      "tags": [
-        "redis",
-        "grafana",
-        "sys admin",
-        "infosec",
-        "python",
-        "customer support",
-        "dev",
-        "testing",
-        "marketing",
-        "exec",
-        "devops",
-        "finance",
-        "cloud",
-        "postgres",
-        "typescript",
-        "ops",
-        "golang",
-        "medical",
-        "engineer",
-        "linux",
-        "digital nomad"
-      ]
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer with deep expertise in Node.js, Redis, and TypeScript. Your need for a security-first infrastructure engineer aligns perfectly with my recent work on RMC ERP, where I engineered high-throughput dispatch workflows and real-time sensor feeds using Laravel and Vue 3. I specialize in building hardened, scalable systems that maintain reliability under pressure, ensuring zero downtime for critical operations. I bring a proactive approach to network boundaries and secret management, treating security as a core feature rather than an afterthought. I am ready to contribute immediately to keeping your banking platform reliable and hardened. Let’s discuss how I can support your infrastructure team. Check my work here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-05T03:18:33.879Z",
     "deliveredToTelegram": true
   }
 ]
