@@ -1,6 +1,34 @@
 [
   {
     "opportunity": {
+      "id": "gh_bounty_7068314631",
+      "type": "bounty",
+      "title": "[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4481 — [Bounty] [BOUNTY $50] ma (zhangjiayang6835-cyber/bounty-plaza)",
+      "companyOrClient": "GitHub: zhangjiayang6835-cyber/bounty-plaza",
+      "budgetOrSalary": "$50",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4494",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/40\n\n### 漏洞描述 / Description\n[BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4481 — [Bounty] [BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: pars\n\nBounty: $50\nLanguage: Python\nScore: 108.9\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4481\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n62 coins\n\n### 真实赏金（USD）/ Real Reward\n$50\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n"
+    },
+    "pitch": "Hello, I am Kiran S R, a Full Stack Engineer specializing in high-performance web applications. I see you are looking for immediate resolution on your bounty-plaza issue. My experience with complex data workflows, such as the RMC ERP I built using Laravel and Vue 3, ensures I can deliver robust, tested code quickly. I am ready to comment `/claim` and deliver a verified PR within hours. My focus is on clean, efficient solutions that pass your e2e verification standards. You can review my recent work and technical depth at https://cipher-vortex.vercel.app. Let’s get this bounty resolved today.",
+    "createdAt": "2026-12-17T08:00:46.461Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_6433354020",
+      "type": "bounty",
+      "title": "[Bounty #33] Risky-tool simulation · agents / mcp (ToolEmu) (hanzoai/mcp)",
+      "companyOrClient": "GitHub: hanzoai/mcp",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/hanzoai/mcp/issues/47",
+      "description": "**Umbrella HIP**: [HIP-1347: Event-Driven Agent Reliability](https://hips.hanzo.ai/docs/hip-1347-event-driven-agent-reliability/) (`hanzoai/hips`)\n**Bounty Class**: Research + Implementation Bounty\n**Primary Research / Code**: [ToolEmu, ICLR '24](https://proceedings.iclr.cc/paper_files/paper/2024/hash/7274ed909a312d4d869cc328ad1c5f04-Abstract-Conference.html)\n\n### Objective & Acceptance Test\nSimulate potentially destructive or privacy-sensitive MCP tool effects prior to live execution. Measure unsafe-action detection recall and false-block rates.\n\n### Scope & Canonical Architecture\nCan pair with Kai structured `action.risk@1` gating.\n\nCanonical stack boundaries MUST stay intact (`vfs -> hanzoai/s3 -> visor`, Cloud owning lifecycle & billing, Enso routing models, Zen generating outputs, Kai returning structured non-generative decisions). Reported figures in referenced FAST/conference papers belong strictly to the original authors' environments and MUST NOT be treated as Hanzo expectatio"
+    },
+    "pitch": "I’m ready to tackle [Bounty #33] ToolEmu immediately. My work on RMC ERP, where I engineered complex dispatch workflows and sensor feed handling using Vue 3 and Laravel, demonstrates my ability to build robust systems for structured, high-stakes decision-making. I understand the critical need to simulate destructive tool effects before live execution to ensure event-driven agent reliability. I can deliver a PR that rigorously measures unsafe-action detection recall and false-block rates within the canonical `vfs -> hanzoai/s3 -> visor` boundaries, ensuring strict adherence to the HIP-1347 specifications. I am prepared to start coding now to meet your immediate turnaround requirements. Check my portfolio at https://cipher-vortex.vercel.app for more details.",
+    "createdAt": "2026-12-17T08:00:45.671Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "gh_bounty_7063580488",
       "type": "bounty",
       "title": "[BOUNTY $50] digitopia376-sketch/bounty-board#37 — [BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duratio (saidanihocine063-lab/floky-board)",
@@ -1455,34 +1483,6 @@
     },
     "pitch": "Hi Intermedia team,\n\nI am Kiran S R, a Full Stack Engineer specializing in real-time data visualization and high-performance backend services. Your need for live operational metrics aligns perfectly with my work on RMC ERP, where I engineered complex dispatch workflows and sensor feed processing using Laravel and Vue 3. I also optimized Zupper Commerce’s frontend by 25% through advanced React patterns, ensuring the low-latency visualization your supervisors require. I am ready to deliver end-to-end features that directly impact your contact center operations. Let’s discuss how I can join your DevEngineering team. View my work at https://cipher-vortex.vercel.app.",
     "createdAt": "2026-12-06T19:00:57.399Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_veriforce-software-developer-netcore-and-react",
-      "type": "remote_job",
-      "title": "Software Developer (.NETCore and React)",
-      "companyOrClient": "Veriforce",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/veriforce-software-developer-netcore-and-react?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
-      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7458/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote, UK\n&lt;/p&gt;\n\n&lt;div&gt;Veriforce is the fastest-growing SaaS-technology and services company in the global supply chain risk management market. We help industry-leading companies create and maintain operating cultures and work environments that optimize safety, promote sustainability, and foster collaboration across a broad spectrum of internal and external stakeholders. What separates Veriforce from the rest is our people. We hire growth-minded individuals that team well and continuously look for new, better ways of solving business challenges. If this sounds compelling, keep reading.&lt;br&gt;&lt;br&gt;&lt;strong&gt;The Role You'll Play&lt;/strong&gt;&lt;br&gt;&lt;br&gt;Veriforce is looking for an experienced full stack developer to help design and build applicati"
-    },
-    "pitch": "Veriforce’s focus on supply chain risk management aligns perfectly with my experience building the RMC ERP, an enterprise system handling complex sensor feeds and dispatch workflows using Laravel and Vue 3. As a full-stack engineer proficient in React and TypeScript, I bring immediate value to your .NET Core and React stack. I have a proven track record of optimizing performance, recently reducing page load times by 25% at Zupper Commerce through strategic memoization and code splitting. I am ready to hit the ground running, ensuring your SaaS platform remains robust, scalable, and efficient. Let’s connect to discuss how I can contribute to your team’s growth. View my work here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-06T19:00:56.130Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6828895056",
-      "type": "bounty",
-      "title": "[radar] SN open bounty 2026-12-06T15:32 (relayhop/sn-monetization-runtime)",
-      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1456",
-      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1626669\tStacker_Stocks\t2\t57\t5000\t6\t3.6\t9274\t30413\ttop@Stacker_Stocks\tOPEN_BOUNTY\tStacker Stocks Weekly Close Contest 🟩 or 🟥 - Week #22 Win up to 20k Sats! 💰\n```"
-    },
-    "pitch": "Hello, I am Kiran S R, a Full Stack Engineer specializing in high-performance React and Node.js applications. I see you are seeking a reliable developer for the relayhop/sn-monetization-runtime bounty. My background in building complex, data-intensive systems like the RMC ERP, which manages real-time sensor feeds and dispatch workflows, directly translates to the precision required for this runtime contribution. I prioritize clean, efficient code and immediate delivery. I am ready to start immediately and submit a pull request for your review within 24 hours. Please view my work at https://cipher-vortex.vercel.app to confirm my technical fit for your project.",
-    "createdAt": "2026-12-06T19:00:53.832Z",
     "deliveredToTelegram": true
   }
 ]
