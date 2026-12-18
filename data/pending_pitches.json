@@ -1,6 +1,88 @@
 [
   {
     "opportunity": {
+      "id": "rok_1139081",
+      "type": "remote_job",
+      "title": "Senior Frontend Engineer (React",
+      "companyOrClient": "FinStrat Management",
+      "budgetOrSalary": "Competitive Market Rate",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-react-finstrat-management-1139081",
+      "description": "   About FinStrat Management     FinStrat Management provides outsourced accounting, finance, and strategic advisory services to startups, venture-backed companies, and investment funds.    We are developing    FinStrat OS   , our proprietary accounting and financial agentic platform designed to provide clients with real-time visibility into their accounting operations, financial performance, and business insights.        The Role     We are seeking a highly experienced Senior Frontend Engineer with    strong React expertise, UI/UX       design skills, and experience leveraging AI to build enterprise frontend solutions.     The ideal candidate combines strong technical expertise with exceptional design sensibility and has hands-on experience creating dashboard- and chart-heavy user interfaces. You will take ownership of transforming complex financial data and accounting workflows into intuitive, scalable, and visually compelling user experiences.     Responsibilities      Design, devel",
+      "tags": [
+        "programming"
+      ]
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in complex, data-heavy interfaces. Your need for a Senior Frontend Engineer to build FinStrat OS’s real-time financial dashboards aligns perfectly with my recent work on RMC ERP. There, I engineered a high-performance Vue 3 and Laravel application handling live sensor feeds and intricate dispatch workflows, demonstrating my ability to translate complex operational data into intuitive, scalable UIs.\n\nMy expertise in React, TypeScript, and performance optimization ensures I can deliver the precise, chart-heavy user experiences FinStrat requires. I am ready to hit the ground running to transform your accounting workflows into a compelling product. Please review my work at https://cipher-vortex.vercel.app and let’s discuss how I can contribute to your team immediately.",
+    "createdAt": "2026-12-18T09:06:30.494Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "rok_1139082",
+      "type": "remote_job",
+      "title": "Senior Software Engineer (UI/UX)",
+      "companyOrClient": "FinStrat Management",
+      "budgetOrSalary": "Competitive Market Rate",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082",
+      "description": "   About FinStrat Management     FinStrat Management provides outsourced accounting, finance, and strategic advisory services to startups, venture-backed companies, and investment funds.    We are developing    FinStrat OS   , our proprietary accounting and financial agentic platform designed to provide clients with real-time visibility into their accounting operations, financial performance, and business insights.        The Role     We are seeking a highly experienced Senior Frontend Engineer with    strong React expertise, UI/UX       design skills, and experience leveraging AI to build enterprise frontend solutions.     The ideal candidate combines strong technical expertise with exceptional design sensibility and has hands-on experience creating dashboard- and chart-heavy user interfaces. You will take ownership of transforming complex financial data and accounting workflows into intuitive, scalable, and visually compelling user experiences.     Responsibilities      Design, devel",
+      "tags": [
+        "design"
+      ]
+    },
+    "pitch": "Hi, I am Kiran S R, a Full Stack Engineer specializing in high-performance React and TypeScript applications. Your need for dashboard-heavy, enterprise-grade UIs aligns perfectly with my recent work on RMC ERP, where I engineered complex Vue 3 and Laravel interfaces for real-time sensor feeds and dispatch workflows. I also optimized Zupper Commerce by reducing page load times by 25% through strategic code splitting, ensuring the speed and scalability FinStrat OS requires. My portfolio also features a full-scale travel booking engine with Redis caching, demonstrating my ability to handle complex state management and data visualization. I am ready to deliver intuitive, visually compelling financial interfaces immediately. Let’s connect to discuss how I can elevate your frontend architecture. You can view my full work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-18T09:06:29.467Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "rok_1139086",
+      "type": "remote_job",
+      "title": "SDE II Frontend (Contract)",
+      "companyOrClient": "Netomi",
+      "budgetOrSalary": "Competitive Market Rate",
+      "url": "https://remoteOK.com/remote-jobs/remote-sde-ii-frontend-contract-netomi-1139086",
+      "description": "  About the Company:  \n  Netomi is the leading agentic AI platform for enterprise customer experience. We work with the largest global brands like Delta Airlines, MetLife, United, and others to enable agentic automation at scale across the entire customer journey. Our no-code platform delivers the fastest time to market, lowest total cost of ownership, and simple, scalable management of AI agents for any CX use case. Backed by WndrCo, Y Combinator, and Index Ventures, we help enterprises drive efficiency, lower costs, and deliver higher quality customer experiences.Â   \n Â  \n  Want to be part of the AI revolution and transform how the worldâs largest global brands do business? Join us!   We are looking for a skilled Frontend Engineer with strong expertise in modern JavaScript frameworks, hands-on experience in building scalable and responsive web applications, and a solid understanding of frontend architecture, performance optimization, and UI/UX best practices.  Responsibilities:  \n",
+      "tags": [
+        "programming"
+      ]
+    },
+    "pitch": "Hi Netomi team, I am Kiran S R, a Full Stack Engineer specializing in high-performance React and Next.js applications. Your focus on scalable, responsive frontend architecture aligns perfectly with my work on Zupper Commerce, where I engineered 20+ reusable components and reduced page load times by 25% through strategic memoization and code splitting. I also bring enterprise-grade experience from building complex dashboards for RMC ERP and a full-scale booking engine for Yeshu Tours, ensuring I deliver robust, production-ready UIs that handle real-world complexity. I am ready to contribute immediately to your agentic AI platform’s frontend infrastructure with a focus on performance and clean architecture. Please review my portfolio here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-18T09:06:28.554Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "rok_1139093",
+      "type": "remote_job",
+      "title": "Staff Software Engineer, Full Stack",
+      "companyOrClient": "NVIDIA",
+      "budgetOrSalary": "Competitive Market Rate",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-full-stack-nvidia-1139093",
+      "description": "  NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. Itâs a unique legacy of innovation thatâs fueled by great technologyâand amazing people.     Today, weâre tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing whatâs never been done before takes vision, innovation, and the worldâs best talent. As an NVIDIAN, youâll be immersed in an inclusive, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world. We are looking for a Staff Software Engineer focused on data engineering to join NVIDIAâs FinOps team.      What you will be doing:      Design and deliver scalable web applications spanning frontend, backend, service provisioning, and integration with internal and external serv",
+      "tags": [
+        "programming"
+      ]
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in scalable web architectures. Your need for a Staff Engineer to design robust frontend and backend systems aligns perfectly with my experience building the Yeshu Tours & Travels platform. I engineered a full-scale booking engine featuring a customer portal, admin dashboard, and Redis caching, ensuring high availability and seamless integration with external services. My background in React, Node.js, and optimized API design allows me to immediately contribute to your FinOps team’s data engineering goals. I am ready to deliver high-impact solutions that scale with NVIDIA’s accelerated computing vision. Let’s connect to discuss how I can drive immediate value for your team. You can view my technical work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-18T09:06:27.454Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_7094128328",
+      "type": "bounty",
+      "title": "fix: add missing 'd' (days) unit to duration parser (madin-ll/bounty-pipeline-e2e-verify)",
+      "companyOrClient": "GitHub: madin-ll/bounty-pipeline-e2e-verify",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/madin-ll/bounty-pipeline-e2e-verify/pull/37",
+      "description": "Fixes the  function to correctly handle the 'd' (days) unit.\n\n## Problem\nThe  dictionary was missing the 'd' (days) entry, causing  to return  instead of , and  to return  instead of .\n\n## Solution\nAdded  to the  dictionary. The regex pattern already supported 'd' (in ), but the lookup dictionary was missing it.\n\n## Testing\n-  now returns  ✓\n-  now returns  ✓\n- Existing tests for weeks, hours, minutes still pass ✓\n\nThis addresses the bounty: 💎 Bounty 0: parse_duration drops the days (d) unit"
+    },
+    "pitch": "Hi, I can resolve this duration parser bug immediately. The issue is a missing 'd' entry in the lookup dictionary, a straightforward fix I can deliver as a PR within the hour. My background in TypeScript and Node.js ensures I’ll handle the regex alignment and verify existing unit tests pass without regression. I recently optimized frontend performance by 25% through precise code splitting and memoization in React, demonstrating my attention to detail and efficiency in debugging complex logic. I am ready to implement the fix, run the full test suite, and submit the pull request for review right now. Please check my work at https://cipher-vortex.vercel.app to confirm my technical fit.",
+    "createdAt": "2026-12-18T09:06:26.374Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "gh_bounty_7068314631",
       "type": "bounty",
       "title": "[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4481 — [Bounty] [BOUNTY $50] ma (zhangjiayang6835-cyber/bounty-plaza)",
@@ -1407,82 +1489,6 @@
     },
     "pitch": "I am Kiran S R, a Full Stack Engineer specializing in high-performance React and Node.js applications. For the relayhop/sn-monetization-runtime bounty, I can deliver a robust, type-safe implementation immediately. My work on Zupper Commerce, where I optimized page loads by 25% using memoization and code splitting, directly translates to the efficiency and reliability required for this runtime. I am ready to submit a clean pull request today to secure the 20k Sats reward. Let’s get this shipped. View my work at https://cipher-vortex.vercel.app.",
     "createdAt": "2026-12-07T10:12:40.044Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "rok_1138632",
-      "type": "remote_job",
-      "title": "Staff Software Engineer, Developer Success",
-      "companyOrClient": "Twilio",
-      "budgetOrSalary": "Competitive Market Rate",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-developer-success-twilio-1138632",
-      "description": "   Who we areÂ   \n At Twilio, weâre shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to Â hundreds of thousands of businessesÂ  and empower millions of developers worldwide to craft personalized customer experiences. \n Our dedication to  remote-first work , and strong culture of connection and global inclusion means that no matter your location, youâre part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, weâre acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.  .  \n  Hiring and how we work  \n We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!Â  \n Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or custom",
-      "tags": [
-        "programming"
-      ]
-    },
-    "pitch": "Hi, I’m Kiran S R, a Bengaluru-based Full Stack Engineer specializing in React, Node.js, and scalable API architectures. Your focus on empowering developers resonates with my experience building high-performance, user-centric platforms. At Zupper Commerce, I engineered 20+ reusable React components and optimized page load times by 25% through memoization and code splitting. I also built a full-scale travel booking engine with Redis caching and WhatsApp integrations, ensuring seamless real-time communication and robust backend reliability. I am eager to bring this same precision to Twilio’s Developer Success team, helping scale your communication tools for millions of global developers. I am available for an immediate conversation to discuss how I can contribute to your remote-first culture. Please review my work here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-07T01:23:31.026Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "rok_1138635",
-      "type": "remote_job",
-      "title": "Software Engineer",
-      "companyOrClient": "Coinbase",
-      "budgetOrSalary": "Competitive Market Rate",
-      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-coinbase-1138635",
-      "description": "  Ready to do the most impactful work of your career?   Coinbase   is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isnât a place for complacency. Itâs a place to be pushed past your perceived limits and do the best work of your career. If youâre ready to build the future of finance with a championship team who refuse to settle for âgood enough,â you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions   \n \n Coinbase stores a large amount of digital currency, which makes us a top tier target on the internet. As a Software Engineer on the Security Platform team, you'll build the software capabilities that protect every blockchain wallet key and every cryptographic ",
-      "tags": [
-        "programming"
-      ]
-    },
-    "pitch": "I am Kiran S R, a Full Stack Engineer specializing in high-performance, secure applications. Your need for robust security infrastructure aligns with my experience building complex, data-intensive systems. At RMC ERP, I engineered critical dispatch workflows and sensor feed handling using Laravel and Vue 3, ensuring strict data integrity and operational reliability under high load. I bring the same rigor to protecting cryptographic assets, leveraging my expertise in Node.js, TypeScript, and Redis to build resilient backend systems. I am ready to contribute immediately to Coinbase’s Security Platform team, delivering code that meets your uncompromising standards for safety and performance. Let’s connect to discuss how I can strengthen your security stack. View my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-07T01:23:30.233Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6834402872",
-      "type": "bounty",
-      "title": "[radar] SN open bounty 2026-12-06T23:15 (relayhop/sn-monetization-runtime)",
-      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1458",
-      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1626669\tStacker_Stocks\t2\t180\t5000\t16\t11.3\t9274\t30421\ttop@Stacker_Stocks\tOPEN_BOUNTY,SIGNAL\tStacker Stocks Weekly Close Contest 🟩 or 🟥 - Week #22 Win up to 20k Sats! 💰\n```"
-    },
-    "pitch": "I can deliver a robust, production-ready contribution to the relayhop/sn-monetization-runtime repository immediately. With deep expertise in Node.js, TypeScript, and Redis, I have successfully architected high-performance systems like Yeshu Tours & Travels, implementing Redis caching to handle real-time transaction loads and optimize latency. I am ready to implement the required monetization logic, ensuring clean code, comprehensive tests, and immediate PR delivery for this open bounty. My focus is on precise, scalable execution that aligns with your codebase standards. Let’s get this bounty resolved efficiently. Check my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-07T01:23:29.476Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_intermedia-senior-frontend-engineer",
-      "type": "remote_job",
-      "title": "Senior Frontend Engineer",
-      "companyOrClient": "Intermedia",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/intermedia-senior-frontend-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Portugal\n&lt;/p&gt;\n\n&lt;div&gt;&lt;strong&gt;About Intermedia&lt;/strong&gt;&lt;br&gt;&lt;br&gt;Are you looking for a company where YOUR VOICE is heard? Where can you MAKE A DIFFERENCE? Do you&lt;br&gt;THRIVE in a FAST-PACED work environment? Do you wake every morning EXCITED to work with GREAT&lt;br&gt;PEOPLE and create SUCCESS TOGETHER? Then Intermedia is the place for you.&lt;br&gt;Intermedia has established itself as a leading provider of cloud communications and collaboration tech that allows&lt;br&gt;companies to connect better. We have a strong track record of growth, profitability, and creating an environment&lt;br&gt;where everyone matters. Everyone. While we are fast-paced and admittedly a bit intense, we promise that you won’t&lt;br&gt;be bored. You will find Intermedia is a place where you can indulge your passion for creating and supporting great&lt;br&gt;cloud technology. What’s more, we always look to promote from"
-    },
-    "pitch": "Hi Intermedia,\n\nAs a Senior Frontend Engineer, I thrive in fast-paced environments where performance and user experience are non-negotiable. My recent work on Zupper Commerce directly aligns with your need for high-impact cloud collaboration tools; I built 20+ reusable React components and reduced page load times by 25% through strategic memoization and code splitting. I bring deep expertise in React, Next.js, and TypeScript, ensuring scalable, maintainable code that drives business results. I am ready to hit the ground running and contribute to Intermedia’s continued growth immediately.\n\nCheck my work here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-06T19:00:59.005Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_intermedia-senior-fullstack-software-developer",
-      "type": "remote_job",
-      "title": "Senior Fullstack Software Developer",
-      "companyOrClient": "Intermedia",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/intermedia-senior-fullstack-software-developer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Portugal\n&lt;/p&gt;\n\n&lt;div&gt;&lt;strong&gt;About the Role&lt;/strong&gt;&amp;nbsp;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Intermedia is looking for a talented &lt;strong&gt;Fullstack Developer&lt;/strong&gt; to join our &lt;strong&gt;DevEngineering&lt;/strong&gt; team. In this role you will deliver features end-to-end—building backend services that compute and expose live operational metrics, and frontend experiences that visualize those metrics in real time for contact center supervisors and leaders. This is a great match if you are a motivated self-starter who’s able to dig into complex code across the stack, collaborate closely with team members, and ship solutions that directly impact our business and its customers.&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;While &lt;strong&gt;primarily remote&lt;/strong&gt;, this role requires occasional visits to the office in Coimbra or in Aveiro. We plan to"
-    },
-    "pitch": "Hi Intermedia team,\n\nI am Kiran S R, a Full Stack Engineer specializing in real-time data visualization and high-performance backend services. Your need for live operational metrics aligns perfectly with my work on RMC ERP, where I engineered complex dispatch workflows and sensor feed processing using Laravel and Vue 3. I also optimized Zupper Commerce’s frontend by 25% through advanced React patterns, ensuring the low-latency visualization your supervisors require. I am ready to deliver end-to-end features that directly impact your contact center operations. Let’s discuss how I can join your DevEngineering team. View my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-06T19:00:57.399Z",
     "deliveredToTelegram": true
   }
 ]
