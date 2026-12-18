@@ -1,6 +1,48 @@
 [
   {
     "opportunity": {
+      "id": "gh_bounty_7102920359",
+      "type": "bounty",
+      "title": "[BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duration drops the days (d) unit (Directcode2/floky-board)",
+      "companyOrClient": "GitHub: Directcode2/floky-board",
+      "budgetOrSalary": "$50",
+      "url": "https://github.com/Directcode2/floky-board/issues/111",
+      "description": "Bounty: $50\nLanguage: Python\nScore: 1.9\nLink: https://github.com/madin-ll/bounty-pipeline-e2e-verify/issues/1\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%."
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance web applications. I’ve reviewed the `parse_duration` bug in the floky-board repository. With my background in building complex systems like RMC ERP and optimizing React components for Zupper Commerce, I have the precision required to resolve this Python unit parsing issue efficiently. I can deliver a tested fix and pull request immediately, ensuring the days unit is correctly handled without breaking existing logic. I’m ready to claim this bounty and execute the fix today. You can view my full stack expertise and verified project history here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-18T15:53:37.442Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_7105518931",
+      "type": "bounty",
+      "title": "[Bounty] [BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duratio (zhangjiayang6835-cyber/bounty-plaza)",
+      "companyOrClient": "GitHub: zhangjiayang6835-cyber/bounty-plaza",
+      "budgetOrSalary": "$50",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4528",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/Directcode2/floky-board/issues/111\n\n### 漏洞描述 / Description\n[BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duration drops the days (d) unit\n\nBounty: $50\nLanguage: Python\nScore: 1.9\nLink: https://github.com/madin-ll/bounty-pipeline-e2e-verify/issues/1\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n62 coins\n\n### 真实赏金（USD）/ Real Reward\n$50\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n"
+    },
+    "pitch": "Hello, I am Kiran S R, a Full Stack Engineer ready to resolve the `parse_duration` bug in your Python pipeline immediately. This medium-difficulty task requires precise logic to correctly process the 'd' unit, a challenge I handle with the same rigor I applied to optimizing data workflows in my RMC ERP project. I am prepared to submit a clean, tested pull request within 24 hours of claim, ensuring the fix is robust and ready for your e2e verification. I am confident in delivering this $50 bounty efficiently and accurately. Please review my work at https://cipher-vortex.vercel.app and let me know if you are ready for me to claim the issue.",
+    "createdAt": "2026-12-18T15:53:36.577Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_7101930063",
+      "type": "bounty",
+      "title": "[radar] SN open bounty 2026-12-18T12:30 (relayhop/sn-monetization-runtime)",
+      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1478",
+      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1632866\tStacker_Sports\t3\t706\t2100\t4\t1.5\t1448206\t3167\trecent@Stacker_Sports|top@Stacker_Sports\tOPEN_BOUNTY,LOW_COMP,FRESH,SIGNAL\t🏈 Sunday Leaders Bounty • 2,100 sats\n1632487\tStacker_Sports\t3\t1179\t2100\t7\t18.6\t232181\t4506\trecent@Stacker_Sports|top@Stacker_Sports\tOPEN_BOUNTY,HOT,SELF_POST_OPP\tWeekly Random Sport Pick 'em\n```"
+    },
+    "pitch": "I am Kiran S R, a Full Stack Engineer specializing in high-performance React and Node.js architectures. I see your open bounty for the sn-monetization-runtime and am ready to deliver immediate, clean code. My recent work on Zupper Commerce involved building 20+ reusable React components and optimizing page load times by 25% through memoization and code splitting—skills directly applicable to ensuring your runtime’s efficiency and scalability. I can submit a functional PR or complete the bounty deliverables within 24 hours, focusing strictly on the technical requirements without bloat. Let’s get this live quickly. Check my work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-18T15:53:35.718Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "rok_1139081",
       "type": "remote_job",
       "title": "Senior Frontend Engineer (React",
@@ -1444,51 +1486,6 @@
     },
     "pitch": "Hi, I’m Kiran S R, a Senior Frontend Engineer specializing in high-performance React and TypeScript applications. For Reddit’s Ads Creative role, I bring proven experience in optimizing complex user interfaces. At Zupper Commerce, I engineered 20+ reusable React components and reduced page load times by 25% through advanced memoization and code splitting, ensuring seamless performance at scale. I also built the customer portal for Yeshu Tours & Travels, delivering a robust, responsive experience with real-time data handling. I am ready to immediately contribute to your frontend architecture with clean, scalable code. Let’s connect to discuss how I can drive immediate impact for your team. View my work: https://cipher-vortex.vercel.app",
     "createdAt": "2026-12-07T10:12:42.669Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_reddit-senior-frontend-software-engineer-consumer-engineering",
-      "type": "remote_job",
-      "title": "Senior Frontend Software Engineer, Consumer Engineering",
-      "companyOrClient": "Reddit",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-frontend-software-engineer-consumer-engineering?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-front-end-programming-jobs",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote - United States\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;div class=\"c-message_kit__blocks c-message_kit__blocks--rich_text\"&gt;\n&lt;div class=\"c-message__message_blocks c-message__message_blocks--rich_text\"&gt;\n&lt;div class=\"p-block_kit_renderer\"&gt;\n&lt;div class=\"p-block_kit_renderer__block_wrapper p-block_kit_renderer__block_wrapper--first\"&gt;\n&lt;div class=\"p-rich_text_block\"&gt;\n&lt;div class=\"p-rich_text_section\"&gt;Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit &lt;a class=\"c-link\" href=\"http://www.redditinc.com/\"&gt;www.redd"
-    },
-    "pitch": "Hello, I am Kiran S R, a Full Stack Engineer specializing in high-performance React and TypeScript applications. I am writing to express my immediate interest in the Senior Frontend role at Reddit. My experience aligns perfectly with your need for scalable, consumer-grade interfaces. At Zupper Commerce, I engineered 20+ reusable React components and implemented memoization and code splitting, directly reducing page load times by 25%. This focus on performance and clean architecture is exactly what is needed to handle Reddit’s massive user base. I am ready to contribute to your consumer engineering team with immediate turnaround on initial tasks. Please review my work at https://cipher-vortex.vercel.app to see my technical depth and results.",
-    "createdAt": "2026-12-07T10:12:41.695Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "rok_1138655",
-      "type": "remote_job",
-      "title": "Staff Software Engineer",
-      "companyOrClient": "AECOM",
-      "budgetOrSalary": "$175000k - $220000k",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-aecom-1138655",
-      "description": " Company Description   Work with Us. Change the World.   At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the worldâs most complex challenges and build legacies for future generations.  There has never been a better time to be at AECOM. With accelerating infrastructure investment worldwide, our services are in great demand. We invite you to bring your bold ideas and big dreams and become part of a global team of over 50,000 planners, designers, engineers, scientists, digital innovators, program and construction managers and other professionals delivering projects that create a positive and tangible impact around the world.  We're one global team driven by our common purpose to deliver a better world. Join us.  Job Description  The Staff Softw",
-      "tags": [
-        "devops"
-      ]
-    },
-    "pitch": "Hi AECOM Hiring Team,\n\nI am writing to express my strong interest in the Staff Software Engineer role. As a Full Stack Engineer in Bengaluru, I specialize in building scalable, high-performance systems using TypeScript, Next.js, and Node.js. My experience aligns perfectly with AECOM’s need for robust digital infrastructure. Notably, I engineered the RMC ERP using Laravel and Vue 3, managing complex sensor feeds and dispatch workflows for enterprise-level efficiency. I also optimized Zupper Commerce, reducing page load times by 25% through strategic memoization and code splitting. I am eager to bring this same focus on performance and reliability to your global team. Please review my portfolio at https://cipher-vortex.vercel.app, and I look forward to discussing how I can contribute to your mission.",
-    "createdAt": "2026-12-07T10:12:40.916Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6840971697",
-      "type": "bounty",
-      "title": "[radar] SN open bounty 2026-12-07T07:51 (relayhop/sn-monetization-runtime)",
-      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1459",
-      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1626669\tStacker_Stocks\t2\t180\t5000\t19\t20.0\t9274\t30429\ttop@Stacker_Stocks\tOPEN_BOUNTY\tStacker Stocks Weekly Close Contest 🟩 or 🟥 - Week #22 Win up to 20k Sats! 💰\n```"
-    },
-    "pitch": "I am Kiran S R, a Full Stack Engineer specializing in high-performance React and Node.js applications. For the relayhop/sn-monetization-runtime bounty, I can deliver a robust, type-safe implementation immediately. My work on Zupper Commerce, where I optimized page loads by 25% using memoization and code splitting, directly translates to the efficiency and reliability required for this runtime. I am ready to submit a clean pull request today to secure the 20k Sats reward. Let’s get this shipped. View my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-07T10:12:40.044Z",
     "deliveredToTelegram": true
   }
 ]
