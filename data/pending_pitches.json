@@ -1,6 +1,47 @@
 [
   {
     "opportunity": {
+      "id": "rok_1139116",
+      "type": "remote_job",
+      "title": "Senior Software Engineer AI Enablement",
+      "companyOrClient": "NinjaOne",
+      "budgetOrSalary": "Competitive Market Rate",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116",
+      "description": "About us\nNinjaOne unifies IT to simplify work for nearly 40,000 customers in 140+ countries\n\nThe NinjaOne Unified IT Operations Platform delivers endpoint management, autonomous patching, backup, and remote access in a single console to improve efficiency, increase resilience, and reduce spend. By automating IT and managing all endpoints, organizations give employees a great technology experience at work.\n\nNinjaOne is obsessed with customer success and has retained a 98% customer satisfaction score for more than 5 years.\n\nAbout the Role\n\nIn this role, you will help design, build, and run a shared AI platform, so engineering teams can spend their time building useful AI workflows instead of rebuilding the same foundations. You will play a critical role in improving delivery speed, release quality, and trust in AI-assisted engineering across NinjaOne. We track progress through usage, cost, and quality measures, including a weekly scorecard of pull requests opened by AI agents.\nLocation -",
+      "tags": [
+        "dev",
+        "design",
+        "customer support",
+        "exec",
+        "senior",
+        "ops",
+        "engineer",
+        "digital nomad"
+      ]
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance React and Node.js applications. For NinjaOne’s AI Enablement role, my work on Zupper Commerce is directly relevant: I engineered 20+ reusable React components and implemented memoization and code splitting, cutting page load times by 25%. This experience in optimizing frontend performance and building scalable, maintainable components aligns perfectly with your goal of accelerating delivery speed and improving release quality for AI-assisted engineering. I am ready to leverage my expertise in TypeScript and modern frameworks to help build a robust shared AI platform that boosts efficiency and trust. Let’s connect to discuss how I can contribute to your engineering team’s success. You can view my portfolio here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-19T03:43:47.559Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "rok_1139129",
+      "type": "remote_job",
+      "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
+      "companyOrClient": "GitLab",
+      "budgetOrSalary": "Competitive Market Rate",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-python-ai-platform-ai-model-services-gitlab-1139129",
+      "description": "  GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. \n The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our valuesÂ and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems.  Co-create the future with us  as we build technology that transforms how ",
+      "tags": [
+        "programming"
+      ]
+    },
+    "pitch": "I am Kiran S R, a Full Stack Engineer specializing in high-performance backend systems and API architecture. While my core expertise is in Node.js and TypeScript, I have architected complex, data-heavy platforms that mirror the scalability requirements of GitLab’s AI Model Services. For instance, I engineered \"RMC ERP,\" an enterprise-grade system handling real-time sensor feeds and intricate dispatch workflows, demonstrating my ability to manage high-throughput data pipelines and optimize system efficiency. I am eager to leverage this experience in distributed systems and API design to contribute to GitLab’s mission of accelerating developer productivity through AI. I am ready to hit the ground running and deliver immediate value to your engineering team. Please review my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-19T03:43:46.649Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "gh_bounty_7102920359",
       "type": "bounty",
       "title": "[BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duration drops the days (d) unit (Directcode2/floky-board)",
@@ -1458,34 +1499,6 @@
     },
     "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance web applications. I see your Construction & Engineering bounty for proof-of-work delivery. Given the technical nature of this category, I can immediately deliver a functional prototype or PR for your sn-monetization-runtime.\n\nMy recent work on RMC ERP demonstrates my ability to handle complex dispatch workflows and sensor feeds using Laravel and Vue 3, while my optimizations for Zupper Commerce reduced page load times by 25% through rigorous code splitting. I bring the same precision and speed to your project, ensuring robust, production-ready code.\n\nI’m ready to start immediately to meet your deadlines. Please review my portfolio here: https://cipher-vortex.vercel.app",
     "createdAt": "2026-12-07T23:56:27.867Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_keeper-security-senior-frontend-software-engineer-web-vault",
-      "type": "remote_job",
-      "title": "Senior Frontend Software Engineer, Web Vault",
-      "companyOrClient": "Keeper Security",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-frontend-software-engineer-web-vault?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-front-end-programming-jobs",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote, US\n&lt;/p&gt;\n\n&lt;p&gt;&lt;strong&gt;Description&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Keeper Security is hiring an experienced Senior Software Engineer to join our Vault team. In this role, you will help design and build modern, high-performance web and Electron-based desktop applications that secure data for millions of users worldwide. This is a 100% remote position, with an opportunity to work a hybrid schedule for candidates based in the El Dorado Hills, CA area.&lt;/p&gt;\n&lt;p&gt;Keeper’s cybersecurity software is trusted by millions of people and thousands of organizations globally. Keeper is published in 23 languages and sold in over 150 countries. Join one of the fastest-growing cybersecurity companies and play a key role in evolving one of our core products.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;About Keeper&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Keeper Security is one of the fastest-growing cybersecurity software companies"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance React and TypeScript applications. Your need for a Senior Frontend Engineer at Keeper Security aligns perfectly with my recent work at Zupper Commerce, where I built 20+ reusable React components and reduced page load times by 25% through advanced memoization and code splitting. I am accustomed to building secure, scalable web interfaces that handle sensitive user data, as demonstrated in my development of the \"Yeshu Tours & Travels\" booking engine with Redis caching and robust API integrations. I am eager to bring this same focus on performance and security to your Vault team’s Electron and web platforms. Please review my portfolio at https://cipher-vortex.vercel.app to see my work in action.",
-    "createdAt": "2026-12-07T10:12:43.472Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_reddit-senior-frontend-engineer-ads-creative",
-      "type": "remote_job",
-      "title": "Senior Frontend Engineer, Ads Creative",
-      "companyOrClient": "Reddit",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-frontend-engineer-ads-creative?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-front-end-programming-jobs",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote - United States\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;div class=\"c-message_kit__blocks c-message_kit__blocks--rich_text\"&gt;\n&lt;div class=\"c-message__message_blocks c-message__message_blocks--rich_text\"&gt;\n&lt;div class=\"p-block_kit_renderer\"&gt;\n&lt;div class=\"p-block_kit_renderer__block_wrapper p-block_kit_renderer__block_wrapper--first\"&gt;\n&lt;div class=\"p-rich_text_block\"&gt;\n&lt;div class=\"p-rich_text_section\"&gt;Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit &lt;a class=\"c-link\" href=\"http://www.redditinc.com/\"&gt;www.redd"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Senior Frontend Engineer specializing in high-performance React and TypeScript applications. For Reddit’s Ads Creative role, I bring proven experience in optimizing complex user interfaces. At Zupper Commerce, I engineered 20+ reusable React components and reduced page load times by 25% through advanced memoization and code splitting, ensuring seamless performance at scale. I also built the customer portal for Yeshu Tours & Travels, delivering a robust, responsive experience with real-time data handling. I am ready to immediately contribute to your frontend architecture with clean, scalable code. Let’s connect to discuss how I can drive immediate impact for your team. View my work: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-07T10:12:42.669Z",
     "deliveredToTelegram": true
   }
 ]
