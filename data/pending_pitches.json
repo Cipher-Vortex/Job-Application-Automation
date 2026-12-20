@@ -1,6 +1,37 @@
 [
   {
     "opportunity": {
+      "id": "rok_1139276",
+      "type": "remote_job",
+      "title": "Software Engineer III - AI SDLC Engineer (Remote)",
+      "companyOrClient": "CrowdStrike",
+      "budgetOrSalary": "Competitive Market Rate",
+      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276",
+      "description": " As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve com",
+      "tags": [
+        "devops"
+      ]
+    },
+    "pitch": "CrowdStrike’s AI-native platform demands engineers who ship robust, scalable solutions at scale. As a Full Stack Engineer, I specialize in building high-performance systems using TypeScript, Node.js, and React. At Zupper Commerce, I engineered 20+ reusable components and optimized architecture to cut page load times by 25% through memoization and code splitting, directly mirroring the efficiency required for processing 3 trillion daily events. I also built Cerebrum, an AI note-taking platform leveraging RAG architecture, demonstrating hands-on expertise in integrating LLMs into production workflows. I am ready to bring this AI-first mindset and technical rigor to your SDLC team immediately. Let’s connect to discuss how I can accelerate your engineering velocity: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-20T13:00:56.562Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_7136305656",
+      "type": "bounty",
+      "title": "[radar] SN open bounty 2026-12-20T11:58 (relayhop/sn-monetization-runtime)",
+      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1480",
+      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1633870\tStacker_Stocks\t2\t0\t10000\t1\t1.2\t9274\t30860\ttop@Stacker_Stocks\tOPEN_BOUNTY,LOW_COMP,FRESH\tStacker Stocks Weekly Close Contest 🟩 or 🟥 - Week #24 Win up to 20k Sats! ⚡️\n```"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance React and Node.js applications. I see your open bounty for the sn-monetization-runtime and I’m ready to deliver a precise, production-ready PR immediately. My work on Zupper Commerce demonstrates my ability to optimize complex frontend architectures, reducing page load times by 25% through rigorous memoization and code splitting. I bring the same level of technical rigor and speed to your runtime challenges. I can start coding right now to ensure your bounty is resolved efficiently. Let’s get this done. Check my work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-20T13:00:55.463Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "rok_1139236",
       "type": "remote_job",
       "title": "Senior Full Stack Software Engineer (C#/.NET and Angular)",
@@ -1445,34 +1476,6 @@
     },
     "pitch": "Hi Hiring Team,\n\nMercury’s mission to redefine financial interfaces resonates with my experience building complex, performance-critical systems. At Zupper Commerce, I engineered 20+ reusable React components using TypeScript and Next.js, cutting page load times by 25% through advanced memoization and code splitting. This direct focus on frontend optimization and scalable architecture aligns perfectly with your Senior Software Engineer role. I bring a full-stack depth with Node.js and Redis, proven by my work on high-throughput systems like Yeshu Tours’ booking engine. I am ready to deliver immediate value to your AI experiences team. Please review my work at https://cipher-vortex.vercel.app.\n\nBest,\nKiran S R",
     "createdAt": "2026-12-07T23:56:41.417Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_mercury-senior-software-engineer-cards",
-      "type": "remote_job",
-      "title": "Senior Software Engineer - Cards",
-      "companyOrClient": "Mercury",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-cards?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
-      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7552/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States\n&lt;/p&gt;\n\n&lt;p&gt;As the story goes, in 1949 Frank McNamara finished dinner at a New York restaurant and found he'd left his wallet in another suit. His fix was a card that let members eat now and pay later. That card became Diners Club, widely credited as the first multipurpose charge card. It was a piece of cardboard and a promise: the restaurant trusted the card, the card trusted the member, and someone had to make sure the money actually moved.&lt;/p&gt;\n&lt;p&gt;More than seventy-five years later, the promise hasn't changed, but the machinery has. When a Mercury customer taps their card, the request goes from the merchant's terminal through an acquirer and a card network to us. In a"
-    },
-    "pitch": "Mercury’s card infrastructure demands zero-latency precision and robust state management. I am Kiran S R, a Full Stack Engineer specializing in high-performance React, TypeScript, and Node.js systems. At Zupper Commerce, I engineered 20+ reusable React components and implemented memoization strategies that reduced page load times by 25%, directly mirroring the performance rigor required for real-time transactional interfaces. Additionally, my work on RMC ERP demonstrates my ability to handle complex, data-heavy enterprise workflows with Vue 3 and Laravel. I am ready to bring this same level of architectural discipline to your Cards engineering team, ensuring seamless, scalable user experiences. Let’s discuss how I can contribute to Mercury’s next phase of growth. View my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-07T23:56:40.613Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_seeq-system-performance-engineer-staff-principal",
-      "type": "remote_job",
-      "title": "System Performance Engineer - Staff/Principal",
-      "companyOrClient": "Seeq",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/seeq-system-performance-engineer-staff-principal?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
-      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7486/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; United States\n&lt;/p&gt;\n\n&lt;p&gt;&lt;strong&gt;What You Will Do&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;As a Staff or Principal Software Engineer at Seeq, you will improve the performance and reliability of our software platform, both through individual contributions and technical leadership. You will help define the System Performance Engineer role, developing new tooling and techniques, and spreading them to the broader software team. You will be a technical leader, mentoring and coaching junior engineers, guiding them in best practices and helping them grow their skills in writing, debugging, or improving performance critical systems. You will be highly autonomous, setting direction, advocating and collaborating with multiple teams, driving innovation and spearheading the implem"
-    },
-    "pitch": "Hi,\n\nI am Kiran S R, a Full Stack Engineer specializing in high-performance systems. Your need for a Staff/Principal-level System Performance Engineer aligns perfectly with my experience optimizing complex enterprise applications.\n\nAt Zupper Commerce, I architected 20+ reusable React components and implemented advanced memoization strategies, reducing page load times by 25%. Additionally, I engineered a Redis caching layer for Yeshu Tours & Travels to handle high-volume booking requests with minimal latency. I am ready to leverage my deep expertise in Node.js, Redis, and performance profiling to define new tooling and techniques for Seeq, while mentoring your team on best practices for critical systems.\n\nLet’s discuss how I can drive immediate performance gains for your platform. You can view my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-07T23:56:39.320Z",
     "deliveredToTelegram": true
   }
 ]
