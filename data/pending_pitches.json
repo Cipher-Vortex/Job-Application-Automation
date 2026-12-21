@@ -1,6 +1,62 @@
 [
   {
     "opportunity": {
+      "id": "wwr_nvidia-senior-software-engineer-fault-tolerant-quantum-computing",
+      "type": "remote_job",
+      "title": "Senior Software Engineer, Fault Tolerant Quantum Computing",
+      "companyOrClient": "NVIDIA",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-software-engineer-fault-tolerant-quantum-computing?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0156/3691/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; US, CA, Remote\n&lt;/p&gt;\n\n&lt;p&gt;NVIDIA’s CUDA-Q Architecture and FTQC Development team is looking for a Senior Software Engineer to shape how we build and validate software for fault-tolerant quantum computing. We’re seeking strong C++ and Python skills, experience architecting complex software systems, and a research background in quantum error correction (QEC). You’ll be accountable for core components of the CUDA-Q fault-tolerant software platform from design through deployment. We’ll work with researchers and hardware partners to make QEC methods usable in simulation and on quantum systems. You’ll explore how AI models and agents can help us prototype and test software, and design representations that make QEC protocols easier to implement and verify. Where could new d"
+    },
+    "pitch": "Hi NVIDIA CUDA-Q team, I am Kiran S R, a Full Stack Engineer specializing in high-performance system architecture. While my core expertise is in React, Node.js, and TypeScript, I have architected complex, data-intensive platforms like RMC ERP, managing real-time sensor feeds and intricate dispatch workflows. This experience in handling distributed state and optimizing performance for enterprise-scale applications translates directly to the rigorous demands of fault-tolerant quantum computing software. I am eager to apply my systems design skills to help validate your QEC methods and integrate AI-driven prototyping into your workflow. I am ready to contribute to your core components immediately. Please review my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-21T16:35:06.907Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_7151896531",
+      "type": "bounty",
+      "title": "[radar] SN open bounty 2026-12-21T08:45 (relayhop/sn-monetization-runtime)",
+      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1485",
+      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1633870\tStacker_Stocks\t2\t294\t10000\t18\t21.9\t9274\t30877\ttop@Stacker_Stocks\tOPEN_BOUNTY,SELF_POST_OPP\tStacker Stocks Weekly Close Contest 🟩 or 🟥 - Week #24 Win up to 20k Sats! ⚡️\n```"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer ready to tackle your SN monetization runtime bounty. I specialize in high-performance Node.js and React architectures, ensuring robust API integrations and efficient state management. My recent work on Yeshu Tours & Travels involved building a complex booking engine with Redis caching and real-time WhatsApp integration, demonstrating my ability to handle data-intensive workflows with speed and reliability. I can deliver a clean, tested PR for this opportunity immediately, focusing on seamless runtime execution and error handling. Let’s get this bounty closed out efficiently. You can view my full portfolio and code samples here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-21T16:35:06.011Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_7159137604",
+      "type": "bounty",
+      "title": "[radar] SN open bounty 2026-12-21T14:56 (relayhop/sn-monetization-runtime)",
+      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1486",
+      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1634436\tConstruction_and_Engineering\t2\t594\t5000\t2\t1.0\t9274\t30888\ttop@Construction_and_Engineering\tOPEN_BOUNTY,LOW_COMP,FRESH,SIGNAL\tShow Your Build Weekly #15: Post Your Proof-of-Work 🔨 ⚡️\n```"
+    },
+    "pitch": "Hello,\n\nI’m Kiran S R, a Full Stack Engineer specializing in high-performance React and Node.js architectures. For this Construction and Engineering bounty, I propose delivering a robust, production-ready module for the sn-monetization-runtime within 48 hours.\n\nMy recent work on Zupper Commerce demonstrates my ability to optimize complex frontend systems, reducing page load times by 25% through strategic memoization and code splitting. I bring the same rigor to backend reliability, having built enterprise-grade workflows for RMC ERP. I am ready to submit a clean PR immediately, ensuring seamless integration and measurable performance gains.\n\nCheck my portfolio at https://cipher-vortex.vercel.app. Let’s get this built.",
+    "createdAt": "2026-12-21T16:35:05.031Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_7159991850",
+      "type": "bounty",
+      "title": "HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑战赛 (XHToken/spark-ace-harness)",
+      "companyOrClient": "GitHub: XHToken/spark-ace-harness",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/XHToken/spark-ace-harness/issues/7",
+      "description": "## HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge\n\n> **Edge Models Need Edge-Native Agent Harnesses**\n\nA support queue contains urgent tickets, missing fields and a few requests that look urgent at first glance. Can an agent turn that queue into a reviewable spreadsheet on your laptop? Build a workflow for one person who has to use the result. Give them a way to check what the agent got right and what still needs their attention.\n\nUse [SparkACEHarness][harness] to run the workflow and locally run an **official Spark-X2.6 model or a derivative based on Spark-X2.6** for one identifiable step. You can start in the SparkACEHarness workbench or connect the Harness to an agent you already use. Show what Spark inferred, what SparkACEHarness handled, and what file or interface the user received. Submit a short video or an illustrated walkthrough.\n\n- Set up [SparkACEHarness][harness] with its [quick start][quickstart].\n- Find [official Spark weights on Hugging Face][models]"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in building robust, data-heavy workflows. For the SparkACEHarness challenge, my experience with RMC ERP—where I engineered complex dispatch workflows and sensor feed integrations using Laravel and Vue 3—directly translates to creating a reliable, reviewable interface for your support queue. I can rapidly prototype a local agent workflow that leverages Spark-X2.6 for inference while ensuring the final spreadsheet output is clean, verifiable, and user-friendly. I’m ready to execute this immediately, delivering a complete illustrated walkthrough and functional code within 48 hours. Let’s build this edge-native solution together. Check out my recent work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-21T16:35:04.005Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "rok_1139298",
       "type": "remote_job",
       "title": "Backend Engineer III, User Safety",
@@ -1420,65 +1476,6 @@
     },
     "pitch": "Mercury’s treasury systems demand the same precision and robustness as enterprise-grade financial infrastructure. As a Full Stack Engineer, I specialize in building secure, high-performance applications using TypeScript, React, and Node.js. My work on RMC ERP, an enterprise system managing complex dispatch workflows and real-time sensor feeds with Laravel and Vue 3, directly mirrors the data integrity and workflow automation required for treasury operations. I also optimized Zupper Commerce, reducing page load times by 25% through strategic code splitting, ensuring your users experience seamless financial interactions. I am ready to deploy these skills to enhance Mercury’s platform immediately. Let’s discuss how I can contribute to your engineering team. View my work here: https://cipher-vortex.vercel.app",
     "createdAt": "2026-12-08T21:42:54.756Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "rok_1138728",
-      "type": "remote_job",
-      "title": "Full Stack Java Engineer",
-      "companyOrClient": "Miratech",
-      "budgetOrSalary": "Competitive Market Rate",
-      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-java-engineer-miratech-1138728",
-      "description": " Company Description  Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's largest enterprises. By partnering with both large and small players, we stay at the leading edge of technology, remain nimble even as a global leader, and create technology that helps our clients further enhance their business. We are a values-drivenÂ organizationÂ and our culture of Relentless Performance has enabled over 99% ofÂ Miratech'sÂ engagements to succeed by meeting or exceeding our scope, schedule, and/or budgetÂ objectivesÂ since ourÂ inceptionÂ in 1989.Â  \nMiratech has coverage across 5 continents andÂ operatesÂ in over 25 countries around the world. Miratech retainsÂ nearly 1000Â full-time professionals, and our annual growth rate exceeds 25%.  Job Description  We are looking for a  Full Stack Engineer  to design, develop, and support ",
-      "tags": [
-        "programming"
-      ]
-    },
-    "pitch": "Hi Miratech,\n\nI am a Full Stack Engineer based in Bengaluru, specializing in building scalable enterprise applications. While my core expertise lies in the JavaScript/TypeScript ecosystem, I bring proven experience in complex system architecture and performance optimization. For instance, at RMC ERP, I engineered a robust Laravel and Vue 3 platform managing critical sensor feeds and dispatch workflows, ensuring high availability for enterprise operations. I have also reduced page load times by 25% at Zupper Commerce through advanced memoization and code splitting. I am eager to bring this same rigor and speed to your digital transformation initiatives. Let’s connect to discuss how I can contribute to your team’s relentless performance goals. You can view my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-08T21:42:51.558Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6875685526",
-      "type": "bounty",
-      "title": "🎯 Bounty Alert: 17 New Opportunityies found (Rohank143/BountyScout)",
-      "companyOrClient": "GitHub: Rohank143/BountyScout",
-      "budgetOrSalary": "$50",
-      "url": "https://github.com/Rohank143/BountyScout/issues/180",
-      "description": "### Active Bounty Scan Results\n\n**Scan Time:** 2026-12-08 16:24 UTC\n\n#### 1. [Community bounty: Active inference and epistemic planning benchmark](https://github.com/hanzoai/research/issues/5)\n- **Repository:** [hanzoai/research](https://github.com/hanzoai/research)\n- **Comments:** 2\n- **Last Updated:** 2026-12-08T16:23:29Z\n\n#### 2. [SMTChecker false negative (CHC): internal function-pointer call silently modelled as a no-op](https://github.com/argotorg/solidity/issues/17400)\n- **Repository:** [argotorg/solidity](https://github.com/argotorg/solidity)\n- **Comments:** 0\n- **Last Updated:** 2026-12-08T16:22:36Z\n\n#### 3. [SMTChecker false negative (BMC): storage writes of a recursive internal call are dropped silently](https://github.com/argotorg/solidity/issues/17399)\n- **Repository:** [argotorg/solidity](https://github.com/argotorg/solidity)\n- **Comments:** 0\n- **Last Updated:** 2026-12-08T16:22:33Z\n\n#### 4. [SMTChecker false negative (CHC): cross-contract getter proved stable across a s"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance React and Node.js applications. I noticed your bounty regarding the new opportunities scan. While I primarily build robust web infrastructure, my experience optimizing complex data flows makes me a strong fit for frontend or API integration tasks within these projects. For instance, I engineered the Yeshu Tours & Travels booking engine, implementing Redis caching and WebSocket integrations to handle real-time data with zero downtime. I can deliver immediate, clean code contributions or PRs to address specific technical challenges in the listed repositories, ensuring you get rapid, high-quality results. Let’s discuss how I can help you secure this bounty efficiently. Check my work here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-08T21:42:50.749Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6868314742",
-      "type": "bounty",
-      "title": "[100 JNZ] Discord bot example (janzeerOrg/janzeer-sdk-ts)",
-      "companyOrClient": "GitHub: janzeerOrg/janzeer-sdk-ts",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/janzeerOrg/janzeer-sdk-ts/issues/12",
-      "description": "**What to do:** `examples/discord-bot/` with its own `package.json`, `bot.ts` and `README.md` (discord.js, slash commands).\n\n- `/block`: the latest block (height, hash, transactions, age). `/balance <address>`: the JNZ balance, after validating the address with the SDK. `/tx <hash>`: status and, when final, the block.\n- An optional `/watch <address>` that posts in the channel when that address receives a transfer (WebSocket subscription, see `examples/02-subscribe-address-activity.ts`), with `/unwatch`.\n- Read-only: the bot holds no key and sends no transaction. The token comes from the environment; nothing secret in the repository.\n- README: creating the Discord application, the permissions needed, running it.\n\n**Acceptance:** `npm install && npm start` in the folder runs the bot against mainnet; a screenshot of each command's answer is in the pull request; `tsc --noEmit` passes for the example.\n\nNo AI attribution trailers in commits, please.\n\nQuestions before you start: https://t.me/"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer with deep expertise in TypeScript and Node.js. I can deliver the `janzeer-sdk-ts` Discord bot example immediately, ensuring `tsc --noEmit` passes and the bot runs against mainnet with zero secrets in the repo.\n\nMy recent work on Zupper Commerce, where I optimized React performance and built robust, reusable components, demonstrates my ability to write clean, maintainable code that meets strict acceptance criteria. I have extensive experience with REST APIs and real-time data handling, making me well-suited for implementing the required slash commands and WebSocket subscriptions.\n\nI can submit a ready-to-merge PR with all necessary documentation and screenshots today. Check my portfolio at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-08T21:42:49.908Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_mercury-senior-software-engineer-investments",
-      "type": "remote_job",
-      "title": "Senior Software Engineer - Investments",
-      "companyOrClient": "Mercury",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-investments?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
-      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7552/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States\n&lt;/p&gt;\n\n&lt;p&gt;During the Renaissance in Florence, affluent merchants sought a way to protect their gold while ensuring it remained productive. The Medici family introduced a groundbreaking solution: by depositing assets with them, wealth remained secure and earned steady returns while staying liquid. This marked the birth of intelligent wealth management. Today, that same drive for financial ingenuity and innovation is reflected in the modern startup ecosystem.&lt;/p&gt;\n&lt;p&gt;Mercury captures this innovative spirit to provide an exceptional banking* experience for everyone. Our Investments Team develops innovative solutions for founders deciding how to utilize idle capital. We ha"
-    },
-    "pitch": "Hi Mercury team, I’m Kiran S R, a Full Stack Engineer specializing in high-performance React and TypeScript applications. Your Investments team’s focus on innovative financial solutions resonates with my experience building complex, data-heavy platforms. At Zupper Commerce, I engineered 20+ reusable React components and implemented memoization and code splitting, reducing page load times by 25%. This performance-first approach ensures seamless user experiences for critical financial tools. I am confident my expertise in Next.js and scalable frontend architecture can deliver immediate value to your product roadmap. I would love to discuss how I can contribute to your engineering goals. Please review my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-08T09:54:45.862Z",
     "deliveredToTelegram": true
   }
 ]
