@@ -1,6 +1,37 @@
 [
   {
     "opportunity": {
+      "id": "rok_1139294",
+      "type": "remote_job",
+      "title": "Staff Backend Engineer (Python), AI Platform: Evaluations",
+      "companyOrClient": "GitLab",
+      "budgetOrSalary": "Competitive Market Rate",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-python-ai-platform-evaluations-gitlab-1139294",
+      "description": "  GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. \n The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our valuesÂ and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems.  Co-create the future with us  as we build technology that transforms how ",
+      "tags": [
+        "programming"
+      ]
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance backend systems and API architecture. While my core stack is Node.js and TypeScript, my experience building the RMC ERP enterprise platform demonstrates deep proficiency in complex data workflows, sensor feed processing, and robust REST API design using Laravel and Vue 3. I understand the critical need for scalable, efficient backend infrastructure in AI-driven DevSecOps environments. My work on Zupper Commerce, where I reduced page load times by 25% through rigorous optimization, reflects my commitment to performance and precision. I am eager to bring this backend discipline to GitLab’s AI Evaluations team, leveraging my ability to build reliable, high-throughput systems that support advanced AI integrations. I am available for an immediate start and would welcome the chance to discuss how my engineering background aligns with your goals. Please review my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-21T00:34:43.586Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_7143647801",
+      "type": "bounty",
+      "title": "[radar] SN open bounty 2026-12-20T22:16 (relayhop/sn-monetization-runtime)",
+      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1483",
+      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1633870\tStacker_Stocks\t2\t294\t10000\t13\t11.5\t9274\t30864\ttop@Stacker_Stocks\tOPEN_BOUNTY,SIGNAL,SELF_POST_OPP\tStacker Stocks Weekly Close Contest 🟩 or 🟥 - Week #24 Win up to 20k Sats! ⚡️\n```"
+    },
+    "pitch": "Hi, I’m Kiran S R. I see you’re looking for a full-stack engineer to tackle the `sn-monetization-runtime` bounty. I specialize in React, Next.js, and Node.js, with a proven track record of shipping high-performance, production-ready applications.\n\nFor context, I recently built \"Zupper Commerce,\" where I engineered 20+ reusable React components and reduced page load times by 25% through aggressive memoization and code splitting. I can apply this same precision to your runtime requirements, ensuring clean, efficient code delivery. I’m ready to start immediately and can provide a PR within 24 hours.\n\nCheck my work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-21T00:34:42.626Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "gh_bounty_7140788048",
       "type": "bounty",
       "title": "[radar] SN open bounty 2026-12-20T18:14 (relayhop/sn-monetization-runtime)",
@@ -1448,34 +1479,6 @@
     },
     "pitch": "Grafana Labs’ mission to unify observability at scale resonates with my experience building systems that handle high-volume data and complex workflows. As a Senior Software Engineer, I bring deep expertise in Node.js, Redis, and database optimization, proven by my work on RMC ERP, where I engineered Laravel and Vue 3 architectures to process real-time sensor feeds and dispatch logs without latency. I also optimized Zupper Commerce, reducing page loads by 25% through strategic code splitting, demonstrating my commitment to performance-critical infrastructure. I am eager to apply this precision to Grafana Cloud’s database SRE challenges, ensuring reliability for organizations like NVIDIA and Microsoft. I am available for an immediate technical discussion. Please review my work at https://cipher-vortex.vercel.app.",
     "createdAt": "2026-12-08T09:54:40.027Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6865424384",
-      "type": "bounty",
-      "title": "[radar] SN open bounty 2026-12-08T07:35 (relayhop/sn-monetization-runtime)",
-      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1462",
-      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1627203\tConstruction_and_Engineering\t2\t66\t5000\t0\t17.1\t9274\t30459\ttop@Construction_and_Engineering\tOPEN_BOUNTY,LOW_COMP\tShow Your Build Weekly #13: Post Your Proof-of-Work 🔨 ⚡️\n```"
-    },
-    "pitch": "I am Kiran S R, a Full Stack Engineer in Bengaluru ready to deliver immediate, production-grade results for the relayhop/sn-monetization-runtime bounty. My focus is on robust API architecture and performance optimization, exemplified by my work on Yeshu Tours & Travels, where I engineered a high-traffic booking engine featuring Redis caching and seamless WhatsApp integration. I also significantly reduced page load times by 25% in previous React projects through strategic memoization. I can start immediately to ensure your proof-of-work is delivered with precision and speed, leveraging my expertise in Node.js and TypeScript to meet the bounty’s technical requirements. Let’s build something exceptional together. View my work here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-08T09:54:38.583Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "hn_50799046",
-      "type": "freelance",
-      "title": "HN: Memorang | Staff Engineer + Design Engineer + Sales Engineer &#x2F; FDE &#x2F; S",
-      "companyOrClient": "Hacker News YC / Startup Founder",
-      "budgetOrSalary": "Direct Contract / Competitive",
-      "url": "https://news.ycombinator.com/item?id=50799046",
-      "description": "Memorang | Staff Engineer + Design Engineer + Sales Engineer &#x2F; FDE &#x2F; Solutions Architect | Full-Time | Los Angeles Only Memorang is an “AI stack for education” that helps organizations build, launch, and monetize AI-powered learning and assessment products. Think Vercel plus Shopify for EdTech. We serve as the AI technology and commercial partner behind new product lines for organizations like ETS, McGraw-Hill, Pearson, and ACT. We’re hiring for three roles. Across all of them, we value strong judgment, clear communication, and ownership of outcomes. Our tools and workflows evolve quickly, and we’re looking for people who can adapt, ask good questions, and make thoughtful decisions about what to build and how. Staff Engineer:\nOwn complex technical and product outcomes, from understanding an ambiguous problem to shipping a reliable solution. You’ll work across AI workflows, backend systems, and user interfaces, making architectural decisions and helping other engineers make be"
-    },
-    "pitch": "Memorang’s mission to build the AI stack for education aligns perfectly with my experience shipping complex, high-stakes platforms. As a Full Stack Engineer, I’ve delivered production-grade solutions like RMC ERP, an enterprise system handling real-time sensor feeds and dispatch workflows using Laravel, Vue 3, and Inertia.js. This project required rigorous architectural decisions to ensure reliability and performance under load, mirroring the ownership of ambiguous problems you seek in a Staff Engineer. I specialize in bridging AI workflows with robust backend systems and intuitive user interfaces, ensuring every feature drives measurable business outcomes. I am ready to bring this same level of technical judgment and end-to-end delivery to your team. Let’s discuss how I can help scale Memorang’s infrastructure. View my work here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-07T23:56:51.401Z",
     "deliveredToTelegram": true
   }
 ]
