@@ -1,6 +1,48 @@
 [
   {
     "opportunity": {
+      "id": "wwr_gitlab-staff-backend-engineer-go-application-lifestyle",
+      "type": "remote_job",
+      "title": "Staff Backend Engineer (Go), Application Lifestyle",
+      "companyOrClient": "GitLab",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-staff-backend-engineer-go-application-lifestyle?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7068/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote, United Kingdom\n&lt;/p&gt;\n\n&lt;div&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.&lt;/p&gt;\n&lt;p&gt;The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our h"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance backend systems. While my core expertise lies in Node.js and TypeScript, I bring deep architectural understanding of scalable REST APIs, Redis caching, and complex state management from building enterprise solutions like RMC ERP. I am eager to leverage this robust backend foundation to accelerate my contribution to your Go-based infrastructure, ensuring seamless integration and optimized performance for GitLab’s DevSecOps platform. My track record includes reducing page load times by 25% through rigorous optimization and delivering robust, secure systems at scale. I am ready to hit the ground running and drive immediate impact. Let’s discuss how I can support your team. You can view my work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-21T23:26:10.582Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_7163333208",
+      "type": "bounty",
+      "title": "[radar] SN open bounty 2026-12-21T18:14 (relayhop/sn-monetization-runtime)",
+      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1487",
+      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1634527\tAI\t1\t104\t250000\t1\t1.5\t9274\t30890\trecent@AI|top@AI\tOPEN_BOUNTY,LOW_COMP,FRESH,SIGNAL\tMCP Muse vs Bitcoin Update #1: The Clanker Enters the Arena\n```"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance React and Node.js architectures. I can deliver the `relayhop/sn-monetization-runtime` bounty immediately with a focused PR. My experience building the \"Zupper Commerce\" platform, where I optimized 20+ components to reduce page load times by 25% using memoization and code splitting, directly translates to the performance and reliability required for this runtime. I also have deep experience with Redis caching from my work on Yeshu Tours, ensuring efficient data handling. I am ready to start now and provide a clean, tested implementation. Please review my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-21T23:26:09.738Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_7164048343",
+      "type": "bounty",
+      "title": "[radar] SN open bounty 2026-12-21T18:51 (relayhop/sn-monetization-runtime)",
+      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1488",
+      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1634436\tConstruction_and_Engineering\t2\t711\t5000\t5\t4.9\t9274\t30890\ttop@Construction_and_Engineering\tOPEN_BOUNTY,LOW_COMP,SIGNAL,SELF_POST_OPP\tShow Your Build Weekly #15: Post Your Proof-of-Work 🔨 ⚡️\n1634527\tAI\t1\t114\t250000\t2\t2.2\t9274\t30890\trecent@AI|top@AI|recent@Stacker_Stocks\tOPEN_BOUNTY,LOW_COMP,SIGNAL\tMCP Muse vs Bitcoin Update #1: The Clanker Enters the Arena\n```"
+    },
+    "pitch": "I am Kiran S R, a Full Stack Engineer specializing in high-performance React and Node.js architectures. I see your open bounty and am ready to deliver immediate, production-ready code. My work on Zupper Commerce directly aligns with your needs, where I built 20+ reusable React components and reduced page load times by 25% through advanced memoization and code splitting. I prioritize clean, scalable solutions and can provide a complete PR within 24 hours. Let’s execute this bounty efficiently and ensure your runtime performs at peak capacity. Check my verified portfolio at https://cipher-vortex.vercel.app to review my recent engineering wins.",
+    "createdAt": "2026-12-21T23:26:08.611Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "wwr_nvidia-senior-software-engineer-fault-tolerant-quantum-computing",
       "type": "remote_job",
       "title": "Senior Software Engineer, Fault Tolerant Quantum Computing",
@@ -1434,48 +1476,6 @@
     },
     "pitch": "Hi Jitterbit, I am Kiran S R, a Full Stack Engineer specializing in high-performance backend architectures and enterprise integration. Your focus on iPaaS and API management aligns perfectly with my experience building complex, scalable systems. At RMC ERP, I engineered a robust Laravel and Vue 3 platform handling real-time sensor feeds, batching logs, and intricate dispatch workflows, demonstrating my ability to manage heavy data processing and seamless API interactions. I bring deep expertise in Node.js, Redis, and TypeScript to help streamline your integration capabilities and accelerate digital transformation. I am ready to contribute immediately to your engineering goals with a focus on efficiency and reliability. Let’s connect to discuss how I can add value to your backend team. View my work here: https://cipher-vortex.vercel.app",
     "createdAt": "2026-12-09T06:23:10.642Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "hn_50808083",
-      "type": "freelance",
-      "title": "HN: Acquill | Accounting Product Specialist (CPA); engineers, designers, marketers |",
-      "companyOrClient": "Hacker News YC / Startup Founder",
-      "budgetOrSalary": "Direct Contract / Competitive",
-      "url": "https://news.ycombinator.com/item?id=50808083",
-      "description": "Acquill | Accounting Product Specialist (CPA); engineers, designers, marketers | REMOTE (Canada, US, UK, Australia, New Zealand) | Full-time |  https:&#x2F;&#x2F;acquill.com&#x2F;careers  Acquill is an AI agent for accounting firms. It runs on the accountant&#x27;s own Windows PC and works in the programs they already use: Excel, QuickBooks Online, Sage, tax software such as TaxCycle, and any website. It reconciles, prepares and drafts, with every figure sourced. Small, early team, built in Toronto. Accounting Product Specialist (CPA), US$85k-$120k: teach the agent to do bookkeeping, close and year-end work to a reviewer&#x27;s standard. You&#x27;ll write the procedures and checklists it follows, review its output on test files and build realistic test companies. CPA, CA or ACCA, with 4+ years in practice or industry. Apply:  https:&#x2F;&#x2F;acquill.com&#x2F;careers&#x2F;accounting-product-specialist-cp...  We&#x27;re also hiring engineers (full-stack, AI agent, Windows desktop autom"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer in Bengaluru specializing in building robust, scalable applications. I noticed Acquill is hiring engineers for their AI agent platform. My experience aligns directly with your needs for full-stack and Windows desktop automation. I recently built RMC ERP using Laravel, Vue 3, and Inertia.js, managing complex dispatch workflows and real-time sensor feeds. This project required precise data handling and automated processing, mirroring the rigorous standards needed for accounting automation. I also optimized Zupper Commerce, reducing page load times by 25% through advanced React techniques. I am ready to contribute to your Toronto-based team remotely, ensuring high-quality code delivery for your core product. Please review my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-08T21:43:04.683Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_seeq-senior-backend-software-engineer-ai",
-      "type": "remote_job",
-      "title": "Senior Backend Software Engineer - AI",
-      "companyOrClient": "Seeq",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/seeq-senior-backend-software-engineer-ai?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
-      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7486/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; United States\n&lt;/p&gt;\n\n&lt;p&gt;Seeq builds advanced analytics software for customers in process manufacturing industries such as pharmaceuticals, mining, renewables, and energy — organizations with massive amounts of time-series and event data from industrial operations.&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;We are a fully remote company that has operated this way from the start, using tools like Zoom, Slack, and our homegrown Qube virtual office to collaborate as if we were in the same building. Our teams iterate using agile practices and care deeply about clear communication, shared learning, and delivering software that exceeds customer expectations.&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Role Overview&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The Senior Backend Softw"
-    },
-    "pitch": "Hi Seeq Hiring Team,\n\nI am a Full Stack Engineer with deep experience in high-performance backend systems and data-intensive applications. For your Senior Backend AI role, my work on the RMC ERP is directly relevant; I architected a Laravel and Vue 3 system handling real-time sensor feeds and complex dispatch workflows, ensuring robust data processing for industrial operations. I also optimized performance by 25% using memoization and code splitting, a skillset that translates perfectly to efficient API design for massive time-series data. I thrive in remote, agile environments and am ready to contribute to your advanced analytics platform immediately. Please review my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-08T21:43:03.875Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_mercury-senior-software-engineer-treasury",
-      "type": "remote_job",
-      "title": "Senior Software Engineer - Treasury",
-      "companyOrClient": "Mercury",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-treasury?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
-      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7552/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States\n&lt;/p&gt;\n\n&lt;p&gt;In Renaissance Florence, wealthy merchants faced a dilemma: where could they safely store their gold without it sitting idle. The Medici family offered a radical alternative. They invited individuals to deposit their gold and other assets with their institution, promising not only secure storage but also active deployment in trade and finance and accessible when needed. This groundbreaking approach allowed depositors to earn tangible returns on their wealth, offering a sophisticated alternative to traditional, static storage. The spirit of innovation and financial ingenuity that defined Renaissance Florence finds a powerful echo in the modern startup world.&amp;nbsp;&lt"
-    },
-    "pitch": "Mercury’s treasury systems demand the same precision and robustness as enterprise-grade financial infrastructure. As a Full Stack Engineer, I specialize in building secure, high-performance applications using TypeScript, React, and Node.js. My work on RMC ERP, an enterprise system managing complex dispatch workflows and real-time sensor feeds with Laravel and Vue 3, directly mirrors the data integrity and workflow automation required for treasury operations. I also optimized Zupper Commerce, reducing page load times by 25% through strategic code splitting, ensuring your users experience seamless financial interactions. I am ready to deploy these skills to enhance Mercury’s platform immediately. Let’s discuss how I can contribute to your engineering team. View my work here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-08T21:42:54.756Z",
     "deliveredToTelegram": true
   }
 ]
