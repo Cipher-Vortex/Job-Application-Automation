@@ -1,6 +1,34 @@
 [
   {
     "opportunity": {
+      "id": "gh_bounty_7177246923",
+      "type": "bounty",
+      "title": "[radar] SN open bounty 2026-12-22T07:04 (relayhop/sn-monetization-runtime)",
+      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1491",
+      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1634527\tAI\t1\t135\t250000\t7\t14.4\t9274\t30907\trecent@AI|top@AI\tOPEN_BOUNTY\tMCP Muse vs Bitcoin Update #1: The Clanker Enters the Arena\n```"
+    },
+    "pitch": "I am Kiran S R, a Full Stack Engineer specializing in high-performance React and Node.js architectures. I see your open bounty for the SN monetization runtime and am ready to deliver a clean, functional PR immediately. My experience building the Yeshu Tours & Travels booking engine, which integrates complex state management and real-time data flows, directly aligns with the robustness required for MCP Muse updates. I focus on efficient code splitting and memoization to ensure optimal performance, as demonstrated in my work reducing page load times by 25%. I can start coding right now to meet your deadline. Please review my portfolio at https://cipher-vortex.vercel.app to see my recent work.",
+    "createdAt": "2026-12-22T11:55:59.087Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_7179376613",
+      "type": "bounty",
+      "title": "[radar] SN open bounty 2026-12-22T08:44 (relayhop/sn-monetization-runtime)",
+      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1492",
+      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1634436\tConstruction_and_Engineering\t2\t713\t5000\t5\t18.8\t9274\t30907\ttop@Construction_and_Engineering\tOPEN_BOUNTY,LOW_COMP,SELF_POST_OPP\tShow Your Build Weekly #15: Post Your Proof-of-Work 🔨 ⚡️\n1634527\tAI\t1\t135\t250000\t8\t16.0\t9274\t30907\trecent@AI|top@AI|recent@Stacker_Stocks\tOPEN_BOUNTY\tMCP Muse vs Bitcoin Update #1: The Clanker Enters the Arena\n```"
+    },
+    "pitch": "I am Kiran S R, a Full Stack Engineer specializing in high-performance React and Node.js architectures. Your open bounty for the `sn-monetization-runtime` requires robust, scalable code delivery, and I have the exact experience to execute this immediately.\n\nI recently engineered \"Zupper Commerce,\" where I built 20+ reusable React components and optimized page load times by 25% through advanced memoization and code splitting. This demonstrates my ability to deliver clean, efficient, and production-ready code that enhances system performance. I am ready to submit a high-quality PR for this bounty with immediate turnaround.\n\nCheck my verified work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-22T11:55:58.005Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "rok_1139350",
       "type": "remote_job",
       "title": "Full Stack Engineer II - Infrastructure Team (Remote)",
@@ -1442,37 +1470,6 @@
     },
     "pitch": "Hi Tailscale Hiring Team,\n\nI am Kiran S R, a Full Stack Engineer specializing in secure, high-performance web architectures. While my core expertise lies in robust frontend and backend development, my experience building the \"RMC ERP\" system demonstrates my ability to handle complex, enterprise-grade workflows involving sensitive sensor data and strict access controls. I have successfully implemented secure REST APIs and optimized performance using Redis caching and code splitting, ensuring data integrity and speed without compromising security. I am eager to bring this rigorous engineering discipline and deep understanding of secure connection protocols to your Security Software Engineer role. I am ready to contribute immediately to your mission of making safe connection effortless. Please review my work at https://cipher-vortex.vercel.app.",
     "createdAt": "2026-12-09T21:29:58.363Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_mercury-software-engineer-product",
-      "type": "remote_job",
-      "title": "Software Engineer - Product",
-      "companyOrClient": "Mercury",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
-      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7552/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States\n&lt;/p&gt;\n\n&lt;p&gt;Since the dawn of aviation, pilots have faced the constant challenge of air resistance, much like sailors navigating the friction of water. Amidst this relentless struggle, the &lt;em&gt;trim tab&lt;/em&gt; emerges as an ingenious yet understated marvel. Just as the wheel revolutionized transportation by easing movement over land, the &lt;em&gt;trim tab&lt;/em&gt; simplifies flight, allowing for smoother navigation through the skies. It embodies the elegance of simplicity in engineering, transforming the demanding task of controlling an aircraft into a more graceful and manageable endeavor.&lt;/p&gt;\n&lt;p&gt;At Mercury, we are committed to crafting an exceptional banki"
-    },
-    "pitch": "Hi Mercury team, I am Kiran S R, a Full Stack Engineer specializing in high-performance React and Node.js architectures. Your focus on elegant, efficient engineering resonates with my approach. At Zupper Commerce, I built 20+ reusable React components and implemented memoization and code splitting, reducing page load times by 25%—directly addressing the need for smooth, responsive user experiences. I also architected complex data workflows for RMC ERP, ensuring seamless handling of real-time sensor feeds and dispatch logic. I am ready to bring this precision to your product engineering, delivering robust, scalable solutions that minimize friction for your users. Let’s discuss how I can contribute to Mercury’s next phase. View my work here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-09T21:29:57.629Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "rok_1138762",
-      "type": "remote_job",
-      "title": "Platform Software Engineer - Staff/Principal",
-      "companyOrClient": "Seeq",
-      "budgetOrSalary": "Competitive Market Rate",
-      "url": "https://remoteOK.com/remote-jobs/remote-platform-software-engineer-staff-principal-seeq-1138762",
-      "description": " At Seeq, we develop advanced analytics solutions for industrial process data, enabling companies in pharmaceuticals, energy, and manufacturing to derive actionable insights. Our innovative products integrate cutting-edge technologies and data-processing capabilities, connecting to complex data sources and delivering impactful analytics.Â   As a fully remote company, Seeq fosters collaboration using tools like Zoom, Slack, and our own Qube Virtual Office. With a focus on agile principles, our team of talented engineers is dedicated to building products that exceed customer expectations while nurturing a supportive, collaborative environment.Â   Â    What You Will Do  As a Software Engineer - Platform, you will be instrumental in designing and building our internal platform:Â  the infrastructure and services that other engineering teams at Seeq use to deploy and operate our software products. Working as a key technical leader, you will collaborate closely with cross-functional teams inc",
-      "tags": [
-        "programming"
-      ]
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in building scalable internal platforms and enterprise systems. Your need for a Staff/Principal level Platform Engineer aligns perfectly with my experience designing robust infrastructure that supports complex data workflows. At RMC ERP, I architected a high-availability system using Laravel, Vue 3, and Inertia.js to manage real-time sensor feeds and dispatch operations, proving my ability to build reliable, cross-functional tools that other teams depend on. I am ready to leverage my expertise in Node.js, Redis, and REST APIs to design the deployment and operational services that power Seeq’s internal ecosystem. I can start immediately to drive impact. Let’s connect to discuss how I can support your platform goals: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-09T21:29:56.861Z",
     "deliveredToTelegram": true
   }
 ]
