@@ -1,6 +1,65 @@
 [
   {
     "opportunity": {
+      "id": "rok_1139369",
+      "type": "remote_job",
+      "title": "Frontend Engineer",
+      "companyOrClient": "Airalo",
+      "budgetOrSalary": "$72400k - $108600k",
+      "url": "https://remoteOK.com/remote-jobs/remote-frontend-engineer-airalo-1139369",
+      "description": "  Help Us Build The Future of Travel  \n At Airalo, we're making it easier for people to stay connected wherever they travel. As the world's first eSIM store, we help millions of travelers access affordable mobile data in 200+ countries and regions around the world. \n Today, we're a team of 400+ people across 60+ countries, building a product used by travelers every day. We've grown quickly, but we've worked hard to keep what matters: trust, ownership, and the freedom for people to do great work without unnecessary layers or bureaucracy. \n We're fully remote by design, genuinely global, and united by a shared mission to make travel simpler for everyone. \n  Your Next Destination  \n \n  Location:  Remote, anywhere in Spain or the UK. \n  Contract: \n \n Spain: Full-time, permanent  contrato indefinido  via Deel (our employer of record in Spain) \n UK: Full-time, permanent \n \n \n  Benefits:  Learn more about our benefits here in this link -  https://airalo-public.notion.site/Benefits-25396a97ffc",
+      "tags": [
+        "programming"
+      ]
+    },
+    "pitch": "Hi Hiring Team,\n\nI’m Kiran S R, a Full Stack Engineer from Bengaluru, applying for your Frontend Engineer role. While your listing specifies Spain or UK, my experience building high-performance, global-facing platforms makes me a strong fit for Airalo’s mission. I recently engineered \"Yeshu Tours & Travels,\" a complex travel booking engine featuring a customer portal, admin dashboard, and Redis caching to ensure speed and reliability. Additionally, I reduced page load times by 25% at Zupper Commerce using React memoization and code splitting. I am ready to bring this performance-focused expertise to your eSIM platform immediately.\n\nYou can review my full portfolio and code samples here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-22T18:45:16.015Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_7186546696",
+      "type": "bounty",
+      "title": "[radar] SN open bounty 2026-12-22T13:51 (relayhop/sn-monetization-runtime)",
+      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1493",
+      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1634436\tConstruction_and_Engineering\t2\t713\t5000\t5\t23.9\t9274\t30923\ttop@Construction_and_Engineering\tOPEN_BOUNTY,LOW_COMP,SELF_POST_OPP\tShow Your Build Weekly #15: Post Your Proof-of-Work 🔨 ⚡️\n1634527\tAI\t1\t135\t250000\t9\t21.2\t9274\t30923\trecent@AI|top@AI|recent@Stacker_Stocks\tOPEN_BOUNTY\tMCP Muse vs Bitcoin Update #1: The Clanker Enters the Arena\n```"
+    },
+    "pitch": "I am Kiran S R, a Full Stack Engineer ready to deliver immediate, high-quality code for your SN open bounty. My expertise in React, TypeScript, and Node.js aligns perfectly with the technical demands of your monetization runtime. I recently optimized Zupper Commerce by reducing page load times by 25% through memoization and code splitting, proving my ability to enhance performance and user experience under tight deadlines. I can commit to an immediate turnaround, delivering a clean PR with full documentation and tested components to ensure your bounty is resolved efficiently. Let’s leverage my proven track record to execute this task flawlessly. You can review my complete portfolio and technical case studies at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-22T18:45:14.867Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_7188373087",
+      "type": "bounty",
+      "title": "[radar] SN open bounty 2026-12-22T15:00 (relayhop/sn-monetization-runtime)",
+      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1494",
+      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1634527\tAI\t1\t135\t250000\t10\t22.3\t9274\t30926\ttop@AI\tOPEN_BOUNTY\tMCP Muse vs Bitcoin Update #1: The Clanker Enters the Arena\n```"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance React and Node.js architectures. I saw the SN open bounty for the monetization runtime and am ready to deliver immediate value. My work on Zupper Commerce, where I engineered 20+ reusable React components and cut page load times by 25% through memoization and code splitting, directly aligns with the need for optimized, scalable frontend solutions. I combine this with robust backend experience from building the Yeshu Tours booking engine using Redis caching and REST APIs. I can start immediately and provide a quality PR quickly. Let’s get this resolved. View my portfolio here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-22T18:45:13.631Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_7190917587",
+      "type": "bounty",
+      "title": "[radar] SN open bounty 2026-12-22T16:38 (relayhop/sn-monetization-runtime)",
+      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1495",
+      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1634527\tAI\t1\t135\t250000\t11\t23.9\t9274\t30927\ttop@AI|top@Stacker_Stocks\tOPEN_BOUNTY\tMCP Muse vs Bitcoin Update #1: The Clanker Enters the Arena\n```"
+    },
+    "pitch": "Hi, I’m Kiran S R. Your open bounty for the SN monetization runtime caught my eye. I specialize in high-performance full-stack development using React, TypeScript, and Node.js, with a proven track record of optimizing complex systems. At Zupper Commerce, I engineered 20+ reusable React components and reduced page load times by 25% through advanced memoization and code splitting. I can deliver a precise, high-quality PR for your MCP Muse vs Bitcoin update immediately. I’m ready to hit the ground running and ensure your runtime performs flawlessly. Check my work at https://cipher-vortex.vercel.app and let’s get this bounty closed.",
+    "createdAt": "2026-12-22T18:45:12.681Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "gh_bounty_7177246923",
       "type": "bounty",
       "title": "[radar] SN open bounty 2026-12-22T07:04 (relayhop/sn-monetization-runtime)",
@@ -1414,62 +1473,6 @@
     },
     "pitch": "I can deliver the 1,000-case deterministic Node/Python MCP parity suite immediately. My background in robust Node.js and TypeScript systems, exemplified by the Redis-cached booking engine for Yeshu Tours & Travels, ensures I can rigorously handle JSON-RPC envelope validation and cross-runtime consistency without drift. I specialize in writing clean, auto-verifiable test harnesses that prevent edge-case failures in production environments. I am ready to submit the PR for this bounty now, ensuring strict adherence to the acceptance criteria for both newline-delimited and Content-Length framing. Let’s secure your contributor credibility passport and ship this fix today. View my work at https://cipher-vortex.vercel.app.",
     "createdAt": "2026-12-10T09:55:45.686Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_brillio-ai-full-stack-developer-r01574587",
-      "type": "remote_job",
-      "title": "AI Full stack Developer - R01574587",
-      "companyOrClient": "Brillio",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/brillio-ai-full-stack-developer-r01574587?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
-      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7085/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; New York, New York, United States\n&lt;/p&gt;\n\n&lt;div&gt;&lt;b&gt;About Brillio: &lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Brillio is one of the fastest growing digital technology service providers and a partner of choice for many Fortune 1000 companies seeking to turn disruption into a competitive advantage through innovative digital adoption.&amp;nbsp;Brillio, renowned for its world-class professionals, referred to as \"Brillians\", distinguishes itself through their capacity to seamlessly integrate cutting-edge digital and design thinking skills with an unwavering dedication to client satisfaction. &lt;/div&gt;&lt;div&gt;Brillio takes pride in its status as an employer of choice, consistently attracting the most exceptional and talented individuals due"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in AI-integrated web applications. I see you are looking for an AI Full Stack Developer, and my recent work on Cerebrum, an AI note-taking platform leveraging Grok API and RAG architecture, directly aligns with your needs. I also bring robust full-stack expertise, having engineered Yeshu Tours & Travels with Redis caching and complex admin dashboards. I am ready to deliver high-performance, scalable solutions immediately. Let’s connect to discuss how I can add value to your team. You can view my live projects here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-09T21:30:03.056Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_pinterest-staff-software-engineer-ads-agent-infra",
-      "type": "remote_job",
-      "title": "Staff Software Engineer, Ads Agent Infra",
-      "companyOrClient": "Pinterest",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-ads-agent-infra?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
-      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0161/4203/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; San Francisco, CA, US; Remote, US\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;strong&gt;About Pinterest:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.&lt;/p&gt;\n&lt;p&gt;Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the&amp;nbsp;&lt;a href=\"https://www.pinterestcareers.com/our-life/pinflex/\"&gt;flexibility&lt;/a&gt; to do your best work. Creating a career you lov"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer in Bengaluru specializing in high-performance web infrastructure. For Pinterest’s Ads Agent Infra role, my experience building \"Zupper Commerce\" is directly relevant; I engineered 20+ reusable React components and implemented memoization and code splitting to reduce page load times by 25%. This focus on performance optimization and scalable architecture aligns perfectly with the demands of a Staff-level engineer. I am ready to bring this same rigor to your ad infrastructure, ensuring low-latency, robust systems that drive user engagement. I’d love to discuss how my background in TypeScript, Node.js, and complex state management can add immediate value to your team. Please review my work here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-09T21:30:02.258Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_tailscale-security-software-engineer",
-      "type": "remote_job",
-      "title": "Security Software Engineer",
-      "companyOrClient": "Tailscale",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
-      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7310/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote (Canada)\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;Thank you for considering Tailscale. If this job description resonates with you, please apply.&amp;nbsp;&lt;em&gt;Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. &lt;/em&gt;&lt;em&gt;We encourage you to help us break that statistic!&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;About Tailscale&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Tailscale is making safe connection effortless by delivering software that makes it easy to securely interconnect people and their devices, no matter where they are. From hobbyists to multinational corporations, teams of every size use Tailscale each day to "
-    },
-    "pitch": "Hi Tailscale team,\n\nI am a Full Stack Engineer specializing in secure, high-performance web applications. While my core expertise lies in building resilient enterprise systems, I am eager to apply my rigorous engineering standards to your security infrastructure.\n\nAt RMC ERP, I engineered complex dispatch workflows and real-time sensor feeds using Laravel and Vue 3, ensuring data integrity and operational security for critical industrial processes. I understand the zero-trust principles underlying Tailscale’s mission and am confident I can contribute to your codebase with the same focus on reliability and safety.\n\nI am ready to start immediately and am open to top-tier remote compensation. Check my work here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-09T21:30:01.244Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_tailscale-security-software-engineer-1",
-      "type": "remote_job",
-      "title": "Security Software Engineer",
-      "companyOrClient": "Tailscale",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer-1?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
-      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7310/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote (United States)\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;Thank you for considering Tailscale. If this job description resonates with you, please apply.&amp;nbsp;&lt;em&gt;Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. &lt;/em&gt;&lt;em&gt;We encourage you to help us break that statistic!&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;About Tailscale&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Tailscale is making safe connection effortless by delivering software that makes it easy to securely interconnect people and their devices, no matter where they are. From hobbyists to multinational corporations, teams of every size use Tailscale each "
-    },
-    "pitch": "Hi Tailscale Hiring Team,\n\nI am Kiran S R, a Full Stack Engineer specializing in secure, high-performance web architectures. While my core expertise lies in robust frontend and backend development, my experience building the \"RMC ERP\" system demonstrates my ability to handle complex, enterprise-grade workflows involving sensitive sensor data and strict access controls. I have successfully implemented secure REST APIs and optimized performance using Redis caching and code splitting, ensuring data integrity and speed without compromising security. I am eager to bring this rigorous engineering discipline and deep understanding of secure connection protocols to your Security Software Engineer role. I am ready to contribute immediately to your mission of making safe connection effortless. Please review my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-09T21:29:58.363Z",
     "deliveredToTelegram": true
   }
 ]
