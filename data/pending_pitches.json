@@ -1,6 +1,20 @@
 [
   {
     "opportunity": {
+      "id": "wwr_lemon-io-senior-react-full-stack-developer-9",
+      "type": "remote_job",
+      "title": "Senior React Full-stack Developer",
+      "companyOrClient": "Lemon.io",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/6623/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; New York, NY\n    &lt;br /&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href=\"https://lemon.io\"&gt;https://lemon.io&lt;/a&gt;\n&lt;/p&gt;\n\n&lt;p&gt;&lt;a href=\"https://lemon.io/for-developers/?utm_source=weworkremotely&amp;amp;utm_medium=job_ad&amp;amp;utm_campaign=supply_en_react_node/python/java_dec_2026_job_ad\"&gt;Lemon.io&lt;/a&gt; helps companies in the US and Europe hire experienced engineers, from funded startups to teams at Klarna, Retool, Pinterest, and 250+ other companies. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us.&lt;/p&gt;\n&lt;p&gt;New roles for Senior React Full-stack Engineers come in all the time, and several are open right now.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Two ways to work with clients&lt;/strong&gt;&lt;/p&"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Senior Full-Stack Engineer specializing in React, Next.js, and Node.js. I noticed Lemon.io is actively seeking senior talent for high-impact US and European clients. My background aligns perfectly with this standard; for Zupper Commerce, I engineered 20+ reusable React components that reduced page load times by 25% through strategic memoization and code splitting. I also built a full-scale travel booking engine with Redis caching for Yeshu Tours, demonstrating my ability to handle complex state management and performance optimization. I am ready to deliver production-grade code immediately and handle the full stack from API design to frontend polish. You can review my technical portfolio at https://cipher-vortex.vercel.app. Let’s connect to discuss how I can add value to your next top-tier project.",
+    "createdAt": "2026-12-22T23:39:02.270Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "rok_1139369",
       "type": "remote_job",
       "title": "Frontend Engineer",
@@ -1459,20 +1473,6 @@
     },
     "pitch": "Hi, I’m Kiran S R. I can immediately implement the `gitbills passport` CLI and stdio MCP tool for your repo. With deep expertise in Node.js, Express, and REST APIs, I have rapidly shipped complex integrations like the Yeshu Tours & Travels booking engine, which features real-time Redis caching and robust API handling. I specialize in writing clean, verifiable code that meets strict acceptance criteria quickly. I can deliver a merged PR for this 5-credit bounty immediately, ensuring full parity and functionality. Let’s get this done efficiently. Check my work at https://cipher-vortex.vercel.app.",
     "createdAt": "2026-12-10T09:55:47.128Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6909361308",
-      "type": "bounty",
-      "title": "[gb_mt_mcp_fuzz_parity] 1,000-case deterministic Node <-> Python 20-tool stdio MCP JSON-RPC parity & error-envelope fuzz suite (5 Credits) (fitzss/gitbills)",
-      "companyOrClient": "GitHub: fitzss/gitbills",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/fitzss/gitbills/issues/10",
-      "description": "### Drop 4 Micro-Task · `5 Credits` (`valun-testnet-1` · Auto-Verifiable · Node + Python Parity)\n\n> **Network honesty:** Testnet credits on `valun-testnet-1` have no monetary value. Every merged PR also earns a live verified **GitBills Contributor Credibility Passport** (`https://gitbills.com/<your-github-login>`) and embeddable README shield (`https://gitbills.com/badge/contributor/<your-github-login>.svg`).\n\n## Why\n`gitbills mcp` serves 20 byte-identical stdio JSON-RPC 2.0 tools across Node 18+ and Python 3.10+ (supporting both newline-delimited and `Content-Length` framing across MCP `2024-11-05`, `2025-03-26`, `2025-06-18`, and `2025-11-25`). A deterministic cross-runtime fuzz test guarantees that malformed JSON-RPC envelopes, unknown tools, unknown arguments, batch requests, and offline tool calls (`gitbills_preflight`, `gitbills_verify_bill`, `gitbills_clear` solve/verify, `gitbills_submit_review` local) NEVER drift between Node and Python.\n\n## Acceptance Criteria\n1. Add a determ"
-    },
-    "pitch": "I can deliver the 1,000-case deterministic Node/Python MCP parity suite immediately. My background in robust Node.js and TypeScript systems, exemplified by the Redis-cached booking engine for Yeshu Tours & Travels, ensures I can rigorously handle JSON-RPC envelope validation and cross-runtime consistency without drift. I specialize in writing clean, auto-verifiable test harnesses that prevent edge-case failures in production environments. I am ready to submit the PR for this bounty now, ensuring strict adherence to the acceptance criteria for both newline-delimited and Content-Length framing. Let’s secure your contributor credibility passport and ship this fix today. View my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-10T09:55:45.686Z",
     "deliveredToTelegram": true
   }
 ]
