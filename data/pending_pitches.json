@@ -1,6 +1,20 @@
 [
   {
     "opportunity": {
+      "id": "gh_bounty_7225207998",
+      "type": "bounty",
+      "title": "1..2...3 (opencodeiiita/PuppetMon)",
+      "companyOrClient": "GitHub: opencodeiiita/PuppetMon",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/opencodeiiita/PuppetMon/issues/161",
+      "description": "# ⏱️ Schedule effects and add a Tetris sample pack\n\n## 📌 Summary\n\nRun validated game effects at safe points in the emulator’s frame loop, and add a sample Tetris effect that spawns random blocks.\n\nAn effect should only run for the ROM it was made for, and only while its conditions are met.\n\n## 🛠️ Scope\n\n- Add a scheduler that holds validated effects until the next emulator frame boundary.\n- Track when each effect starts and how long it remains active.\n- Check the effect’s guard condition before starting it.\n- Stop and remove the effect when its duration expires; enforce its cooldown before allowing it to run again.\n- Add a sample Tetris pack with a guarded **Random Blocks** effect.\n- Use an explicitly supported game operation for spawning blocks. Do not invent memory addresses or allow arbitrary memory writes.\n- Use a deterministic random source in tests so results are repeatable.\n- Do not commit a game ROM or copyrighted assets.\n\n## ✅ Acceptance criteria\n\n- [ ] Tests verify the effe"
+    },
+    "pitch": "I can deliver the PuppetMon effect scheduler and Tetris sample pack immediately. My background in full-stack engineering, specifically optimizing React performance and managing complex state logic, translates directly to building robust, deterministic frame-loop schedulers. I have a proven track record of delivering high-performance, reusable components, as demonstrated by the 25% page load reduction achieved in the Zupper Commerce project using code splitting and memoization. I am ready to implement the guarded Random Blocks effect, enforce strict cooldowns, and ensure all tests pass with a deterministic random source. I can submit a complete pull request with full test coverage within 24 hours. Please review my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-23T23:38:24.915Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "wwr_unisys-monitoring-and-observability-us-region-software-engineer",
       "type": "remote_job",
       "title": "Monitoring and observability - US region - Software Engineer",
@@ -1465,20 +1479,6 @@
     },
     "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance React, TypeScript, and Node.js architectures. Your need for a robust white label platform aligns perfectly with my recent work on Zupper Commerce, where I engineered 20+ reusable React components and optimized page load times by 25% through advanced memoization and code splitting. I build scalable, production-ready systems that handle complex data flows and ensure seamless user experiences at scale. I am ready to immediately contribute to Upstart’s mission of reducing borrowing complexity with efficient, intelligent code. Let’s connect to discuss how I can deliver immediate value to your engineering team. You can view my technical portfolio and case studies here: https://cipher-vortex.vercel.app",
     "createdAt": "2026-12-11T03:00:52.432Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_6sense-staff-software-engineer-data-platform-entity-resolution",
-      "type": "remote_job",
-      "title": "Staff Software Engineer - Data Platform &amp; Entity Resolution",
-      "companyOrClient": "6sense",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/6sense-staff-software-engineer-data-platform-entity-resolution?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
-      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/6887/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; United States, Remote\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;strong&gt;Our Mission:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;6sense's mission is to multiply what matters: growth, retention, and efficiency.&amp;nbsp; We envision a future where companies, teams and people reach their full potential.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Our People:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;People are the heart and soul of 6sense. We serve with passion and purpose. We live by our Being 6sense values of Win as One Team, Stay Curious, Do The Right Thing, Own the Outcome, and Create Belonging. &amp;nbsp;Every 6sensor plays a part in deﬁning the future of our industry-leading technology.&amp;nbsp; 6sense is a place where difference-makers roll up their sleeves, take risks, act with in"
-    },
-    "pitch": "Hi 6sense Hiring Team,\n\nAs a Full Stack Engineer specializing in high-performance data pipelines and complex state management, I am eager to bring my expertise to your Data Platform team. My recent work on RMC ERP, an enterprise system handling real-time sensor feeds and intricate dispatch workflows using Laravel, Vue 3, and Inertia.js, directly mirrors the entity resolution and data integrity challenges 6sense faces. I have a proven track record of optimizing backend performance with Redis caching and building scalable architectures that ensure data accuracy at scale. I am ready to leverage my experience with REST APIs and TypeScript to immediately contribute to your mission of multiplying growth and efficiency. I would appreciate the opportunity to discuss how my background aligns with your needs. Please review my portfolio at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-11T03:00:49.763Z",
     "deliveredToTelegram": true
   }
 ]
