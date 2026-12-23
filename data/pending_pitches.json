@@ -1,6 +1,40 @@
 [
   {
     "opportunity": {
+      "id": "rok_1139391",
+      "type": "remote_job",
+      "title": "Staff Software Engineer - Procurement Integrations",
+      "companyOrClient": "agiloft",
+      "budgetOrSalary": "Competitive Market Rate",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-procurement-integrations-agiloft-1139391",
+      "description": " As the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging contracts using our flexible Data-first Agreement Platform (DAP). With contract data as the foundation, customers quickly and collaboratively reach agreement and leverage contract visibility to thrive with competitive advantage. Employing powerful, pragmatic artificial intelligence as a legal force multiplier, and robust integration capabilities as a data liberator, organizations around the world trust Agiloftâs certified implementers to deliver connected, intelligent, and autonomous solutions across the entire contract lifecycle.     Top analysts like Gartner, Forrester, and IDC agree, all showing Agiloft as a leader in the CLM space. Our no code platform is easily managed and administered by business users, which is why Agiloft is the contract you keep: nearly a full 100% of new cu",
+      "tags": [
+        "product"
+      ]
+    },
+    "pitch": "Hi Agiloft team,\n\nYour focus on robust integration capabilities as a \"data liberator\" aligns perfectly with my experience building complex, data-heavy enterprise systems. At RMC ERP, I engineered a Laravel and Vue 3 platform handling real-time sensor feeds and intricate dispatch workflows, ensuring seamless data flow across distributed systems. This background in building resilient, full-stack integrations using Node.js and REST APIs directly translates to the procurement integration challenges at Agiloft. I specialize in delivering scalable, high-performance solutions that empower business users with accurate, connected data. I am ready to hit the ground running and contribute to your Data-first Agreement Platform immediately.\n\nLet’s connect to discuss how I can support your engineering goals. You can view my work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-23T04:39:12.010Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "rok_1139392",
+      "type": "remote_job",
+      "title": "Staff Software Engineer (Go), Security Platform: Secrets Manager",
+      "companyOrClient": "GitLab",
+      "budgetOrSalary": "Competitive Market Rate",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-go-security-platform-secrets-manager-gitlab-1139392",
+      "description": "  GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. \n The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our valuesÂ and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems.  Co-create the future with us  as we build technology that transforms how ",
+      "tags": [
+        "devops"
+      ]
+    },
+    "pitch": "I am a Full Stack Engineer in Bengaluru seeking the Staff Software Engineer (Go) role at GitLab. While my primary stack is React and Node.js, I bring deep systems thinking and performance optimization expertise. At Zupper Commerce, I engineered 20+ reusable components and reduced page load times by 25% through rigorous memoization and code splitting, demonstrating my ability to build scalable, high-efficiency architectures. I am eager to apply this same precision to GitLab’s Secrets Manager, leveraging my experience with complex state management and secure API integrations from projects like RMC ERP. I am ready to contribute immediately to your DevSecOps platform. Let’s connect to discuss how I can drive impact. View my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-23T04:39:10.939Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "wwr_lemon-io-senior-react-full-stack-developer-9",
       "type": "remote_job",
       "title": "Senior React Full-stack Developer",
@@ -1445,34 +1479,6 @@
     },
     "pitch": "Hi fitzss, I can deliver the Go test parity vectors for `gitbills prove` immediately. As a Node.js and TypeScript engineer, I’ve built high-performance systems like Zupper Commerce, where I optimized test suites and reduced page load times by 25% using memoization and code splitting. I understand the strict requirement for fail-before/pass-after proof vectors and can ensure `*_test.go` classification works identically across your Node and Python environments. I’m ready to write the end-to-end regression coverage and submit a clean PR today. You can verify my engineering standards and recent work at https://cipher-vortex.vercel.app. Let’s get this merged.",
     "createdAt": "2026-12-10T09:55:49.201Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6909360786",
-      "type": "bounty",
-      "title": "[gb_mt_agents_md_vectors] Adversarial AGENTS.md policy parser & prompt-injection golden vector suite (Node + Python parity) (3 Credits) (fitzss/gitbills)",
-      "companyOrClient": "GitHub: fitzss/gitbills",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/fitzss/gitbills/issues/8",
-      "description": "### Drop 4 Micro-Task · `3 Credits` (`valun-testnet-1` · Auto-Verifiable · Node + Python Parity)\n\n> **Network honesty:** Testnet credits on `valun-testnet-1` have no monetary value. Every merged PR also earns a live verified **GitBills Contributor Credibility Passport** (`https://gitbills.com/<your-github-login>`) and embeddable README shield (`https://gitbills.com/badge/contributor/<your-github-login>.svg`).\n\n## Why\n`gitbills policy` parses repository `AGENTS.md` files (always from the trusted base branch) to enforce maintainer rules like `max_diff_lines_unvouched`, `protected_paths`, `require_tests_for_code_changes`, `require_linked_issue`, and `agents: maintainers_only`. Adversarial PRs may try prompt-injection inside `AGENTS.md`, tricky Markdown tables/code fences, CRLF line endings, Unicode homoglyphs, or conflicting duplicate headings.\n\n## Acceptance Criteria\n1. Add a shared JSON vector suite (`test/vectors/agents-md-adversarial.json`) with **at least 20 adversarial cases** cover"
-    },
-    "pitch": "I’m Kiran S R, a Full Stack Engineer specializing in Node.js and TypeScript. I can immediately deliver the `AGENTS.md` adversarial vector suite with strict Node/Python parity. My experience building robust, high-throughput systems like RMC ERP—handling complex sensor feeds and strict workflow validation—ensures I can accurately model edge cases like CRLF endings, Unicode homoglyphs, and conflicting headings. I focus on clean, verifiable code that meets your acceptance criteria for the 20+ adversarial test cases without delay. I’m ready to submit a complete PR for this bounty today to secure your contributor credibility passport. Let’s get this merged; view my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-10T09:55:48.225Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6909361086",
-      "type": "bounty",
-      "title": "[gb_mt_passport_cli] Add gitbills passport <login> CLI & stdio MCP tool for Contributor Credibility Shields (5 Credits) (fitzss/gitbills)",
-      "companyOrClient": "GitHub: fitzss/gitbills",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/fitzss/gitbills/issues/9",
-      "description": "### Drop 4 Micro-Task · `5 Credits` (`valun-testnet-1` · Auto-Verifiable · Node + Python Parity)\n\n> **Network honesty:** Testnet credits on `valun-testnet-1` have no monetary value. Every merged PR also earns a live verified **GitBills Contributor Credibility Passport** (`https://gitbills.com/<your-github-login>`) and embeddable README shield (`https://gitbills.com/badge/contributor/<your-github-login>.svg`).\n\n## Why\n`gitbills.com` now serves live **Verified Contributor Credibility Passports** (`https://gitbills.com/<login>?format=json`) and embeddable GitHub Profile README shields (`https://gitbills.com/badge/contributor/<login>.svg`) reporting `github_bound`, `verified_proofs_count`, `passport_badge_url`, and `passport_badge_markdown`. Adding a dedicated `gitbills passport <login> [--markdown | --json]` CLI command + `gitbills_passport` stdio MCP tool lets contributors and agents inspect and embed their verified standing in one command.\n\n## Acceptance Criteria\n1. Implement `gitbills "
-    },
-    "pitch": "Hi, I’m Kiran S R. I can immediately implement the `gitbills passport` CLI and stdio MCP tool for your repo. With deep expertise in Node.js, Express, and REST APIs, I have rapidly shipped complex integrations like the Yeshu Tours & Travels booking engine, which features real-time Redis caching and robust API handling. I specialize in writing clean, verifiable code that meets strict acceptance criteria quickly. I can deliver a merged PR for this 5-credit bounty immediately, ensuring full parity and functionality. Let’s get this done efficiently. Check my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-10T09:55:47.128Z",
     "deliveredToTelegram": true
   }
 ]
