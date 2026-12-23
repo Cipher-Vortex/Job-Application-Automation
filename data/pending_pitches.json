@@ -1,6 +1,34 @@
 [
   {
     "opportunity": {
+      "id": "wwr_unisys-monitoring-and-observability-us-region-software-engineer",
+      "type": "remote_job",
+      "title": "Monitoring and observability - US region - Software Engineer",
+      "companyOrClient": "Unisys",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/unisys-monitoring-and-observability-us-region-software-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7692/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote, PA, United States of America\n&lt;/p&gt;\n\n&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;&lt;span&gt;What success looks like in this role: &lt;/span&gt;&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;h2&gt;Role summary&lt;/h2&gt;&lt;p&gt;We are looking for an Observability &amp;amp; Monitoring Engineer to help keep our clients’ infrastructure, applications and cloud services healthy and visible. Working within the Monitoring and Event Management team, you will watch over enterprise environments using infrastructure monitoring tools such as SolarWinds and Nagios XI, together with modern observability platforms such as Datadog, LogicMonitor and Site24x7. You will respond to alerts, triage events, onboard new devices and services into monitoring, and help turn raw metrics, logs and trace"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-availability systems. Your need for robust observability aligns perfectly with my experience building the RMC ERP, an enterprise platform managing real-time sensor feeds and complex dispatch workflows. I understand the critical importance of monitoring infrastructure health and triaging events to prevent downtime. My background in Node.js, Redis, and Laravel ensures I can seamlessly integrate with your existing SolarWinds, Datadog, or LogicMonitor environments to enhance visibility and response times. I am ready to hit the ground running, ensuring your US-region infrastructure remains healthy and fully visible. Let’s discuss how I can support your Monitoring and Event Management team. You can view my work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-23T18:51:09.660Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "wwr_gliacell-technologies-junior-java-software-engineer",
+      "type": "remote_job",
+      "title": "Junior Java Software Engineer",
+      "companyOrClient": "GliaCell Technologies",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/gliacell-technologies-junior-java-software-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Annapolis Junction, Maryland\n&lt;/p&gt;\n\n&lt;h3&gt;Job Description&lt;/h3&gt;&lt;div&gt;Job Description&lt;div&gt;&lt;p&gt;&lt;b&gt;***An active or rein-statable TS/SCI with Polygraph security clearance is REQUIRED. Please do not apply if you currently do not possess this level of clearance.***&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;strong&gt;Are you a Junior Java Software Engineer who is ready for a&amp;nbsp;new challenge&amp;nbsp;that will&amp;nbsp;launch your career&amp;nbsp;to the next level?&lt;/strong&gt;&lt;/p&gt; &lt;ul&gt; &lt;li&gt;Tired of being treated like a company drone?&lt;/li&gt; &lt;li&gt;Tired of promised adventures during the hiring phase, then dropped off on a remote contract and never seen or heard from the mothership again?&lt;/li&gt; &lt;li&gt;Our engineers were certainly tired of the same.&amp;nbsp;&lt;strong&gt;&amp;nbsp;&lt;/strong&gt;&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&lt;strong&gt;At GliaCell our slogan is “W"
+    },
+    "pitch": "Hi GliaCell team, I am Kiran S R, a Bengaluru-based engineer ready to deliver immediate value. While my core stack is JavaScript/TypeScript, my work on the RMC ERP demonstrates my ability to architect complex enterprise systems using Vue 3 and Inertia.js, managing critical data flows like sensor feeds and dispatch workflows. I understand the rigor required for TS/SCI environments and am prepared to adapt my architectural precision to Java-based systems. I bring a proven track record of optimizing performance and building robust, scalable applications. Let’s discuss how my experience in high-stakes enterprise development can support your team’s goals. Please review my portfolio at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-23T18:51:08.520Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "wwr_tailscale-software-engineer-backend",
       "type": "remote_job",
       "title": "Software Engineer, Backend",
@@ -1451,34 +1479,6 @@
     },
     "pitch": "Hi 6sense Hiring Team,\n\nAs a Full Stack Engineer specializing in high-performance data pipelines and complex state management, I am eager to bring my expertise to your Data Platform team. My recent work on RMC ERP, an enterprise system handling real-time sensor feeds and intricate dispatch workflows using Laravel, Vue 3, and Inertia.js, directly mirrors the entity resolution and data integrity challenges 6sense faces. I have a proven track record of optimizing backend performance with Redis caching and building scalable architectures that ensure data accuracy at scale. I am ready to leverage my experience with REST APIs and TypeScript to immediately contribute to your mission of multiplying growth and efficiency. I would appreciate the opportunity to discuss how my background aligns with your needs. Please review my portfolio at https://cipher-vortex.vercel.app.",
     "createdAt": "2026-12-11T03:00:49.763Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_tilt-senior-backend-engineer-blipay",
-      "type": "remote_job",
-      "title": "Senior Backend Engineer, Blipay",
-      "companyOrClient": "Tilt",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/tilt-senior-backend-engineer-blipay?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote - Brazil\n&lt;/p&gt;\n\n&lt;h1&gt;Join the Tilt team&lt;/h1&gt;&lt;p&gt;At Tilt, we see a side of people that traditional lenders miss. Our mobile-first products and machine learning-powered credit models look beyond credit scores, using over 250 real-time financial signals to recognize real potential. With millions of customers worldwide&lt;strong&gt;, &lt;/strong&gt;we're not just changing how people access financial products — we're creating a new credit system that backs the working, whatever they're working toward.&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;h2&gt;&lt;strong&gt;About Blipay&lt;/strong&gt;&lt;/h2&gt;&lt;p&gt;Blipay is Tilt's Brazilian business unit. In Brazil, credit is still decided by a score that summarizes someone's past and ignores their present. We do it differently — using Open Finance and real-time financial signals, we look at people's actual financial lives and say yes to people the traditional market write"
-    },
-    "pitch": "Hi Tilt team,\n\nBlipay’s mission to redefine credit using real-time financial signals resonates with my backend expertise. I specialize in building scalable, high-performance APIs using Node.js, Redis, and MongoDB—critical for handling the volume and speed required for Open Finance integrations.\n\nAt RMC ERP, I engineered complex dispatch workflows and sensor data pipelines using Laravel and Vue 3, ensuring robust data integrity in an enterprise environment. Additionally, my work on Yeshu Tours & Travels involved implementing Redis caching and WhatsApp integrations, directly improving system responsiveness and user engagement.\n\nI am ready to contribute immediately to Blipay’s backend infrastructure, ensuring your ML models have the reliable data backbone they need.\n\nCheck my work here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-10T09:55:51.952Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6909360264",
-      "type": "bounty",
-      "title": "[gb_mt_sarif_export] Add SARIF 2.1.0 output format (--sarif) to gitbills preflight (Node + Python parity) (5 Credits) (fitzss/gitbills)",
-      "companyOrClient": "GitHub: fitzss/gitbills",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/fitzss/gitbills/issues/6",
-      "description": "### Drop 4 Micro-Task · `5 Credits` (`valun-testnet-1` · Auto-Verifiable · Node + Python Parity)\n\n> **Network honesty:** Testnet credits on `valun-testnet-1` have no monetary value. Every merged PR also earns a live verified **GitBills Contributor Credibility Passport** (`https://gitbills.com/<your-github-login>`) and embeddable README shield (`https://gitbills.com/badge/contributor/<your-github-login>.svg`).\n\n## Why\nSecurity teams and GitHub Code Scanning ingest **SARIF 2.1.0** (`github/codeql-action/upload-sarif@v3`). Adding `--sarif` to `gitbills preflight` lets any repository upload GitBills' 14 deterministic security rules + slop/control-char (`^G`) findings straight into the GitHub Security tab with zero dependencies.\n\n## Acceptance Criteria\n1. Add `--sarif` flag to `gitbills preflight` in **both** Node (`src/cli.js`, `src/format.js` or `src/sarif.js`) and Python (`python/gitbills/cli.py`, `python/gitbills/sarif.py`), zero external dependencies.\n2. Output valid SARIF 2.1.0 JSON ("
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in Node.js and TypeScript. I can deliver the `--sarif` flag implementation for `gitbills preflight` with full Node and Python parity immediately. My background in building high-performance, zero-dependency systems—like the Redis-cached booking engine for Yeshu Tours & Travels—ensures I can generate valid SARIF 2.1.0 JSON efficiently without bloating your codebase. I understand the strict acceptance criteria for deterministic security rule output and am ready to submit a clean, verified PR today. Let’s get this merged and secure your Contributor Credibility Passport. Check my work here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-10T09:55:50.427Z",
     "deliveredToTelegram": true
   }
 ]
