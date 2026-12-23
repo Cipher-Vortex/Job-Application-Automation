@@ -1,6 +1,20 @@
 [
   {
     "opportunity": {
+      "id": "wwr_tailscale-software-engineer-backend",
+      "type": "remote_job",
+      "title": "Software Engineer, Backend",
+      "companyOrClient": "Tailscale",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/tailscale-software-engineer-backend?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7310/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote (United States)\n&lt;/p&gt;\n\n&lt;div&gt;&lt;p&gt;Thank you for considering Tailscale. If this job description resonates with you, please apply.&amp;nbsp;&lt;em&gt;Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. &lt;/em&gt;&lt;em&gt;We encourage you to help us break that statistic!&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;About Tailscale&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Tailscale is making safe connection effortless by delivering software that makes it easy to securely interconnect people and their devices, no matter where they are. From hobbyists to multinational corporations, teams of every size use Tailscale each day to protect their n"
+    },
+    "pitch": "Hi Tailscale Hiring Team,\n\nI am a Full Stack Engineer in Bengaluru specializing in high-performance backend systems and secure API architectures. Your mission to simplify secure device interconnection aligns perfectly with my experience building robust, scalable infrastructure. In my recent work on RMC ERP, I engineered complex dispatch workflows and real-time sensor feeds using Laravel and Redis, ensuring low-latency data handling for enterprise-grade reliability. I bring deep proficiency in Node.js, TypeScript, and REST API design, ready to contribute to Tailscale’s secure networking stack immediately. I am confident my background in building resilient, high-throughput systems will deliver immediate value to your engineering team. Please review my full portfolio and code samples here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-23T11:58:24.958Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "rok_1139391",
       "type": "remote_job",
       "title": "Staff Software Engineer - Procurement Integrations",
@@ -1465,20 +1479,6 @@
     },
     "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in Node.js and TypeScript. I can deliver the `--sarif` flag implementation for `gitbills preflight` with full Node and Python parity immediately. My background in building high-performance, zero-dependency systems—like the Redis-cached booking engine for Yeshu Tours & Travels—ensures I can generate valid SARIF 2.1.0 JSON efficiently without bloating your codebase. I understand the strict acceptance criteria for deterministic security rule output and am ready to submit a clean, verified PR today. Let’s get this merged and secure your Contributor Credibility Passport. Check my work here: https://cipher-vortex.vercel.app",
     "createdAt": "2026-12-10T09:55:50.427Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6909360550",
-      "type": "bounty",
-      "title": "[gb_mt_go_prove_runner] Add Go (*_test.go) fail-before / pass-after proof vectors & parity tests in gitbills prove (5 Credits) (fitzss/gitbills)",
-      "companyOrClient": "GitHub: fitzss/gitbills",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/fitzss/gitbills/issues/7",
-      "description": "### Drop 4 Micro-Task · `5 Credits` (`valun-testnet-1` · Auto-Verifiable · Node + Python Parity)\n\n> **Network honesty:** Testnet credits on `valun-testnet-1` have no monetary value. Every merged PR also earns a live verified **GitBills Contributor Credibility Passport** (`https://gitbills.com/<your-github-login>`) and embeddable README shield (`https://gitbills.com/badge/contributor/<your-github-login>.svg`).\n\n## Why\n`gitbills prove` verifies that a PR's changed tests **fail on the merge base and pass on HEAD** in a clean temporary worktree (and optionally Linux/WSL `bwrap --unshare-net`). Today Python (`pytest`/`unittest`), JS/TS (`node --test`), and Rust (`cargo test`) are well-exercised — adding explicit Go (`*_test.go`) test-file recognition and end-to-end `proven` / `tautological_test` / `fix_failed` regression coverage unlocks Go repos cleanly.\n\n## Acceptance Criteria\n1. Ensure Go test file classification (`*_test.go`) works identically in Node (`src/prove.js`) and Python (`pytho"
-    },
-    "pitch": "Hi fitzss, I can deliver the Go test parity vectors for `gitbills prove` immediately. As a Node.js and TypeScript engineer, I’ve built high-performance systems like Zupper Commerce, where I optimized test suites and reduced page load times by 25% using memoization and code splitting. I understand the strict requirement for fail-before/pass-after proof vectors and can ensure `*_test.go` classification works identically across your Node and Python environments. I’m ready to write the end-to-end regression coverage and submit a clean PR today. You can verify my engineering standards and recent work at https://cipher-vortex.vercel.app. Let’s get this merged.",
-    "createdAt": "2026-12-10T09:55:49.201Z",
     "deliveredToTelegram": true
   }
 ]
