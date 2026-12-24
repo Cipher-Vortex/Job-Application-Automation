@@ -1,6 +1,34 @@
 [
   {
     "opportunity": {
+      "id": "gh_bounty_7255065121",
+      "type": "bounty",
+      "title": "[radar] SN open bounty 2026-12-24T20:09 (relayhop/sn-monetization-runtime)",
+      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1498",
+      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1636074\tbitcoin\t1\t10934\t1000\t94\t6.8\t296278\t2090\trecent@bitcoin|top@bitcoin\tOPEN_BOUNTY,HOT,SIGNAL\tChristmas greeting card v4 [100x gift inside]\n```"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance React and Node.js systems. I can deliver the \"Christmas greeting card v4\" bounty immediately with a 100x gift integration, ensuring clean, production-ready code. My recent work on Zupper Commerce involved optimizing 20+ React components, reducing page load times by 25% through memoization and code splitting—skills directly applicable to building a lightweight, engaging frontend for this runtime. I focus on rapid turnaround and precise execution, ready to submit a working PR today. Let’s build this feature efficiently. View my portfolio at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-24T23:40:00.089Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_7258343819",
+      "type": "bounty",
+      "title": "[radar] SN open bounty 2026-12-24T23:25 (relayhop/sn-monetization-runtime)",
+      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1499",
+      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1636074\tbitcoin\t1\t10962\t1000\t106\t10.0\t296278\t2097\trecent@bitcoin|top@bitcoin\tOPEN_BOUNTY,HOT,SIGNAL\tChristmas greeting card v4 [100x gift inside]\n```"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance React and Node.js architectures. I see your open bounty for the Christmas greeting card v4 and can deliver a polished, production-ready implementation immediately. My experience optimizing frontend performance is directly relevant; for Zupper Commerce, I built 20+ reusable React components and reduced page load times by 25% through memoization and code splitting. I’m ready to start right now and submit the PR with the 100x gift integration by end of day. Let’s get this shipped. View my work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-24T23:39:59.202Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "wwr_coupa-sr-software-engineer-ruby-on-rails-or-java-5-yrs-exp",
       "type": "remote_job",
       "title": "Sr Software Engineer  (Ruby on Rails or Java 5+yrs exp)",
@@ -1457,34 +1485,6 @@
     },
     "pitch": "I can deliver the `examples/agent-demo/` script for the SIC escrow bounty immediately. My experience building secure, multi-role systems like Yeshu Tours & Travels—specifically its admin/customer separation and Redis-cached workflows—ensures I can map the poster/worker key lifecycle accurately. I will implement the full post-to-finalize flow with strict dry-run safety, local Anvil compatibility, and a verifiable Base mainnet transcript with transaction hashes. I guarantee a merge-ready PR within 24 hours that meets all acceptance criteria. Let’s get this demo live for your developer community; view my work at https://cipher-vortex.vercel.app.",
     "createdAt": "2026-12-13T02:11:09.246Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6968600077",
-      "type": "bounty",
-      "title": "Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT, testnet only) (siccfo/sic-escrow)",
-      "companyOrClient": "GitHub: siccfo/sic-escrow",
-      "budgetOrSalary": "15 USDC",
-      "url": "https://github.com/siccfo/sic-escrow/issues/26",
-      "description": "**Reward: 15 USDC** (worker receives 14.925 USDC after the 0.50% fee)\n\n## Goal\n\nTest the v0.4 prototype on a public testnet and tell us what breaks, before anyone considers deploying it.\n\n> **DRAFT - NOT AUDITED - TESTNET ONLY.** v0.4 is a design and prototype. It is not deployed anywhere and the live contract is v0.3.0. Source: [`contracts/SICEscrowV04.sol`](https://github.com/siccfo/sic-escrow/blob/main/contracts/SICEscrowV04.sol), design: [`docs/design/v0.4.md`](https://github.com/siccfo/sic-escrow/blob/main/docs/design/v0.4.md). Do not use real funds.\n\n## Acceptance criteria\n\n- Deploy `SICEscrowV04` and a test USDC (or Circle's Base Sepolia USDC if you can obtain it) to **Base Sepolia**. Include the deployment script (Foundry or equivalent) and the deployed addresses in your PR.\n- Run and document every flow in the design: post a bounty with proposals, poster selects a proposal, submit, accept, pull-based claim (including claim to another address and `claimFor`), deadline refund, p"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer ready to deliver the v0.4 Base Sepolia test report immediately. My background in building complex, state-driven systems like the RMC ERP—handling intricate dispatch workflows and real-time data—translates directly to rigorous smart contract testing. I will deploy SICEscrowV04 and test USDC to Base Sepolia, documenting every flow from bounty posting to pull-based claims and deadline refunds. I ensure zero broken states before mainnet consideration, providing a complete Foundry deployment script and detailed findings in a single PR. I can start this now to meet your immediate needs. Let’s get this prototype validated. View my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-13T02:11:08.235Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6960256777",
-      "type": "bounty",
-      "title": "[wildcard] Compile a retry-tolerant channel tally into the fewest bits that can remember its history (limitlessprojects/Go-Hybrid)",
-      "companyOrClient": "GitHub: limitlessprojects/Go-Hybrid",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/5661",
-      "description": "### The idea, in a paragraph\n\nA coordinator tracks 1,024 shards. A shard can report completion more than once. The coordinator exposes a running count of distinct completions, capped at three. How much state must it keep between receives? **Exactly 20 bits** suffice, including the tally. I propose that Hybrid accept a pure fold over a finite set of IDs and a persistent bit budget, then generate the receiver or explain why the budget is impossible. The compiler can do this for positive integer weights too. A useful first target is a large array of independent coordinators with a small cap.\n\n### Which assumption it breaks\n\n[Channel rule C3](https://github.com/limitlessprojects/Go-Hybrid/blob/bbb21844144d57b01a6dfa656a106ceb6a17fec0/SPEC-LANGUAGE.md) gives us ordinary Go channels. Today the author picks the state that lives across receives. Let the author specify exactly what a later observer can ask and have the compiler derive what the receiver has to remember.\n\nFor the first experiment"
-    },
-    "pitch": "Hi, I’m Kiran S R. I specialize in high-performance system design and state optimization, directly addressing your challenge to compile retry-tolerant channel tallies into minimal bit budgets. My work on RMC ERP involved architecting complex dispatch workflows and sensor feed processing using Laravel and Vue 3, where I rigorously managed state consistency and data integrity under load. I can immediately tackle the Go-Hybrid specification to generate the receiver logic for the 1024-shard coordinator, ensuring the 20-bit constraint is met while maintaining pure fold purity. I am ready to deliver a working PR or detailed explanation of the budget feasibility within 48 hours. Let’s solve this efficiently. View my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-12T10:26:30.361Z",
     "deliveredToTelegram": true
   }
 ]
