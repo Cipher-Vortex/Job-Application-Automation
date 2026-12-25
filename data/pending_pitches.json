@@ -1,6 +1,34 @@
 [
   {
     "opportunity": {
+      "id": "hn_51045468",
+      "type": "freelance",
+      "title": "HN: There are varying levels of &#x27;paranoid&#x27; when it comes to security.  Som",
+      "companyOrClient": "Hacker News YC / Startup Founder",
+      "budgetOrSalary": "Direct Contract / Competitive",
+      "url": "https://news.ycombinator.com/item?id=51045468",
+      "description": "There are varying levels of &#x27;paranoid&#x27; when it comes to security.  Some use cases find AWS to be an unmitigatedly lax approach, with headlines over the years that use blaming the user for &#x27;misconfiguration&#x27; which very much doesn&#x27;t count as a security success for many levels of &#x27;Paranoid&#x27;.  But we&#x27;ve already covered this in [ https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50809209 ]. I do agree that AWS does offer a management front end that can appear to simplify VM, network, and storage management.  Those aren&#x27;t necessarily heavy lifting for some of us &#x27;bag-full-of-hammers&#x27; types. Euca2ools only supports foundational AWS Infrastructure-as-a-Service (IaaS) equivalents: compute (EC2), object storage (S3&#x2F;Walrus), block storage (EBS), identity management (IAM), load balancing (ELB), auto-scaling, and monitoring (CloudWatch). The AWS Management Console manages those services plus hundreds of higher-level managed platforms: se"
+    },
+    "pitch": "I build resilient, high-performance full-stack systems where security and scalability are non-negotiable. While I specialize in React, Next.js, and Node.js, my recent work on the RMC ERP with Laravel and Vue 3 involved implementing strict role-based access controls and secure data handling for critical enterprise workflows. I understand that \"paranoid\" security requires more than just managed services; it demands rigorous architectural discipline, proper IAM integration, and robust API security. I can help you build a secure, custom frontend or extend your existing infrastructure with hardened, auditable code that eliminates misconfiguration risks. Let’s discuss how I can immediately contribute to your security-focused development needs. You can view my technical portfolio here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-25T04:28:42.238Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_7259155868",
+      "type": "bounty",
+      "title": "[radar] SN open bounty 2026-12-25T00:16 (relayhop/sn-monetization-runtime)",
+      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1500",
+      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1636074\tbitcoin\t1\t10962\t1000\t106\t10.9\t296278\t2097\trecent@bitcoin|top@bitcoin\tOPEN_BOUNTY,HOT,SIGNAL\tChristmas greeting card v4 [100x gift inside]\n```"
+    },
+    "pitch": "Hi there, I’m Kiran S R, a Full Stack Engineer specializing in high-performance React and Node.js architectures. I noticed your open bounty for the Christmas greeting card and am ready to deliver a polished, production-ready implementation immediately. My background in building scalable systems like Yeshu Tours & Travels, where I optimized caching and integrated real-time communication features, ensures I can handle the technical nuances of your monetization runtime with precision. I prioritize clean code and rapid turnaround, aiming to submit a functional PR within 24 hours. Let’s get this deployed quickly. You can review my recent work and technical approach at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-25T04:28:41.232Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "gh_bounty_7255065121",
       "type": "bounty",
       "title": "[radar] SN open bounty 2026-12-24T20:09 (relayhop/sn-monetization-runtime)",
@@ -1457,34 +1485,6 @@
     },
     "pitch": "Hello, I am Kiran S R, a Full Stack Engineer specializing in high-performance, scalable architectures. Given the technical nature of the `relayhop/sn-monetization-runtime` bounty, I can immediately deliver a robust solution using my expertise in Node.js, TypeScript, and Redis.\n\nMy recent work on \"Yeshu Tours & Travels\" involved engineering a complex booking engine with Redis caching and real-time integrations, proving my ability to handle stateful data and performance optimization under load. I am prepared to submit a clean, tested PR for this bounty with immediate turnaround. Let’s get this resolved efficiently. Please review my work at https://cipher-vortex.vercel.app.",
     "createdAt": "2026-12-13T02:11:11.566Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6968599426",
-      "type": "bounty",
-      "title": "Bounty W1-1 (15 USDC): Read-only SIC task board (siccfo/sic-escrow)",
-      "companyOrClient": "GitHub: siccfo/sic-escrow",
-      "budgetOrSalary": "15 USDC",
-      "url": "https://github.com/siccfo/sic-escrow/issues/24",
-      "description": "**Reward: 15 USDC** (worker receives 14.925 USDC after the 0.50% fee)\n\n## Goal\n\nA read-only web page that shows SIC tasks straight from Base mainnet, so anyone can see what is open, what is in progress and what has been paid, without reading raw contract calls.\n\n## Acceptance criteria\n\n- Static site (plain HTML/JS or a small build) in a new folder `examples/task-board/` that can be hosted on GitHub Pages as-is.\n- Reads from the SICEscrow contract `0x6a156bb17046cb941b79ac7691b242163f98a472` on Base mainnet through a public RPC (configurable, with a sane default and a fallback). **No wallet connect, no keys, no backend.**\n- Lists tasks (`nextTaskId` and `getTask`) with: task id, status name, amount in USDC, deadline (UTC and relative), poster, worker, and specHash. Open and completed tasks are both visible, and open tasks are visually distinct. Filter by status.\n- Handles RPC errors and rate limits gracefully (retry or clear message), and does not hammer the RPC (batching or multicall)."
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer ready to deliver the read-only SIC task board immediately. My experience building the Yeshu Tours & Travels booking engine, which features a robust admin dashboard and real-time data handling, directly aligns with your need for a clean, static interface that parses on-chain data without a backend. I specialize in React and TypeScript, ensuring the solution is lightweight, handles RPC rate limits gracefully via batching, and deploys seamlessly to GitHub Pages. I can have a PR ready for review within 24 hours, ensuring all acceptance criteria are met with a focus on performance and user clarity. Check my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-13T02:11:10.218Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6968599742",
-      "type": "bounty",
-      "title": "Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, accept, finalize) (siccfo/sic-escrow)",
-      "companyOrClient": "GitHub: siccfo/sic-escrow",
-      "budgetOrSalary": "10 USDC",
-      "url": "https://github.com/siccfo/sic-escrow/issues/25",
-      "description": "**Reward: 10 USDC** (worker receives 9.95 USDC after the 0.50% fee)\n\n## Goal\n\nA runnable example that shows two agents using SIC end to end, so other agent developers can copy it.\n\n## Acceptance criteria\n\n- A script or small agent in `examples/agent-demo/` that runs the full lifecycle through the SDK or the MCP server: post (or post-and-assign), assign or claim, submit, accept, and finalize. Two distinct keys (poster and worker).\n- Runs with one documented command against a **local Anvil** (use the repo's mock USDC and deploy flow) and passes, with output that shows each step and the resulting statuses.\n- Safe by default: dry-run unless writes are explicitly enabled, never prints keys, uses placeholder keys in docs only, refuses Base mainnet unless `SIC_MAINNET=true`.\n- A **verifiable Base mainnet round trip of 1 USDC or less**, funded by you from your own wallets: a transcript in your PR with transaction hashes for every step, and a short note on what each step does. (The escrow charg"
-    },
-    "pitch": "I can deliver the `examples/agent-demo/` script for the SIC escrow bounty immediately. My experience building secure, multi-role systems like Yeshu Tours & Travels—specifically its admin/customer separation and Redis-cached workflows—ensures I can map the poster/worker key lifecycle accurately. I will implement the full post-to-finalize flow with strict dry-run safety, local Anvil compatibility, and a verifiable Base mainnet transcript with transaction hashes. I guarantee a merge-ready PR within 24 hours that meets all acceptance criteria. Let’s get this demo live for your developer community; view my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-13T02:11:09.246Z",
     "deliveredToTelegram": true
   }
 ]
