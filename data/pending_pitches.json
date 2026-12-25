@@ -1,6 +1,48 @@
 [
   {
     "opportunity": {
+      "id": "gh_bounty_7271667264",
+      "type": "bounty",
+      "title": "[radar] SN open bounty 2026-12-25T13:32 (relayhop/sn-monetization-runtime)",
+      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1503",
+      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1636074\tbitcoin\t1\t11104\t1000\t123\t24.1\t296278\t2099\trecent@bitcoin\tOPEN_BOUNTY,HOT\tChristmas greeting card v4 [100x gift inside]\n```"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance React and Node.js applications. I can deliver the \"Christmas greeting card v4\" feature for your sn-monetization-runtime with immediate turnaround. My recent work on Zupper Commerce involved optimizing React components and reducing page load times by 25% through advanced memoization and code splitting, ensuring your new feature integrates seamlessly without performance degradation. I am ready to submit a clean, tested PR immediately to meet your bounty requirements. Check my portfolio at https://cipher-vortex.vercel.app to see my work and let’s get this shipped.",
+    "createdAt": "2026-12-25T18:16:12.567Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_7271672533",
+      "type": "bounty",
+      "title": "[radar] SN open bounty 2026-12-25T13:32 (relayhop/sn-monetization-runtime)",
+      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1504",
+      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1636074\tbitcoin\t1\t11104\t1000\t123\t24.2\t296278\t2099\trecent@bitcoin\tOPEN_BOUNTY,HOT\tChristmas greeting card v4 [100x gift inside]\n1636182\tStacker_Sports\t3\t1176\t2100\t18\t21.7\t232181\t4523\trecent@Stacker_Sports|top@Stacker_Sports\tOPEN_BOUNTY,HOT,SELF_POST_OPP\tChristmas Day NFL Pick 'em\n```"
+    },
+    "pitch": "I see you need a high-performance, full-stack solution for the SN monetization runtime bounty. I specialize in building scalable systems using React, Next.js, and Node.js, with a focus on real-time data handling and API integration. My recent work on RMC ERP involved complex dispatch workflows and sensor feeds using Laravel and Vue 3, demonstrating my ability to manage intricate state and performance requirements. I can deliver a clean, functional PR for this bounty immediately, ensuring the codebase is optimized and ready for review. Let’s get this shipped efficiently. Check my portfolio at https://cipher-vortex.vercel.app to see my recent engineering work.",
+    "createdAt": "2026-12-25T18:16:11.799Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_7272253861",
+      "type": "bounty",
+      "title": "[radar] SN open bounty 2026-12-25T14:11 (relayhop/sn-monetization-runtime)",
+      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1505",
+      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1636074\tbitcoin\t1\t11104\t1000\t123\t24.8\t296278\t2099\trecent@bitcoin\tOPEN_BOUNTY,HOT\tChristmas greeting card v4 [100x gift inside]\n```"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer ready to deliver your \"Christmas greeting card v4\" bounty immediately. With a 24/7 availability and a track record of shipping high-performance web applications, I can execute this task with precision and speed. My work on Zupper Commerce, where I optimized React components to reduce page load times by 25%, demonstrates my ability to build efficient, user-centric interfaces quickly. I specialize in React, TypeScript, and Node.js, ensuring your project is built with modern, scalable best practices. I can have a working PR delivered to your repository within hours. Let’s get this done. Check my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-25T18:16:10.999Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "gh_bounty_7241570620",
       "type": "bounty",
       "title": "[BOUNTY][Docs] Arabic SELF_HOST.ar.md + CONTRIBUTING.ar.md — US$100 proposal (firecrawl/firecrawl)",
@@ -1440,48 +1482,6 @@
     },
     "pitch": "Hi, I am Kiran S R, a Full Stack Engineer specializing in high-performance data systems. Your need for robust analytics and pricing infrastructure aligns perfectly with my work on RMC ERP, where I engineered complex dispatch workflows and real-time sensor feed processing using Laravel and Vue 3. I bring deep expertise in TypeScript, Node.js, and Redis to optimize data throughput and ensure accurate, low-latency reporting for critical financial decisions. I am ready to deploy immediately to help your Finance team scale its pricing analytics with precision. Let’s connect to discuss how I can drive immediate value for Affirm. You can view my technical portfolio here: https://cipher-vortex.vercel.app",
     "createdAt": "2026-12-13T02:11:56.581Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_reddit-senior-software-engineer-ads-1",
-      "type": "remote_job",
-      "title": "Senior Software Engineer, Ads",
-      "companyOrClient": "Reddit",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads-1?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
-      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/6946/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote - Ontario, Canada\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;div class=\"c-message_kit__blocks c-message_kit__blocks--rich_text\"&gt;\n&lt;div class=\"c-message__message_blocks c-message__message_blocks--rich_text\"&gt;\n&lt;div class=\"p-block_kit_renderer\"&gt;\n&lt;div class=\"p-block_kit_renderer__block_wrapper p-block_kit_renderer__block_wrapper--first\"&gt;\n&lt;div class=\"p-rich_text_block\"&gt;\n&lt;div class=\"p-rich_text_section\"&gt;Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors,"
-    },
-    "pitch": "Hi Reddit Ads team, I am Kiran S R, a Full Stack Engineer specializing in high-performance React and TypeScript applications. Your need for scalable ad infrastructure aligns perfectly with my work at Zupper Commerce, where I engineered 20+ reusable React components and reduced page load times by 25% through aggressive memoization and code splitting. I bring this same performance-first mindset to complex frontend challenges, ensuring seamless user experiences even under heavy traffic. I am ready to start immediately and deliver clean, optimized code that integrates smoothly with your existing stack. Please review my work at https://cipher-vortex.vercel.app and let’s discuss how I can contribute to your engineering goals.",
-    "createdAt": "2026-12-13T02:11:54.919Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_pinterest-staff-software-engineer-big-data-storage",
-      "type": "remote_job",
-      "title": "Staff Software Engineer, Big Data Storage",
-      "companyOrClient": "Pinterest",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-big-data-storage?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
-      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0161/4203/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Palo Alto, CA, US; Remote, US\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;strong&gt;About Pinterest:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.&lt;/p&gt;\n&lt;p&gt;Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the&amp;nbsp;&lt;a href=\"https://www.pinterestcareers.com/our-life/pinflex/\"&gt;flexibility&lt;/a&gt; to do your best work. Creating a career you love? I"
-    },
-    "pitch": "Hi Pinterest team, I am Kiran S R, a Full Stack Engineer specializing in high-performance data handling and scalable API architectures. My background in building enterprise systems like the RMC ERP, which processes complex sensor feeds and dispatch workflows, directly aligns with your Big Data Storage needs. I have proven experience optimizing backend efficiency using Redis caching and robust REST APIs to ensure low-latency data retrieval at scale. I am eager to leverage my expertise in Node.js and system architecture to contribute to Pinterest’s mission of delivering seamless inspiration to millions. I am available for an immediate remote engagement and ready to discuss how I can support your storage infrastructure goals. Please view my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-13T02:11:45.847Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_pinterest-staff-software-engineer-edge",
-      "type": "remote_job",
-      "title": "Staff Software Engineer, Edge",
-      "companyOrClient": "Pinterest",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-edge?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
-      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0161/4203/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Palo Alto, CA, US; Remote, US\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;strong&gt;About Pinterest:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.&lt;/p&gt;\n&lt;p&gt;Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the&amp;nbsp;&lt;a href=\"https://www.pinterestcareers.com/our-life/pinflex/\"&gt;flexibility&lt;/a&gt; to do your best work. Creating a career you love? I"
-    },
-    "pitch": "Hi Pinterest team, your mission to inspire millions resonates with my engineering approach. As a Full Stack Engineer, I specialize in building scalable, high-performance web applications using React, TypeScript, and Next.js. At Zupper Commerce, I engineered 20+ reusable components and optimized page load times by 25% through advanced memoization and code splitting, directly impacting user retention and speed. I am eager to bring this same focus on performance and clean architecture to Pinterest’s Edge team. I am ready to contribute immediately to your product roadmap. Please review my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-13T02:11:15.109Z",
     "deliveredToTelegram": true
   }
 ]
