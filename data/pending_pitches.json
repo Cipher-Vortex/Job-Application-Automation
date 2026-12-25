@@ -1,6 +1,48 @@
 [
   {
     "opportunity": {
+      "id": "gh_bounty_7241570620",
+      "type": "bounty",
+      "title": "[BOUNTY][Docs] Arabic SELF_HOST.ar.md + CONTRIBUTING.ar.md — US$100 proposal (firecrawl/firecrawl)",
+      "companyOrClient": "GitHub: firecrawl/firecrawl",
+      "budgetOrSalary": "$100",
+      "url": "https://github.com/firecrawl/firecrawl/issues/6630",
+      "description": "## Proposal\n\nHi Firecrawl team — I'd like to propose an Arabic (ar) translation of the self-hosting and contributing guides, as a bounty task:\n\n- `SELF_HOST.ar.md` — Arabic translation of `SELF_HOST.md`\n- `CONTRIBUTING.ar.md` — Arabic translation of `CONTRIBUTING.md`\n\nThis is intentionally separate from the Arabic README proposal in #6601 (which covers `README.ar.md` only) — I searched first and found no existing issue proposing `SELF_HOST.ar.md` or `CONTRIBUTING.ar.md`.\n\n## Scope\n\n- Full translation of both files, preserving all commands, code blocks, environment variable names, URLs, and formatting exactly.\n- Keep technical terms (e.g. Docker, API key, worker, queue) in English where that is standard in Arabic developer documentation, with Arabic explanations around them.\n- Add language links between the English and Arabic versions if you would like that.\n- No changes to the English source files other than optional language links.\n\n## Disclosure: AI-assisted, Arabic-reviewed\n\nTo be t"
+    },
+    "pitch": "Hi Firecrawl team, I’m Kiran S R, a Full Stack Engineer ready to deliver the Arabic translations for `SELF_HOST.md` and `CONTRIBUTING.md` immediately. With a strong background in technical documentation and complex system integration—evidenced by my work on the RMC ERP platform—I ensure precise preservation of code blocks, environment variables, and technical terminology while providing natural, developer-friendly Arabic context. I can submit a clean PR with language links within 24 hours, respecting the distinction from issue #6601. Let’s get this bounty closed out efficiently. You can review my recent engineering work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-25T11:44:04.332Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_7264333454",
+      "type": "bounty",
+      "title": "[radar] SN open bounty 2026-12-25T05:46 (relayhop/sn-monetization-runtime)",
+      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1501",
+      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1636074\tbitcoin\t1\t10973\t1000\t112\t16.4\t296278\t2098\trecent@bitcoin|top@bitcoin\tOPEN_BOUNTY,HOT\tChristmas greeting card v4 [100x gift inside]\n```"
+    },
+    "pitch": "Hi, I’m Kiran S R. I see you’re looking for a developer for the relayhop/sn-monetization-runtime bounty. I specialize in high-performance full-stack development using React, TypeScript, and Node.js, with a proven track record of shipping complex, production-ready systems. For your project, my work on Yeshu Tours & Travels is most relevant, where I engineered a robust booking engine with Redis caching and real-time integration, ensuring low-latency performance and seamless user experiences. I can deliver a clean, functional PR for this bounty immediately, focusing on code quality and strict adherence to your runtime specifications. Let’s get this shipped efficiently. Check my work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-25T11:44:03.550Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_7264911100",
+      "type": "bounty",
+      "title": "[radar] SN open bounty 2026-12-25T06:23 (relayhop/sn-monetization-runtime)",
+      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1502",
+      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1636074\tbitcoin\t1\t11104\t1000\t119\t17.0\t296278\t2098\trecent@bitcoin|top@bitcoin\tOPEN_BOUNTY,HOT\tChristmas greeting card v4 [100x gift inside]\n```"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance React and Node.js architectures. I’ve built scalable systems like Zupper Commerce, where I engineered 20+ reusable components and cut page load times by 25% through memoization and code splitting. I can immediately apply this expertise to your sn-monetization-runtime bounty, delivering a polished, high-converting Christmas greeting card v4 with embedded gift logic. I prioritize rapid turnaround and clean, maintainable code. I’m ready to submit the PR today. Check my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-25T11:44:02.780Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "hn_51045468",
       "type": "freelance",
       "title": "HN: There are varying levels of &#x27;paranoid&#x27; when it comes to security.  Som",
@@ -1440,51 +1482,6 @@
     },
     "pitch": "Hi Pinterest team, your mission to inspire millions resonates with my engineering approach. As a Full Stack Engineer, I specialize in building scalable, high-performance web applications using React, TypeScript, and Next.js. At Zupper Commerce, I engineered 20+ reusable components and optimized page load times by 25% through advanced memoization and code splitting, directly impacting user retention and speed. I am eager to bring this same focus on performance and clean architecture to Pinterest’s Edge team. I am ready to contribute immediately to your product roadmap. Please review my work at https://cipher-vortex.vercel.app.",
     "createdAt": "2026-12-13T02:11:15.109Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_okta-staff-software-engineer-ts-sci",
-      "type": "remote_job",
-      "title": "Staff Software Engineer (TS/SCI)",
-      "companyOrClient": "Okta",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/okta-staff-software-engineer-ts-sci?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-front-end-programming-jobs",
-      "description": "\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Maryland Remote\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;strong&gt;Secure Every Identity, from AI to Human&lt;br&gt;&lt;br&gt;&lt;/strong&gt;Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.&lt;br&gt;&lt;br&gt;This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;Staff Software Engineer (Federal)&lt;/h2&gt;\n&lt;h3&gt;&lt;strong&gt;Secure Every Identity, from AI to Human&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastru"
-    },
-    "pitch": "Hi, I am Kiran S R, a Full Stack Engineer specializing in TypeScript, Node.js, and secure API architecture. Your need for a Staff Engineer to secure identity infrastructure aligns perfectly with my experience building the RMC ERP, an enterprise system handling critical dispatch workflows and sensor feeds using Laravel, Vue 3, and Inertia.js. I thrive in high-stakes environments where speed and precision are non-negotiable, having optimized complex systems to reduce load times by 25% and integrate real-time data streams. I am ready to bring this same rigorous, results-driven approach to Okta’s federal identity challenges, ensuring robust, scalable, and secure solutions. Let’s discuss how I can contribute to your mission immediately. You can view my work here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-13T02:11:14.292Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "rok_1138880",
-      "type": "remote_job",
-      "title": "Senior Software Engineer (Backend, C#/.NET)",
-      "companyOrClient": "Climavision",
-      "budgetOrSalary": "$115000k - $160000k",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-backend-c-net-climavision-1138880",
-      "description": "  Senior Software Engineer (Backend, C#/.NET)       Remote | United States       About Climavision       At Climavision, weâre rebuilding climate technology from the ground up and changing the way we see weather. We merge the power of a proprietary, high-resolution weather radar network with advanced weather prediction modeling and decades of industry expertise to reduce existing coverage gaps and drastically improve forecasting ability. Our revolutionary new approach to climate technology weather solutions is poised to help reduce the economic risks of climate change on companies, governments, and societies alike. We are backed by The Rise Fund, the worldâs largest global impact platform committed to achieving measurable, positive social and environmental outcomes alongside competitive financial returns. Climavision is headquartered in Louisville, KY, with research and development operations in Raleigh, NC.       The Work       We are hiring a Senior Software Engineer to own the b",
-      "tags": [
-        "programming"
-      ]
-    },
-    "pitch": "Hi Climavision team,\n\nI am a Full Stack Engineer specializing in high-performance backend systems and real-time data processing. While my core expertise lies in Node.js and TypeScript, I have extensive experience architecting complex, scalable APIs and managing stateful workflows similar to your weather radar network requirements.\n\nFor instance, I built the RMC ERP, an enterprise system handling live sensor feeds and dispatch workflows using Laravel and Vue 3. This project required rigorous attention to data integrity and low-latency processing, directly aligning with the precision needed for high-resolution weather modeling. I am confident I can leverage this background to contribute immediately to your backend infrastructure.\n\nI would love to discuss how I can support your engineering goals. Please review my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-13T02:11:12.969Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6971675173",
-      "type": "bounty",
-      "title": "[radar] SN open bounty 2026-12-12T21:58 (relayhop/sn-monetization-runtime)",
-      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1469",
-      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1629405\tStacker_Sports\t3\t903\t2100\t15\t30.4\t1448206\t3131\trecent@Stacker_Sports\tOPEN_BOUNTY,SELF_POST_OPP\t🏈 Sunday Leaders Bounty • 2,100 sats\n```"
-    },
-    "pitch": "Hello, I am Kiran S R, a Full Stack Engineer specializing in high-performance, scalable architectures. Given the technical nature of the `relayhop/sn-monetization-runtime` bounty, I can immediately deliver a robust solution using my expertise in Node.js, TypeScript, and Redis.\n\nMy recent work on \"Yeshu Tours & Travels\" involved engineering a complex booking engine with Redis caching and real-time integrations, proving my ability to handle stateful data and performance optimization under load. I am prepared to submit a clean, tested PR for this bounty with immediate turnaround. Let’s get this resolved efficiently. Please review my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-13T02:11:11.566Z",
     "deliveredToTelegram": true
   }
 ]
