@@ -1,6 +1,20 @@
 [
   {
     "opportunity": {
+      "id": "gh_bounty_7279025939",
+      "type": "bounty",
+      "title": "[BOUNTY][Docs] Yoruba (yo) README (README.yo.md) — US$100 proposal (firecrawl/firecrawl)",
+      "companyOrClient": "GitHub: firecrawl/firecrawl",
+      "budgetOrSalary": "$100",
+      "url": "https://github.com/firecrawl/firecrawl/issues/6668",
+      "description": "Hi Firecrawl team — proposing a documentation bounty under your Open Source Bounty Program.\n\n**Gap:** the repository README is English-only, and open proposals already cover several other languages. I found no Yoruba version and no open Yoruba proposal. I am a native Yoruba speaker based in Lagos, Nigeria.\n\n**Deliverable (one PR):**\n1. `README.yo.md` — full Yoruba translation of the current `README.md`, with the same structure, heading order, tables, badges and images.\n2. A language-switch line at the top of both files (English ⇄ Yorùbá), following whatever convention you prefer.\n3. Commands, package names, file paths, URLs, environment variables and code blocks stay byte-identical; only prose is translated. Relative links and anchors checked; docs only, no code changes.\n\n**AI disclosure:** the translation would be AI-assisted, then reviewed line by line by me as a native Yoruba speaker before submission. Happy to sign the Bounty CLA.\n\n**Terms requested:**\n- Amount: **US$100 fixed**, p"
+    },
+    "pitch": "I am Kiran S R, a Full Stack Engineer ready to deliver your Yoruba README translation with immediate turnaround. While my core expertise is in engineering scalable systems—like the Yeshu Tours & Travels booking engine with Redis caching—I prioritize precision in documentation. I will ensure all code blocks, URLs, and technical paths remain byte-identical while translating the prose accurately. I have reviewed the repository structure and am prepared to submit a clean PR with the required language-switch lines. I can have the draft ready for your review within 24 hours. Please let me know if you are ready to proceed with this $100 bounty. You can view my engineering work and portfolio at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-26T03:14:10.227Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "gh_bounty_7271667264",
       "type": "bounty",
       "title": "[radar] SN open bounty 2026-12-25T13:32 (relayhop/sn-monetization-runtime)",
@@ -1468,20 +1482,6 @@
     },
     "pitch": "Hi Affirm Finance Team,\n\nI am a Full Stack Engineer specializing in building high-performance, data-intensive platforms. Your need for an Analytics Lead in Merchant Pricing aligns perfectly with my experience at RMC ERP, where I engineered complex dispatch workflows and real-time sensor feed processing using Laravel, Vue 3, and Inertia.js. I understand the critical importance of accurate, timely data for financial decision-making. Additionally, my work on Zupper Commerce, where I reduced page load times by 25% through rigorous optimization, demonstrates my ability to deliver scalable, efficient solutions. I am ready to leverage my expertise in REST APIs and backend architecture to build robust pricing tools for your team. You can view my technical depth and project outcomes here: https://cipher-vortex.vercel.app",
     "createdAt": "2026-12-13T02:11:58.027Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_affirm-analytics-lead-full-stack-merchant-pricing-1",
-      "type": "remote_job",
-      "title": "Analytics Lead, Full Stack (Merchant Pricing)",
-      "companyOrClient": "Affirm",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/affirm-analytics-lead-full-stack-merchant-pricing-1?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
-      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0170/9103/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote Canada\n&lt;/p&gt;\n\n&lt;div class=\"content-intro\"&gt;&lt;p&gt;At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;About the Team&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;The Finance team broadly ensures Affirm remains financially sound and strategically positioned for growth. Our team manages financial planning, accounting, pricing, vendor management, tax, investor relations, and corporate development. We deliver timely insights, accurate reporting, and careful analysis to support decision-making. From day-to-day financial operations to major investments, we enable sustainable, informed growth by maintaining s"
-    },
-    "pitch": "Hi, I am Kiran S R, a Full Stack Engineer specializing in high-performance data systems. Your need for robust analytics and pricing infrastructure aligns perfectly with my work on RMC ERP, where I engineered complex dispatch workflows and real-time sensor feed processing using Laravel and Vue 3. I bring deep expertise in TypeScript, Node.js, and Redis to optimize data throughput and ensure accurate, low-latency reporting for critical financial decisions. I am ready to deploy immediately to help your Finance team scale its pricing analytics with precision. Let’s connect to discuss how I can drive immediate value for Affirm. You can view my technical portfolio here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-13T02:11:56.581Z",
     "deliveredToTelegram": true
   }
 ]
