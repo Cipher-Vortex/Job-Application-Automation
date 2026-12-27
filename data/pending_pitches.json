@@ -1,6 +1,45 @@
 [
   {
     "opportunity": {
+      "id": "rok_1139530",
+      "type": "remote_job",
+      "title": "Full Stack Software Engineer",
+      "companyOrClient": "SkyCell AG",
+      "budgetOrSalary": "Competitive Market Rate",
+      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
+      "description": " Software is not just vital but a strategic cornerstone of our operations. We're looking for a Full-Stack Software Engineer (Java/TypeScript) to build the software our customers rely on - from pharma cold-chain visibility that helps temperature-sensitive medicines move safely around the world, to ULD tracking for airlines. You'll own features from refinement to production, across backend and frontend, in a regulated environment where quality and reliability matter.    ð  Location:  We are open to candidates based anywhere within Poland, Spain and Romania, with  remote full working available within these countries .     Founded in Switzerland in 2012, SkyCell is transforming global pharmaceutical supply chains through a combination of advanced temperature-controlled containers, IoT connectivity, and digital solutions.  Our integrated product ecosystem helps leading pharmaceutical companies reduce risk, improve operational efficiency, and ensure the safe delivery of life-saving medici",
+      "tags": [
+        "full stack",
+        "dev",
+        "design",
+        "react",
+        "front end",
+        "infosec",
+        "docker",
+        "technical",
+        "customer support",
+        "testing",
+        "marketing",
+        "quality assurance",
+        "finance",
+        "java",
+        "postgres",
+        "typescript",
+        "api",
+        "ops",
+        "sys admin",
+        "medical",
+        "engineer",
+        "backend",
+        "digital nomad"
+      ]
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in TypeScript, React, and Node.js. Your need for high-reliability, regulated software aligns perfectly with my experience building the RMC ERP, an enterprise system managing complex sensor feeds and dispatch workflows using Vue 3 and Laravel. I understand the critical importance of data integrity in cold-chain visibility and ULD tracking. I am ready to own features from refinement to production, ensuring the quality and reliability your pharmaceutical clients depend on. I can start immediately and deliver robust, scalable solutions. Please review my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-27T00:19:19.069Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "wwr_business-web-solutions-full-stack-development-intern-trainee-remote",
       "type": "remote_job",
       "title": "Full Stack Development Intern / Trainee - Remote",
@@ -1465,20 +1504,6 @@
     },
     "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance backend systems. Your need for a robust Unified Search API aligns perfectly with my work on RMC ERP, where I engineered complex dispatch workflows and real-time sensor feeds using Laravel and Vue 3, ensuring seamless data integrity at scale. I bring deep expertise in Node.js, Redis caching, and REST API architecture, ready to immediately optimize GitLab’s query performance and scalability. I am eager to apply these proven patterns to your DevSecOps platform, leveraging AI-driven workflows to accelerate delivery. I am available for immediate remote collaboration and would welcome a brief chat to discuss how I can contribute to your team’s success. Please review my work at https://cipher-vortex.vercel.app.",
     "createdAt": "2026-12-14T06:37:45.671Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6983961540",
-      "type": "bounty",
-      "title": "[radar] SN open bounty 2026-12-13T17:25 (relayhop/sn-monetization-runtime)",
-      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1470",
-      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1630193\tStacker_Stocks\t2\t1161\t10000\t11\t5.6\t9274\t30620\ttop@Stacker_Stocks\tOPEN_BOUNTY,HOT,SIGNAL,SELF_POST_OPP\tStacker Stocks Weekly Close Contest 🟩 or 🟥 - Week #23 Win up to 30k Sats! ⚡️\n```"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance React, Next.js, and TypeScript applications. I noticed your open bounty for the sn-monetization-runtime and I’m ready to deliver a clean, production-ready PR immediately. My recent work on Zupper Commerce, where I optimized page load times by 25% using memoization and code splitting, aligns perfectly with the performance and reliability standards required for this runtime. I focus on shipping robust, self-contained solutions that integrate seamlessly with existing codebases. I can start right now and ensure the code meets all technical specifications without delay. Check out my portfolio at https://cipher-vortex.vercel.app to see my latest work, and let’s get this bounty closed out efficiently.",
-    "createdAt": "2026-12-14T06:37:44.848Z",
     "deliveredToTelegram": true
   }
 ]
