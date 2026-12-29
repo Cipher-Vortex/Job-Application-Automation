@@ -1,6 +1,34 @@
 [
   {
     "opportunity": {
+      "id": "wwr_clickhouse-sr-software-engineer-console-core-api",
+      "type": "remote_job",
+      "title": "Sr. Software Engineer - Console Core API",
+      "companyOrClient": "ClickHouse",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/clickhouse-sr-software-engineer-console-core-api?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7368/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; United States\n&lt;/p&gt;\n\n&lt;h2&gt;&lt;strong&gt;About the team&lt;/strong&gt;&lt;/h2&gt;&lt;p&gt;The API team is responsible for the programmatic interface to ClickHouse Cloud. The team owns the public API and a growing part of the tools built on it, such as the Terraform provider and the command-line interface. Customers, partners and AI agents use them to create, configure and operate their services at scale. Every product team in ClickHouse Cloud exposes its features through this interface, so the team also sets the API standards and builds the tooling that other teams rely on.&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;h2&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h2&gt;&lt;p&gt;We are looking for a Senior Backend Engineer who treats an API as a product. You will design and"
+    },
+    "pitch": "ClickHouse’s API team treats interfaces as products, and I build scalable, high-performance backend systems that handle complex state and enterprise workflows. At RMC ERP, I engineered a robust Laravel and Vue 3 platform managing real-time sensor feeds and dispatch logic, proving my ability to design reliable, high-throughput APIs. My experience with Redis caching and REST architecture directly translates to optimizing ClickHouse Cloud’s public API and Terraform provider. I am ready to immediately contribute to your API standards and tooling, ensuring seamless integration for partners and AI agents. Let’s connect to discuss how I can drive immediate value for your team. View my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-29T03:52:51.174Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_7348106318",
+      "type": "bounty",
+      "title": "[radar] SN open bounty 2026-12-29T02:19 (relayhop/sn-monetization-runtime)",
+      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1513",
+      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1637886\tConstruction_and_Engineering\t2\t56\t5000\t0\t12.5\t9274\t31135\ttop@Construction_and_Engineering\tOPEN_BOUNTY,LOW_COMP\tShow Your Build Weekly #16: Post Your Proof-of-Work 🔨 ⚡️\n```"
+    },
+    "pitch": "Hi, I am Kiran S R, a Full Stack Engineer ready to deliver your \"Show Your Build Weekly\" proof-of-work immediately. As a Construction & Engineering category participant, I bring enterprise-grade precision to software delivery. My recent work on RMC ERP, an industrial system handling real-time sensor feeds and dispatch workflows using Laravel and Vue 3, demonstrates my ability to build robust, data-heavy applications with strict performance standards. I can submit a high-quality, functional module or feature snapshot within 24 hours to meet your bounty criteria. Let’s secure this reward with a rapid, verifiable PR. Check my verified projects at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-29T03:52:50.084Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "wwr_nvidia-senior-system-software-engineer-gpu-power-management",
       "type": "remote_job",
       "title": "Senior System Software Engineer - GPU Power Management",
@@ -1464,34 +1492,6 @@
     },
     "pitch": "Hi ElevenLabs team, I’m Kiran S R, a Full Stack Engineer in Bengaluru specializing in high-performance React and Next.js applications. Your focus on scalable, user-facing AI platforms aligns perfectly with my recent work on Zupper Commerce, where I engineered 20+ reusable React components and optimized page load times by 25% through strategic memoization and code splitting. This experience ensures I can deliver the frontend precision and performance reliability your millions of users expect. I am ready to hit the ground running to enhance your UI/UX stack immediately. Please review my portfolio at https://cipher-vortex.vercel.app and let’s connect.",
     "createdAt": "2026-12-15T23:37:09.619Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_7018495144",
-      "type": "bounty",
-      "title": "[radar] SN open bounty 2026-12-15T04:56 (relayhop/sn-monetization-runtime)",
-      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1477",
-      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1630673\tConstruction_and_Engineering\t2\t872\t5000\t1\t15.6\t9274\t30680\ttop@Construction_and_Engineering\tOPEN_BOUNTY,LOW_COMP\tShow Your Build Weekly #14: Post Your Proof-of-Work 🔨 ⚡️\n```"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer ready to deliver immediate results for your Construction & Engineering bounty. I specialize in building robust, high-performance systems using React, Node.js, and TypeScript. My recent work on RMC ERP demonstrates my ability to handle complex dispatch workflows and real-time sensor feeds, directly aligning with your industry needs. I can start immediately and deliver a functional proof-of-work or PR within 24 hours. Check my portfolio at https://cipher-vortex.vercel.app to review my code quality and let’s get this shipped.",
-    "createdAt": "2026-12-15T23:37:08.802Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "hn_50889573",
-      "type": "freelance",
-      "title": "HN: Revieve | Senior Infrastructure Engineer | REMOTE | Full-time |  https:&#x2F;&#x",
-      "companyOrClient": "Hacker News YC / Startup Founder",
-      "budgetOrSalary": "Direct Contract / Competitive",
-      "url": "https://news.ycombinator.com/item?id=50889573",
-      "description": "Revieve | Senior Infrastructure Engineer | REMOTE | Full-time |  https:&#x2F;&#x2F;www.revieve.com&#x2F;about&#x2F;careers  Revieve builds BeautyCatalyst, the beauty commerce intelligence platform: skin diagnostics, AR try-on, product recommendations and AI advisors, used by 200+ beauty brands and retailers on five continents and served from Europe, North America and Asia. Our AI reaches 100M+ consumers a year. Founded in Helsinki in 2016, small team, real scale. We&#x27;re hiring a senior engineer who writes code and ships to production like everyone else, but owns the infrastructure behind it: - End-user performance on real phones and networks (CDN, API, model calls, front end)\n- A platform where nothing reaches any environment by hand, and nobody does the same job twice\n- Uptime and SLAs across regions\n- Security and privacy (we analyse faces and serve customers under GDPR)\n- Automating SOC 2 Type II controls, evidence and customer security questionnaires\n- Leading incidents start t"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer based in Bengaluru. I see Revieve needs a senior engineer who owns infrastructure while shipping production code. My work on Yeshu Tours & Travels directly mirrors this: I built a high-traffic booking engine with Redis caching and optimized API latency for real-world network conditions. I also reduced page load times by 25% at Zupper Commerce using code splitting, proving my focus on end-user performance and scalability. I am ready to tackle your CDN, API, and model call bottlenecks immediately, ensuring robust uptime and security compliance. Let’s discuss how I can stabilize and scale your infrastructure. You can view my work here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-15T03:09:01.084Z",
     "deliveredToTelegram": true
   }
 ]
