@@ -1,6 +1,37 @@
 [
   {
     "opportunity": {
+      "id": "wwr_nvidia-senior-software-engineer-jax",
+      "type": "remote_job",
+      "title": "Senior Software Engineer, JAX",
+      "companyOrClient": "NVIDIA",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-software-engineer-jax?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0156/3691/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; US, CA, Santa Clara\n&lt;/p&gt;\n\n&lt;p&gt;NVIDIA is hiring senior engineers to develop its AI platform and more specifically its performance optimizations in deep learning frameworks using JAX, a tool that can differentiate between Python control code and NumPy code. Our goal is to deliver a polished, fast, modular and coordinated platform to handle data, training and analysis for a wide range of deep learning solutions using JAX. To achieve this and provide an excellent user experience, you have strong programming skills and excellent system design skills. You should have excellent communication and planning skills for this role. Come join us to build the next generation of tooling that will advance the numerical computing and machine learning research around the world!&lt;/p&"
+    },
+    "pitch": "Hi NVIDIA team,\n\nI’m Kiran S R, a full-stack engineer in Bengaluru with deep expertise in modular architecture and performance optimization. I recently delivered RMC Enterprise, a large-scale production system built with Vue 3 and Inertia.js, managing complex sensor data streams and dispatch operations. I understand the critical need for scalable, coordinated systems and strong system design. I can bring that same rigorous approach to your JAX deep learning platform, ensuring modular, high-performance code that accelerates your AI tooling. I am based in India (IST) and fully equipped to collaborate effectively with your remote team.\n\nLet’s discuss how I can contribute to your next-generation numerical computing platform.\n\nPortfolio: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-29T19:47:25.415Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "rok_1139558",
+      "type": "remote_job",
+      "title": "Cloud Services Software Engineer",
+      "companyOrClient": "NVIDIA",
+      "budgetOrSalary": "Competitive Market Rate",
+      "url": "https://remoteOK.com/remote-jobs/remote-cloud-services-software-engineer-nvidia-1139558",
+      "description": " Joining NVIDIA's DGX Cloud Team means contributing to the infrastructure that powers our innovative AI research. This team focuses on optimizing efficiency and resiliency of ML workloads, as well as developing scalable AI infrastructure tools and services. Our objective is to deliver a stable, scalable environment for AI researchers, providing them with the vital resources and scale to champion innovation.    We are seeking a distributed software engineer to join our team! As a Senior engineer, you'll be instrumental in developing and optimizing AI infrastructure services to bring peak AI performance and high resiliency for DGX Cloud. Your expertise in cloud services software architecture that drives the full resilience stack that will deliver an AI platform that redefines what is possible. This is an exceptional opportunity to push the boundaries of technology and shape the future of AI and the Cloud, and work with a world-class team of like-minded engineers.     What You Will Be Doi",
+      "tags": [
+        "devops"
+      ]
+    },
+    "pitch": "Hi, I am Kiran S R, a Full Stack Engineer in Bengaluru specializing in scalable backend architectures. Your need for a resilient, high-performance AI infrastructure stack aligns perfectly with my experience building complex, data-heavy systems. At RMC ERP, I engineered an enterprise-grade platform using Laravel and Vue 3 to manage real-time sensor feeds and critical dispatch workflows, ensuring zero-downtime operations for heavy industrial loads. I bring deep expertise in Node.js, Redis caching, and distributed systems, ready to contribute immediately to optimizing DGX Cloud’s ML workload efficiency. I am confident in my ability to deliver robust, scalable cloud services that meet your stringent resiliency standards. Let’s connect to discuss how I can add immediate value to your team. You can view my technical work and project details here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-29T19:47:24.593Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "gh_bounty_7349449177",
       "type": "bounty",
       "title": "[Bounty Proposal][Docs] Bengali (bn) README + Python SDK guide, US$50 (firecrawl/firecrawl)",
@@ -1458,37 +1489,6 @@
     },
     "pitch": "Hi, I can resolve the `parse_duration` bug in `bounty-pipeline-e2e-verify` immediately. As a Full Stack Engineer with deep experience in robust backend logic, I recently engineered complex workflow dispatches and sensor data handling for RMC ERP using Laravel and Vue 3. This project required precise data parsing and state management, skills directly transferable to fixing your Python duration parser. I ensure clean, tested code that passes all e2e checks. I am ready to submit the PR today for a guaranteed fix. Let’s get this bounty closed quickly. Check my work at https://cipher-vortex.vercel.app.",
     "createdAt": "2026-12-16T20:08:26.067Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "rok_1138972",
-      "type": "remote_job",
-      "title": "Safety Engineer (Backend Leaning)",
-      "companyOrClient": "ElevenLabs",
-      "budgetOrSalary": "Competitive Market Rate",
-      "url": "https://remoteOK.com/remote-jobs/remote-safety-engineer-backend-leaning-elevenlabs-1138972",
-      "description": " About ElevenLabs  ElevenLabs is an AI research and product company transforming how we interact with technology.  We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always.  We have expanded from voice into three main platforms:    ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale.    ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages.    ElevenAPI gives developers access to our leading AI audio foundational models.   ",
-      "tags": [
-        "programming"
-      ]
-    },
-    "pitch": "I am Kiran S R, a Full Stack Engineer from Bengaluru specializing in high-reliability backend systems. Your need for a backend-leaning Safety Engineer aligns perfectly with my experience building enterprise-grade infrastructure. At RMC ERP, I engineered critical dispatch workflows and sensor feed processing using Laravel and Vue 3, ensuring data integrity and operational safety at scale. Additionally, I optimized real-time performance for Yeshu Tours by implementing Redis caching and robust REST APIs. I bring a proven track record of delivering secure, efficient backend solutions that handle complex data flows without compromise. I am ready to contribute immediately to ElevenLabs’ mission. Please review my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-16T10:54:58.781Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "hn_50906475",
-      "type": "freelance",
-      "title": "HN: June (by BridgeMaker) | Tech Lead – Marketplace (Spryker&#x2F;PHP) &amp; Tech Le",
-      "companyOrClient": "Hacker News YC / Startup Founder",
-      "budgetOrSalary": "Direct Contract / Competitive",
-      "url": "https://news.ycombinator.com/item?id=50906475",
-      "description": "June (by BridgeMaker) | Tech Lead – Marketplace (Spryker&#x2F;PHP) &amp; Tech Lead – ERP (TypeScript&#x2F;React&#x2F;AWS Lambda) | Berlin Mitte | HYBRID (3 days&#x2F;week in office) | Full-time | €90k–110k + VSOP We&#x27;re building June, the digital infrastructure for European horticulture. Growers, wholesalers, B2B buyers and marketers in the plant industry still run on phone calls, spreadsheets and fax. We&#x27;re replacing that with two products: a B2B marketplace where they trade, and an ERP that helps nurseries manage inventory, orders and fulfillment. June is being spun out of a leading industry partner together with BridgeMaker, a Berlin company builder. You start at BridgeMaker and move into June when the company is founded. Each product currently has a squad of four external consultants. We&#x27;re hiring one tech lead per squad to own the architecture and turn the squad into an in-house team, which includes helping shape recruiting and making the hiring decisions with us. Yo"
-    },
-    "pitch": "I’m Kiran S R, a Full Stack Engineer specializing in complex ERP systems and high-performance React architectures. Your requirement for a Tech Lead managing a TypeScript/React ERP aligns perfectly with my work on RMC ERP, where I architected a Laravel and Vue 3 platform handling real-time sensor feeds and intricate dispatch workflows. I also drove a 25% reduction in page load times for Zupper Commerce using advanced React optimization, proving my ability to lead technical strategy while delivering measurable performance gains. I am ready to own the architecture of June’s ERP squad, guide your consultants, and help shape the in-house team structure. Let’s discuss how I can stabilize your tech stack and accelerate your product roadmap. View my work here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-15T23:37:11.320Z",
     "deliveredToTelegram": true
   }
 ]
