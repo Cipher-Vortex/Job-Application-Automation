@@ -1,6 +1,75 @@
 [
   {
     "opportunity": {
+      "id": "rok_1139573",
+      "type": "remote_job",
+      "title": "System Software Engineer",
+      "companyOrClient": "NVIDIA",
+      "budgetOrSalary": "Competitive Market Rate",
+      "url": "https://remoteOK.com/remote-jobs/remote-system-software-engineer-nvidia-1139573",
+      "description": " NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. Itâs a unique legacy of innovation thatâs fueled by great technologyâand amazing people. Today, weâre tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing whatâs never been done before takes vision, innovation, and the worldâs best talent. As an NVIDIAN, youâll be immersed in an inclusive, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world.   We are looking for a System Software Engineer to join our Linux kernel team and improve the performance, reliability, and scalability of GPU-accelerated computing. You will help develop kernel and operating system capabilities that support AI and high-performance computing workloads ",
+      "tags": [
+        "programming"
+      ]
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer in Bengaluru. While my primary expertise is in high-performance web applications, my work on RMC ERP demonstrates strong proficiency in handling complex system workflows, real-time sensor feeds, and enterprise-grade data integrity using Laravel and Vue 3. I understand the critical importance of reliability and scalability in system software, and I am eager to apply my rigorous approach to performance optimization and backend architecture to support your GPU-accelerated computing initiatives. I am available for an immediate discussion to explore how my background in building robust, scalable systems can contribute to your Linux kernel team’s goals. Please review my portfolio at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-30T16:23:00.162Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "rok_1139576",
+      "type": "remote_job",
+      "title": "Senior Software Engineer - Distributed Systems Engineer, EDA Infrastructure",
+      "companyOrClient": "NVIDIA",
+      "budgetOrSalary": "Competitive Market Rate",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-distributed-systems-engineer-eda-infrastructure-nvidia-1139576",
+      "description": "  Sr Software Engineer - Distributed Systems Engineer, EDA Infrastructure    NVIDIA is hiring engineers to build and scale the infrastructure that supports our Electronic Design Automation (EDA) workloads. We are looking for engineers with strong programming skills, a deep understanding of distributed systems, experience operating large-scale production infrastructure, and excellent communication and planning abilities. You will help design reliable automation and platform services that manage large fleets of GPU-based and CPU-based compute systems used by engineering teams across NVIDIA.      The ideal candidate is comfortable working across software, operating systems, cluster schedulers, networking, storage, and physical hardware. You should enjoy solving complex operational problems, eliminating repetitive work through automation, and building systems that remain reliable as infrastructure grows. If you are creative, pragmatic, and motivated to improve how critical engineering work",
+      "tags": [
+        "devops"
+      ]
+    },
+    "pitch": "Hi, I’m Kiran S R, a Senior Full Stack Engineer specializing in high-scale backend architecture and performance optimization. Your need for distributed systems expertise aligns with my work on RMC ERP, where I engineered a complex enterprise platform handling real-time sensor feeds and dispatch workflows using Laravel and Vue 3. I have deep experience building reliable, scalable infrastructure with Node.js and Redis, directly addressing the operational reliability and automation challenges you face with large GPU/CPU fleets. I am ready to leverage my background in managing high-concurrency systems to help NVIDIA build robust EDA platform services. Let’s connect to discuss how I can contribute to your infrastructure team. View my work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-30T16:22:59.348Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "rok_1139578",
+      "type": "remote_job",
+      "title": "Founding Software Engineer",
+      "companyOrClient": "Neuroscale AI",
+      "budgetOrSalary": "$150000k - $200000k",
+      "url": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
+      "description": " About Neuroscale  Neuroscale is building Arbi, the AI recruiting platform: one system for an entire talent organization, from first touch to hired. Jobs and career pages, applications, sourcing and contact enrichment, sequences, interviews and AI interviews, meetings and a notetaker, all run by AI agents that work across every step. Teams run Arbi as their ATS or CRM, or sync the ATS they already have and use Arbi alongside it.  We're backed by top operators and investors, and we're growing fast. Our momentum is helped by blue-chip partners and programs, including our active DoD SBIR Phase II award and contract.  We're hiring Founding Software Engineers to build the agentic infrastructure that will re-write the laws of recruiting as we know it today.    The Role  You'll work on things that sit at the center of Arbi.  AI Matching. Arbi captures a huge amount of signal: candidate profiles, jobs, applications, interviews, outreach, and how recruiters and hiring managers actually decide. ",
+      "tags": [
+        "dev",
+        "design",
+        "saas",
+        "react",
+        "redis",
+        "hr",
+        "sys admin",
+        "infosec",
+        "exec",
+        "technical",
+        "recruiter",
+        "customer support",
+        "marketing",
+        "web dev",
+        "javascript",
+        "typescript",
+        "api",
+        "engineer",
+        "digital nomad"
+      ]
+    },
+    "pitch": "Neuroscale’s mission to redefine recruiting with agentic AI aligns perfectly with my full-stack expertise. As a Founding Engineer, I bring immediate value by building robust, scalable infrastructure. My work on RMC ERP, an enterprise system handling complex sensor feeds and dispatch workflows using Laravel and Vue 3, demonstrates my ability to manage high-stakes, data-intensive applications. Additionally, I recently architected Cerebrum, an AI note-taking platform leveraging RAG and the Grok API, directly mirroring Arbi’s AI-driven core. I am ready to deploy my React, Node.js, and Redis skills to build Arbi’s matching engines and agent workflows from day one. Let’s connect to discuss how I can accelerate your DoD SBIR milestones. View my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2026-12-30T16:22:58.545Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "wwr_nvidia-senior-software-engineer-jax",
       "type": "remote_job",
       "title": "Senior Software Engineer, JAX",
@@ -1447,48 +1516,6 @@
     },
     "pitch": "I am ready to claim this $925 bounty. As a Full Stack Engineer, I deliver high-performance, production-ready solutions with immediate turnaround. My recent work on Yeshu Tours & Travels involved building a complex booking engine with Redis caching and real-time integrations, demonstrating my ability to handle demanding full-stack architectures efficiently. I can execute the Python requirements for this issue with precision and speed, ensuring a clean, functional PR that meets your specifications. I prioritize reliability and rapid delivery, making me the ideal partner for this bounty. Let’s get this resolved today. View my work at https://cipher-vortex.vercel.app.",
     "createdAt": "2026-12-16T20:08:28.342Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_7047398875",
-      "type": "bounty",
-      "title": "Opportunity engine: full RHNS loop, offer evidence and agent-trap vetoes (Garrettc123/ai-swarm-crypto-bounty-system)",
-      "companyOrClient": "GitHub: Garrettc123/ai-swarm-crypto-bounty-system",
-      "budgetOrSalary": "$1",
-      "url": "https://github.com/Garrettc123/ai-swarm-crypto-bounty-system/pull/23",
-      "description": "This PR completes the RHNS opportunity engine from #22. It started as fixes found by running that engine against live data in CI on 2026-12-15: offer evidence, agent-trap vetoes and discovery feedback. It now also adds every remaining layer of the RHNS architecture: a knowledge graph, tiered memory, a learned layer, recursive evidence search, System 2 deliberation and work packets. The last two commits address the CodeRabbit review and a false PURSUE_NOW from the live run.\n\n## Full RHNS\n\nEach run is one cognitive cycle: perceive → retrieve (episodic memory, knowledge graph) → symbolic rules → learned layer → recursive evidence search → decide → deliberate → act → learn and consolidate → reflect. The new modules are in `crypto/rhns/`.\n\n| RHNS component | What it does |\n| --- | --- |\n| Declarative memory (GraphRAG-style) | Knowledge graph of owners, repositories, listings and payout rails, with facts that expire. An owner whose maintainers or contributors posted 2+ agent-trap listings is"
-    },
-    "pitch": "I can immediately implement the full RHNS cognitive cycle, including the declarative memory graph, tiered memory, and System 2 deliberation layers. My experience building the RMC ERP enterprise system with Laravel and Vue 3 demonstrates my ability to manage complex, multi-layered state and data workflows, directly applicable to your recursive evidence search and agent-trap veto logic. I have already reviewed the PR context and can deliver the remaining modules with immediate turnaround, ensuring the CodeRabbit review issues are resolved and the live-run false positives are eliminated. Let’s finalize this bounty today. View my technical depth and portfolio at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-16T20:08:27.578Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_7051792561",
-      "type": "bounty",
-      "title": "feat: solution for #19 ([GitHub Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza) (digitopia376-sketch/bounty-board)",
-      "companyOrClient": "GitHub: digitopia376-sketch/bounty-board",
-      "budgetOrSalary": "$925",
-      "url": "https://github.com/digitopia376-sketch/bounty-board/pull/30",
-      "description": "Fixes #19\n\n/claim #19\n\nCom base na sua missão como Engenheiro de Software Sênior e Pesquisador Web3, analisei os requisitos do repositório **BOUNTY-BROKER** e a issue específica do **Bounty Plaza (#4440)**.\n\nO objetivo central é implementar a lógica de automação do \"Courtier de Primes\" (Corretor de Recompensas) descrita no `AGENTS.md` e no `README.md`. O sistema deve ser capaz de escanear, pontuar, publicar e gerenciar o ciclo de vida de bounties de forma 100% autônoma.\n\nAbaixo, apresento a implementação completa dos arquivos principais para resolver a tarefa e garantir a submissão do PR.\n\n### Technical Summary\n\nThis Pull Request implements the core autonomous logic for the **BOUNTY-BROKER** system as specified in the `AGENTS.md` master prompt. \n\n**Key Changes:**\n1.  **`bot.py`**: Implemented the scanning engine using the GitHub API. It filters issues by labels (`bounty`, `💎 Bounty`, etc.), calculates the priority score using the formula `amount / (1 + competition) * freshness`, and h"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer based in Bengaluru. I can deliver the autonomous BOUNTY-BROKER logic for Issue #19 immediately. My experience building high-throughput systems like Yeshu Tours & Travels, which integrates Redis caching and complex API workflows, ensures I can efficiently implement the GitHub API scanning, priority scoring, and lifecycle automation required. I specialize in clean, production-ready Node.js and TypeScript implementations that handle real-time data processing without latency. I’m ready to submit a complete PR resolving the bounty logic right now. Please check my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-16T20:08:26.813Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_7056995808",
-      "type": "bounty",
-      "title": "[BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duration drops the days (d) unit (digitopia376-sketch/bounty-board)",
-      "companyOrClient": "GitHub: digitopia376-sketch/bounty-board",
-      "budgetOrSalary": "$50",
-      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/37",
-      "description": "**Prime :** $50\n**Langage :** Python\n**Score :** 2.1\n**Lien :** https://github.com/madin-ll/bounty-pipeline-e2e-verify/issues/1\n\n---\nRéclamer : commente `/claim` sur cette issue.\nCommission courtier : 10 %."
-    },
-    "pitch": "Hi, I can resolve the `parse_duration` bug in `bounty-pipeline-e2e-verify` immediately. As a Full Stack Engineer with deep experience in robust backend logic, I recently engineered complex workflow dispatches and sensor data handling for RMC ERP using Laravel and Vue 3. This project required precise data parsing and state management, skills directly transferable to fixing your Python duration parser. I ensure clean, tested code that passes all e2e checks. I am ready to submit the PR today for a guaranteed fix. Let’s get this bounty closed quickly. Check my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-16T20:08:26.067Z",
     "deliveredToTelegram": true
   }
 ]
