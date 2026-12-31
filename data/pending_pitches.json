@@ -1,6 +1,20 @@
 [
   {
     "opportunity": {
+      "id": "gh_bounty_7416225262",
+      "type": "bounty",
+      "title": "[radar] SN open bounty 2026-12-31T18:36 (relayhop/sn-monetization-runtime)",
+      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1516",
+      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1639587\tStacker_Stocks\t2\t380\t250000\t13\t7.6\t9274\t31244\trecent@Stacker_Stocks|top@Stacker_Stocks\tOPEN_BOUNTY,SIGNAL,SELF_POST_OPP\tDaily Stock Discussion: Guess 2027’s Best Performing Stock\n```"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance Node.js and React applications. I see you’re launching a stock prediction bounty on the relayhop/sn-monetization-runtime. I can immediately deliver a robust, scalable implementation for this signal.\n\nMy recent work on \"RMC ERP\" involved building complex, real-time data workflows using Laravel, Vue 3, and Redis to handle high-volume sensor feeds and dispatch logic. This experience directly translates to the precision and speed required for your monetization runtime. I am ready to start now and provide a clean, documented PR within 24 hours.\n\nCheck my portfolio at https://cipher-vortex.vercel.app to review my code quality and let’s get this bounty shipped.",
+    "createdAt": "2026-12-31T23:24:40.096Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "wwr_trm-labs-senior-software-engineer-data-governance-us",
       "type": "remote_job",
       "title": "Senior Software Engineer, Data Governance (US)",
@@ -1502,20 +1516,6 @@
     },
     "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance web applications. I noticed the $300 bounty for the `wasm-playground-live` and `lsp-hover-signatures` tasks. My background in building complex, real-time systems like RMC ERP—handling live sensor feeds and dispatch workflows with Vue 3 and Inertia.js—directly aligns with the technical demands of these issues. I also optimized page load times by 25% for Zupper Commerce using memoization, ensuring I can deliver clean, efficient code immediately. I can start right away and submit a working PR within 24 hours. Check my portfolio at https://cipher-vortex.vercel.app to see my recent work, and let’s get this bounty completed.",
     "createdAt": "2026-12-17T01:30:33.095Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_7066575828",
-      "type": "bounty",
-      "title": "🎯 Bounty Alert: 14 New Opportunityies found (dev-kp-eloper/BountyScout)",
-      "companyOrClient": "GitHub: dev-kp-eloper/BountyScout",
-      "budgetOrSalary": "$3000",
-      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1852",
-      "description": "### Active Bounty Scan Results\n\n**Scan Time:** 2026-12-17 00:46 UTC\n\n#### 1. [deck support Faceless Menace - Commander 2019](https://github.com/pliniosilveira/commander-arena/issues/202)\n- **Repository:** [pliniosilveira/commander-arena](https://github.com/pliniosilveira/commander-arena)\n- **Comments:** 7\n- **Last Updated:** 2026-12-17T00:45:03Z\n\n#### 2. [[BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo](https://github.com/digitopia376-sketch/bounty-board/issues/5)\n- **Repository:** [digitopia376-sketch/bounty-board](https://github.com/digitopia376-sketch/bounty-board)\n- **Comments:** 9\n- **Last Updated:** 2026-12-17T00:44:53Z\n\n#### 3. [[BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA execution and action correctness](https://github.com/digitopia376-sketch/bounty-board/issues/38)\n- **Repository:** [digitopia376-sketch/bounty-board](https://github.com/digitopia376-sketch/bounty-board)\n- **Comments:** 7\n- **"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance React and Node.js applications. I noticed the $3,000 bounty for fixing ttnn.linear fused-bias reads, and I’m ready to deliver a robust, tested PR immediately. My background includes optimizing complex data workflows in the RMC ERP and reducing page load times by 25% via advanced memoization in Zupper Commerce, proving my ability to handle intricate performance and integration challenges. I can start debugging the tensor operations and submit a fix within 48 hours. Let’s get this resolved quickly and efficiently. You can view my work here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-17T01:30:31.987Z",
     "deliveredToTelegram": true
   }
 ]
