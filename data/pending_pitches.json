@@ -1,6 +1,34 @@
 [
   {
     "opportunity": {
+      "id": "wwr_trm-labs-senior-software-engineer-data-governance-us",
+      "type": "remote_job",
+      "title": "Senior Software Engineer, Data Governance (US)",
+      "companyOrClient": "TRM Labs",
+      "budgetOrSalary": "Top Tier Remote Salary",
+      "url": "https://weworkremotely.com/remote-jobs/trm-labs-senior-software-engineer-data-governance-us?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7414/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; United States\n&lt;/p&gt;\n\n&lt;h2&gt;Build a Safer World.&lt;/h2&gt;&lt;p&gt;TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure.&lt;/p&gt;&lt;p&gt;The Data Platform team builds highly available, scalable data infrastructure for TRM's products and services. As a Software Engineer focused on data governance, you will build the systems that control who and what can access our onchain and offchain data at petabyte scale, trace where it comes from and prove it can be trusted, for both pe"
+    },
+    "pitch": "Hi TRM Labs team,\n\nI’m a Full Stack Engineer specializing in building secure, scalable enterprise systems. Your need for robust data governance at petabyte scale aligns perfectly with my experience engineering the RMC ERP. Using Laravel and Vue 3, I built complex dispatch workflows and sensor feed handling that require strict data integrity and traceability. I also optimized Zupper Commerce by reducing page load times 25% through rigorous performance engineering, proving my ability to deliver high-availability infrastructure.\n\nI am ready to apply this same precision to TRM’s onchain and offchain data access controls. Let’s discuss how I can help secure your data infrastructure immediately.\n\nView my work: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-31T17:59:52.237Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_7411744443",
+      "type": "bounty",
+      "title": "[radar] SN open bounty 2026-12-31T14:19 (relayhop/sn-monetization-runtime)",
+      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1515",
+      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1639587\tStacker_Stocks\t2\t130\t250000\t8\t3.3\t9274\t31237\trecent@Stacker_Stocks|top@Stacker_Stocks\tOPEN_BOUNTY,SIGNAL\tDaily Stock Discussion: Guess 2027’s Best Performing Stock\n```"
+    },
+    "pitch": "Hello, I am Kiran S R, a Full Stack Engineer ready to deliver the `sn-monetization-runtime` bounty immediately. My background in building high-performance, data-driven platforms ensures I can tackle this with precision and speed.\n\nFor instance, I engineered the full-scale booking engine for Yeshu Tours & Travels, implementing Redis caching and complex state management to handle real-time user interactions and admin workflows seamlessly. I bring the same architectural rigor to this task, ensuring robust API integration and efficient frontend rendering.\n\nI can submit a working PR within 24 hours of engagement. Let’s finalize the details so I can start coding right away. You can review my technical depth and past work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2026-12-31T17:59:51.401Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "rok_1139573",
       "type": "remote_job",
       "title": "System Software Engineer",
@@ -1488,34 +1516,6 @@
     },
     "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance React and Node.js applications. I noticed the $3,000 bounty for fixing ttnn.linear fused-bias reads, and I’m ready to deliver a robust, tested PR immediately. My background includes optimizing complex data workflows in the RMC ERP and reducing page load times by 25% via advanced memoization in Zupper Commerce, proving my ability to handle intricate performance and integration challenges. I can start debugging the tensor operations and submit a fix within 48 hours. Let’s get this resolved quickly and efficiently. You can view my work here: https://cipher-vortex.vercel.app",
     "createdAt": "2026-12-17T01:30:31.987Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "wwr_m3usa-software-engineer-remote",
-      "type": "remote_job",
-      "title": "Software Engineer (Remote)",
-      "companyOrClient": "M3USA",
-      "budgetOrSalary": "Top Tier Remote Salary",
-      "url": "https://weworkremotely.com/remote-jobs/m3usa-software-engineer-remote?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
-      "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7373/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt;\n\n&lt;p&gt;\n  &lt;strong&gt;Headquarters:&lt;/strong&gt; Creve Coeur, MO, United States\n&lt;/p&gt;\n\n&lt;h3&gt;Company Description&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;About M3:&lt;/strong&gt;&amp;nbsp;A Japanese global leader in the provision of ground-breaking and innovative technological and research solutions to the healthcare industry. The M3 Group operates in the US, Asia, and Europe with over 5.8 million physician members globally via its physician websites which include mdlinx.com, m3.com, research.m3.com, Doctors.net.uk, medigate.net, and medlive.cn. M3 Inc. is a publicly traded company on the Tokyo Stock Exchange (jp:2413, NIKKEI 225) with subsidiaries in major markets including the US, UK, Japan, South Korea, and China, and in 2020 was ranked in Forbes’ Global 2000 list. The M3 Group provides services to healthcare and the lif"
-    },
-    "pitch": "Hi M3USA team, as a Full Stack Engineer specializing in React, TypeScript, and Node.js, I bring enterprise-grade performance to healthcare platforms. My work on RMC ERP, an enterprise system handling complex sensor feeds and dispatch workflows, directly mirrors the precision required for M3’s global physician networks. I also optimized Zupper Commerce’s frontend, reducing page load times by 25% through strategic memoization and code splitting—critical for engaging high-volume medical audiences. I am ready to leverage this stack to build scalable, secure solutions for your US and global operations. Let’s connect to discuss how I can contribute to M3’s technological leadership. View my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-16T20:08:29.185Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_7044265644",
-      "type": "bounty",
-      "title": "[BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4440 — [Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4433 — [Bounty] Bount (digitopia376-sketch/bounty-board)",
-      "companyOrClient": "GitHub: digitopia376-sketch/bounty-board",
-      "budgetOrSalary": "$925",
-      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/19",
-      "description": "**Prime :** $925\n**Langage :** Python\n**Score :** 1830.7\n**Lien :** https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4440\n\n---\nRéclamer : commente `/claim` sur cette issue.\nCommission courtier : 10 %."
-    },
-    "pitch": "I am ready to claim this $925 bounty. As a Full Stack Engineer, I deliver high-performance, production-ready solutions with immediate turnaround. My recent work on Yeshu Tours & Travels involved building a complex booking engine with Redis caching and real-time integrations, demonstrating my ability to handle demanding full-stack architectures efficiently. I can execute the Python requirements for this issue with precision and speed, ensuring a clean, functional PR that meets your specifications. I prioritize reliability and rapid delivery, making me the ideal partner for this bounty. Let’s get this resolved today. View my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-16T20:08:28.342Z",
     "deliveredToTelegram": true
   }
 ]
