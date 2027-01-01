@@ -1,6 +1,51 @@
 [
   {
     "opportunity": {
+      "id": "rok_1139621",
+      "type": "remote_job",
+      "title": "Senior Perception Software Engineer",
+      "companyOrClient": "NVIDIA",
+      "budgetOrSalary": "Competitive Market Rate",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-perception-software-engineer-nvidia-1139621",
+      "description": " NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. Itâs a unique legacy of innovation thatâs fueled by great technologyâand amazing people. Today, weâre tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing whatâs never been done before takes vision, innovation, and the worldâs best talent. As an NVIDIAN, youâll be immersed in a diverse, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world.  Intelligent machines powered by Artificial Intelligence computers that can learn, reason and interact with people are no longer science fiction. GPU Deep Learning has provided the foundation for machines to learn, perceive, reason and solve problems. Now, NVIDIAâs GPU runs Deep Learnin",
+      "tags": [
+        "programming"
+      ]
+    },
+    "pitch": "Hi, I’m Kiran S R. Your search for a Senior Perception Software Engineer aligns perfectly with my experience building high-performance, data-intensive systems. While my core strength is full-stack engineering, I bring the critical backend rigor required for perception pipelines. I architected RMC ERP, a complex enterprise system handling real-time sensor feeds and dispatch workflows using Laravel and Vue 3, ensuring low-latency data processing and robust state management. Additionally, I optimized Zupper Commerce, reducing page load times by 25% through strategic code splitting and memoization. I am eager to apply this performance-focused mindset to NVIDIA’s AI initiatives, ensuring your perception software scales efficiently. I am available for an immediate discussion to demonstrate how I can contribute to your team’s goals. Please review my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2027-01-01T20:14:27.093Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_7431477001",
+      "type": "bounty",
+      "title": "[radar] SN open bounty 2027-01-01T14:51 (relayhop/sn-monetization-runtime)",
+      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1519",
+      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1639587\tStacker_Stocks\t2\t417\t250000\t27\t27.8\t9274\t31273\trecent@Stacker_Stocks\tOPEN_BOUNTY\tDaily Stock Discussion: Guess 2027’s Best Performing Stock\n1640192\tgaming\t3\t21\t1000\t1\t0.5\t1640185\t2\trecent@gaming|top@gaming\tOPEN_BOUNTY,LOW_COMP,FRESH\tI made a Bitcoin-themed logic puzzle: Who is Satoshi? Honest reviews wanted\n```"
+    },
+    "pitch": "Hi Stacker_Stocks,\n\nI’m Kiran S R, a Full Stack Engineer specializing in high-performance web applications. I can deliver a robust, real-time frontend for your \"Guess 2027’s Best Performing Stock\" bounty immediately. My experience building the Yeshu Tours & Travels booking engine, which integrates complex data flows and Redis caching for instant updates, ensures your stock prediction interface will be fast, scalable, and user-friendly. I work with React, Next.js, and TypeScript to ship clean, production-ready code. I can have a working prototype or PR ready for review within 24 hours. Let’s build a compelling platform for your daily stock discussions today. View my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2027-01-01T20:14:26.139Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_7433062342",
+      "type": "bounty",
+      "title": "[radar] SN open bounty 2027-01-01T16:35 (relayhop/sn-monetization-runtime)",
+      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1520",
+      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1639587\tStacker_Stocks\t2\t417\t250000\t27\t29.5\t9274\t31274\trecent@Stacker_Stocks\tOPEN_BOUNTY\tDaily Stock Discussion: Guess 2027’s Best Performing Stock\n```"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance React and Node.js applications. I can immediately deliver the frontend and API integration for your stock prediction bounty. My work on Zupper Commerce, where I built 20+ reusable React components and cut page load times by 25% using memoization, directly translates to the fast, responsive UI required for real-time stock discussions. I also have deep experience with Redis caching from my Yeshu Tours project, ensuring your runtime handles concurrent user interactions smoothly. I’m ready to submit a working PR today. Let’s build this out efficiently. Check my portfolio: https://cipher-vortex.vercel.app",
+    "createdAt": "2027-01-01T20:14:25.232Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "gh_bounty_7426221007",
       "type": "bounty",
       "title": "[radar] SN open bounty 2027-01-01T08:04 (relayhop/sn-monetization-runtime)",
@@ -1474,48 +1519,6 @@
     },
     "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in building robust, maintainable systems. I can immediately resolve the `parse_duration` bug in floky-board to ensure the days unit is correctly parsed. My experience building complex logic for the RMC ERP, including handling intricate sensor feeds and dispatch workflows, ensures I can deliver a clean, tested fix with high confidence. I prioritize code quality and reliability, mirroring the standards I applied when optimizing performance for Zupper Commerce. I am ready to claim this issue and submit a verified pull request today. Let’s get this resolved efficiently. View my work at https://cipher-vortex.vercel.app.",
     "createdAt": "2026-12-17T01:30:40.249Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_7064731309",
-      "type": "bounty",
-      "title": "[Bounty] [BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duratio (zhangjiayang6835-cyber/bounty-plaza)",
-      "companyOrClient": "GitHub: zhangjiayang6835-cyber/bounty-plaza",
-      "budgetOrSalary": "$50",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4449",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/34\n\n### 漏洞描述 / Description\n[BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duration drops the days (d) unit\n\nBounty: $50\nLanguage: Python\nScore: 1.9\nLink: https://github.com/madin-ll/bounty-pipeline-e2e-verify/issues/1\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n62 coins\n\n### 真实赏金（USD）/ Real Reward\n$50\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer ready to resolve the `parse_duration` bug in your Python pipeline. My background in building robust, high-performance systems like RMC ERP and Yeshu Tours & Travels ensures I handle edge cases with precision. I specialize in writing clean, maintainable code and can deliver a tested pull request that correctly handles the 'd' unit immediately. With a focus on efficiency and accuracy, I will ensure the fix is robust and passes all existing tests. I am available to start now and commit to a rapid turnaround to secure this bounty. Please review my work at https://cipher-vortex.vercel.app and let me know if you’d like me to proceed with the claim.",
-    "createdAt": "2026-12-17T01:30:37.101Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_7064735001",
-      "type": "bounty",
-      "title": "[Bounty] [BOUNTY $50] digitopia376-sketch/bounty-board#37 — [BOUNTY $50] madin-ll/bounty- (zhangjiayang6835-cyber/bounty-plaza)",
-      "companyOrClient": "GitHub: zhangjiayang6835-cyber/bounty-plaza",
-      "budgetOrSalary": "$50",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4472",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/5\n\n### 漏洞描述 / Description\n[BOUNTY $50] digitopia376-sketch/bounty-board#37 — [BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duratio\n\nBounty: $50\nLanguage: Python\nScore: 103.7\nLink: https://github.com/digitopia376-sketch/bounty-board/issues/37\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n62 coins\n\n### 真实赏金（USD）/ Real Reward\n$50\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer ready to resolve issue #37 on your bounty board immediately. With 24-hour turnaround, I can deliver a robust Python fix for the `parse_duration` logic, ensuring high accuracy and stability. My background in building complex systems like RMC ERP, which handles real-time sensor feeds and critical dispatch workflows, proves my ability to debug intricate data processing and API interactions with precision. I prioritize clean, maintainable code and strict adherence to your repository standards. I’m prepared to submit the PR and pass all tests right away. Let’s get this bounty closed efficiently. Check my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-17T01:30:36.197Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_7064736446",
-      "type": "bounty",
-      "title": "[Bounty] [BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duratio (zhangjiayang6835-cyber/bounty-plaza)",
-      "companyOrClient": "GitHub: zhangjiayang6835-cyber/bounty-plaza",
-      "budgetOrSalary": "$50",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4481",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/digitopia376-sketch/bounty-board/issues/37\n\n### 漏洞描述 / Description\n[BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duration drops the days (d) unit\n\n**Prime :** $50\n**Langage :** Python\n**Score :** 2.1\n**Lien :** https://github.com/madin-ll/bounty-pipeline-e2e-verify/issues/1\n\n---\nRéclamer : commente `/claim` sur cette issue.\nCommission courtier : 10 %.\n\n### 积分币奖励 / Coin Reward\n62 coins\n\n### 真实赏金（USD）/ Real Reward\n$50\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer ready to resolve the `parse_duration` bug in your Python pipeline. With a strong background in building robust systems like the RMC ERP and Yeshu Tours, I specialize in identifying and fixing logic errors with precision. I can implement the missing days unit handling, add comprehensive unit tests to prevent regression, and submit a clean pull request for immediate review. My focus is on delivering reliable, production-ready code that ensures your e2e verification pipeline runs without interruption. I’m available to start instantly and guarantee a swift turnaround. Check out my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-17T01:30:35.302Z",
     "deliveredToTelegram": true
   }
 ]
