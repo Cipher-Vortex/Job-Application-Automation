@@ -1,6 +1,20 @@
 [
   {
     "opportunity": {
+      "id": "gh_bounty_7420964551",
+      "type": "bounty",
+      "title": "[radar] SN open bounty 2027-01-01T00:18 (relayhop/sn-monetization-runtime)",
+      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1517",
+      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1639587\tStacker_Stocks\t2\t417\t250000\t21\t13.3\t9274\t31248\trecent@Stacker_Stocks|top@Stacker_Stocks\tOPEN_BOUNTY\tDaily Stock Discussion: Guess 2027’s Best Performing Stock\n```"
+    },
+    "pitch": "Hi Stackers,\n\nI’m Kiran S R, a Full Stack Engineer specializing in high-performance React and Node.js applications. I can deliver a robust, real-time stock discussion interface for your 2027 prediction bounty, ensuring low-latency data updates and seamless user engagement.\n\nMy experience building the \"Zupper Commerce\" platform, where I optimized 20+ reusable components to cut page load times by 25%, directly translates to the speed and reliability your runtime requires. I am ready to start immediately and deliver a clean, functional PR for your review.\n\nLet’s build this feature right. Check out my work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2027-01-01T03:54:23.856Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "gh_bounty_7416225262",
       "type": "bounty",
       "title": "[radar] SN open bounty 2026-12-31T18:36 (relayhop/sn-monetization-runtime)",
@@ -1502,20 +1516,6 @@
     },
     "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer ready to claim this bounty immediately. While my core expertise is in React, Node.js, and TypeScript, I bring robust backend logic and API integration skills that translate directly to clean Python development. I recently delivered a high-performance travel booking engine with Redis caching and complex state management for Yeshu Tours & Travels, demonstrating my ability to handle intricate data flows and ensure system reliability. I can execute this task with precision, ensuring the code meets all technical requirements for a swift PR delivery. Let’s get this done efficiently. Check my work here: https://cipher-vortex.vercel.app",
     "createdAt": "2026-12-17T01:30:34.120Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_7064872752",
-      "type": "bounty",
-      "title": "🎯 Bounty Alert: 30 New Opportunityies found (freedom-winds/BountyScout)",
-      "companyOrClient": "GitHub: freedom-winds/BountyScout",
-      "budgetOrSalary": "$300",
-      "url": "https://github.com/freedom-winds/BountyScout/issues/1499",
-      "description": "### Active Bounty Scan Results\n\n**Scan Time:** 2026-12-16 22:53 UTC\n\n#### 1. [Add a `claimable_total(token)` view](https://github.com/Soroban-escrow/escrow-contracts/issues/276)\n- **Repository:** [Soroban-escrow/escrow-contracts](https://github.com/Soroban-escrow/escrow-contracts)\n- **Comments:** 1\n- **Last Updated:** 2026-12-16T22:51:42Z\n\n#### 2. [[BOUNTY $300] digitopia376-sketch/bounty-board#62 — [BOUNTY $300] bad-antics/lateralus-lang#2089 — [bounty] wasm-playground-live](https://github.com/saidanihocine063-lab/floky-board/issues/47)\n- **Repository:** [saidanihocine063-lab/floky-board](https://github.com/saidanihocine063-lab/floky-board)\n- **Comments:** 0\n- **Last Updated:** 2026-12-16T22:50:43Z\n\n#### 3. [[BOUNTY $300] digitopia376-sketch/bounty-board#63 — [BOUNTY $300] bad-antics/lateralus-lang#2075 — [bounty] lsp-hover-signatures](https://github.com/saidanihocine063-lab/floky-board/issues/46)\n- **Repository:** [saidanihocine063-lab/floky-board](https://github.com/saidanihocine063"
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance web applications. I noticed the $300 bounty for the `wasm-playground-live` and `lsp-hover-signatures` tasks. My background in building complex, real-time systems like RMC ERP—handling live sensor feeds and dispatch workflows with Vue 3 and Inertia.js—directly aligns with the technical demands of these issues. I also optimized page load times by 25% for Zupper Commerce using memoization, ensuring I can deliver clean, efficient code immediately. I can start right away and submit a working PR within 24 hours. Check my portfolio at https://cipher-vortex.vercel.app to see my recent work, and let’s get this bounty completed.",
-    "createdAt": "2026-12-17T01:30:33.095Z",
     "deliveredToTelegram": true
   }
 ]
