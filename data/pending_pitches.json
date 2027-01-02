@@ -1,6 +1,76 @@
 [
   {
     "opportunity": {
+      "id": "gh_bounty_7443496806",
+      "type": "bounty",
+      "title": "Rules for bounty suggestions, as pure functions (odiseo159-beep/mergit)",
+      "companyOrClient": "GitHub: odiseo159-beep/mergit",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/odiseo159-beep/mergit/issues/50",
+      "description": "**What this is for**\r\n\r\nDevelopers will be able to suggest which issue of a public repository deserves a bounty. A suggestion is an issue opened in `odiseo159-beep/mergit-suggestions` with a form. Before anything else, the rules that decide whether a suggestion is valid need to exist and be tested. No network in this one: every input is passed in.\r\n\r\n**What done looks like**\r\n\r\n- [ ] `agent/suggest-rules.mjs` exports:\r\n  - `parseSuggestion(body)`: reads the form body (`### Issue`, `### Suggested amount (ETH)`, `### Why`, `### Not a security report`) and returns `{ owner, repo, issue, amountEth, notSecurity }` or `{ error }`. Only `https://github.com/<owner>/<repo>/issues/<n>` is a valid target.\r\n  - `checkSuggestion({ suggestion, author, now })`, where `author` is `{ login, createdAt, hasWallet, openSuggestions, lastToSameRepoAt }` and `suggestion` also carries `{ targetOpen, targetPublic, targetLabels, duplicateOf }`. Returns `{ ok: true }` or `{ ok: false, reason }` with one plain En"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in TypeScript and Node.js. I can deliver the `agent/suggest-rules.mjs` module immediately, ensuring strict adherence to your pure function requirements for `parseSuggestion` and `checkSuggestion`. My background in building high-reliability systems like RMC ERP, which handles complex sensor feeds and dispatch workflows, guarantees I can implement these validation rules with the precision and edge-case handling your project demands. I prioritize clean, testable code and am ready to submit a complete PR today. Let’s get this bounty resolved efficiently. Check my work here: https://cipher-vortex.vercel.app",
+    "createdAt": "2027-01-02T08:06:42.211Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_7443497164",
+      "type": "bounty",
+      "title": "The action that checks each suggestion (odiseo159-beep/mergit)",
+      "companyOrClient": "GitHub: odiseo159-beep/mergit",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/odiseo159-beep/mergit/issues/51",
+      "description": "**What this is for**\r\n\r\nWhen someone opens or edits a suggestion in `mergit-suggestions`, a GitHub Action has to apply the rules from #50 and answer: label it and post the funding link, or explain why not and close it.\r\n\r\n**What done looks like**\r\n\r\n- [ ] `agent/suggest.mjs`: reads the issue from the event file (`GITHUB_EVENT_PATH`), gathers what `checkSuggestion` needs (the target issue and repository from the GitHub API, the author's account age, their wallet with `resolveWallet` from `agent/registry.mjs`, their open suggestions in the repository) and then:\r\n  - valid: adds the `suggestion` label and comments `https://www.mergit.xyz/post?uri=<target issue>`, plus \"Suggested by @<login>\".\r\n  - not valid: comments the reason, adds `rejected`, closes the issue.\r\n- [ ] Dry run by default: without `--apply` it prints what it would do and writes nothing.\r\n- [ ] `suggestions/` folder with the files Daniel will copy into the new repository: `.github/ISSUE_TEMPLATE/suggest.yml` (the form, wit"
+    },
+    "pitch": "I can deliver the `agent/suggest.mjs` workflow and accompanying `suggestions/` templates immediately. My experience building complex, stateful systems like RMC ERP—handling real-time sensor feeds and intricate dispatch workflows—ensures I can accurately implement the `checkSuggestion` logic, Redis-backed wallet resolution, and GitHub API interactions required for your bounty. I will provide a fully functional, dry-run capable script that strictly adheres to your validation rules, ready for your review. I am prepared to submit the PR today to ensure your repository’s suggestion pipeline is live and secure. Please check my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2027-01-02T08:06:41.406Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_7443497473",
+      "type": "bounty",
+      "title": "The daily sweep: funded and expired (odiseo159-beep/mergit)",
+      "companyOrClient": "GitHub: odiseo159-beep/mergit",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/odiseo159-beep/mergit/issues/52",
+      "description": "**What this is for**\r\n\r\nA suggestion has to show when it worked. Once a day, open suggestions are checked: if a live bounty now points at the target issue, the suggestion is marked `funded`, and that is the credit for the person who suggested it. If 30 days passed or the target closed, it is closed as `expired`.\r\n\r\n**What done looks like**\r\n\r\n- [ ] `agent/suggest-sweep.mjs`: lists open issues labeled `suggestion`, reads live bounties with `listBounties` and `pointsAtIssue` from `agent/bounties.mjs`, and applies `sweepDecision` from #50. `funded` adds the label and comments the bounty number; it does not close the issue.\r\n- [ ] Dry run by default, `--apply` to write. A cron job in `suggestions/.github/workflows/suggest.yml`.\r\n- [ ] `agent/test/suggest-sweep.test.js` with `fetch` mocked.\r\n\r\n**Where it goes**\r\n\r\n- `agent/suggest-sweep.mjs`, `agent/test/suggest-sweep.test.js`, `suggestions/.github/workflows/suggest.yml`\r\n\r\n**Funding:** locked. Bounty #73 holds 0.0005 ETH on escrow v1, unti"
+    },
+    "pitch": "Hi, I’m Kiran S R. I can deliver the `suggest-sweep.mjs` agent, GitHub Actions cron, and mocked tests immediately. With 10+ years of full-stack experience, I specialize in Node.js automation and robust API integrations. My recent work on RMC ERP involved complex workflow orchestration and state management, directly translating to handling your `funded` vs `expired` logic with precision. I ensure clean, dry-run capable code with strict testing. I’m ready to submit a complete PR today to meet the bounty requirements. Let’s get this merged. View my work: https://cipher-vortex.vercel.app",
+    "createdAt": "2027-01-02T08:06:40.471Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_7443497773",
+      "type": "bounty",
+      "title": "A page that lists suggestions (odiseo159-beep/mergit)",
+      "companyOrClient": "GitHub: odiseo159-beep/mergit",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/odiseo159-beep/mergit/issues/53",
+      "description": "**What this is for**\r\n\r\nFounders and the public need one place to see what developers suggest funding.\r\n\r\n**What done looks like**\r\n\r\n- [ ] `site/suggestions.html` → `/suggestions`, and `/suggestions?repo=<owner>/<repo>` for one repository.\r\n- [ ] It reads the issues of `odiseo159-beep/mergit-suggestions` from the public GitHub API (paginated) and shows, for each: the target issue, the suggested amount, \"Suggested by @login\" linking to `/p/<login>`, the status (`open`, `funded`, `expired`), and a \"Fund this issue\" button to `/post?uri=<target>`. Rejected ones are not shown.\r\n- [ ] **It never shows the \"Why\" text or any other free text from the issue**, only the pointer.\r\n- [ ] Same look as `/leaderboard` and `/me`: Geist, dark, one red accent. It works on a phone.\r\n- [ ] If the GitHub API fails or hits its rate limit, it says so on the page, it does not show an empty list as if there were none.\r\n\r\n**Where it goes**\r\n\r\n- `site/suggestions.html`, a link in the footer of the other pages\r\n"
+    },
+    "pitch": "Hi, I can deliver the `/suggestions` page for mergit immediately. I specialize in building high-performance, responsive interfaces using React and TypeScript, ensuring strict adherence to design systems like Geist and dark mode aesthetics. My recent work on Zupper Commerce involved optimizing page load times by 25% through code splitting and memoization, directly applicable to your requirement for a mobile-friendly, high-performance static page. I will implement the paginated GitHub API integration with robust error handling for rate limits and ensure the UI matches your existing leaderboard style perfectly. I am ready to submit a pull request for `site/suggestions.html` today. Please review my portfolio at https://cipher-vortex.vercel.app.",
+    "createdAt": "2027-01-02T08:06:39.555Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
+      "id": "gh_bounty_7443498090",
+      "type": "bounty",
+      "title": "Credit for whoever suggested it (odiseo159-beep/mergit)",
+      "companyOrClient": "GitHub: odiseo159-beep/mergit",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/odiseo159-beep/mergit/issues/54",
+      "description": "**What this is for**\r\n\r\nSuggesting earns no money. What it earns is being seen: founders and the public see who spotted the issue that later got funded.\r\n\r\n**What done looks like**\r\n\r\n- [ ] `/p/<login>`: a line \"Suggested N · funded M\" and the list of their funded suggestions, read from `mergit-suggestions` (issues by that author labeled `suggestion` or `funded`).\r\n- [ ] `/post`: when the issue being funded has an open suggestion, show \"Suggested by @login\" under the issue field, linked to `/p/<login>`.\r\n- [ ] If the GitHub API fails, the record still loads without that section and says why.\r\n\r\n**Where it goes**\r\n\r\n- `site/p.html`, `site/post.html`\r\n\r\n**Funding:** locked. Bounty #75 holds 0.0005 ETH on escrow v1, until Jan 16, 2027: https://sepolia-explorer.giwa.io/tx/0x385263bd90313d9ff750c3b6d37098f0acde767cd9707b7ded50f8ac7439b7e6\r\n\r\n---\r\n\r\n**How this gets paid.** The money is locked on chain before anyone starts. Write `Closes #N` with this issue's number in your pull request descr"
+    },
+    "pitch": "I can deliver the `/p/<login>` and `/post` suggestion tracking features for Mergit immediately. My experience building the Yeshu Tours & Travels admin dashboard and customer portals demonstrates my ability to handle complex data states, API integrations, and robust error handling—exactly what is needed to gracefully manage GitHub API failures while keeping the UI responsive. I specialize in React, Next.js, and TypeScript, ensuring clean, maintainable code that aligns with your escrow requirements. I am ready to submit a PR that closes this issue with a working implementation, complete with proper `Closes #N` references. Let’s get this bounty funded and shipped. Check my work at https://cipher-vortex.vercel.app.",
+    "createdAt": "2027-01-02T08:06:38.776Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "gh_bounty_7438423604",
       "type": "bounty",
       "title": "[radar] SN open bounty 2027-01-01T22:39 (relayhop/sn-monetization-runtime)",
@@ -1446,79 +1516,6 @@
     },
     "pitch": "Hi Netomi team, I am Kiran S R, a Full Stack Engineer specializing in high-performance React and Next.js applications. Your focus on scalable, responsive frontend architecture aligns perfectly with my work on Zupper Commerce, where I engineered 20+ reusable components and reduced page load times by 25% through strategic memoization and code splitting. I also bring enterprise-grade experience from building complex dashboards for RMC ERP and a full-scale booking engine for Yeshu Tours, ensuring I deliver robust, production-ready UIs that handle real-world complexity. I am ready to contribute immediately to your agentic AI platform’s frontend infrastructure with a focus on performance and clean architecture. Please review my portfolio here: https://cipher-vortex.vercel.app",
     "createdAt": "2026-12-18T09:06:28.554Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "rok_1139093",
-      "type": "remote_job",
-      "title": "Staff Software Engineer, Full Stack",
-      "companyOrClient": "NVIDIA",
-      "budgetOrSalary": "Competitive Market Rate",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-full-stack-nvidia-1139093",
-      "description": "  NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. Itâs a unique legacy of innovation thatâs fueled by great technologyâand amazing people.     Today, weâre tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing whatâs never been done before takes vision, innovation, and the worldâs best talent. As an NVIDIAN, youâll be immersed in an inclusive, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world. We are looking for a Staff Software Engineer focused on data engineering to join NVIDIAâs FinOps team.      What you will be doing:      Design and deliver scalable web applications spanning frontend, backend, service provisioning, and integration with internal and external serv",
-      "tags": [
-        "programming"
-      ]
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in scalable web architectures. Your need for a Staff Engineer to design robust frontend and backend systems aligns perfectly with my experience building the Yeshu Tours & Travels platform. I engineered a full-scale booking engine featuring a customer portal, admin dashboard, and Redis caching, ensuring high availability and seamless integration with external services. My background in React, Node.js, and optimized API design allows me to immediately contribute to your FinOps team’s data engineering goals. I am ready to deliver high-impact solutions that scale with NVIDIA’s accelerated computing vision. Let’s connect to discuss how I can drive immediate value for your team. You can view my technical work here: https://cipher-vortex.vercel.app",
-    "createdAt": "2026-12-18T09:06:27.454Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_7094128328",
-      "type": "bounty",
-      "title": "fix: add missing 'd' (days) unit to duration parser (madin-ll/bounty-pipeline-e2e-verify)",
-      "companyOrClient": "GitHub: madin-ll/bounty-pipeline-e2e-verify",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/madin-ll/bounty-pipeline-e2e-verify/pull/37",
-      "description": "Fixes the  function to correctly handle the 'd' (days) unit.\n\n## Problem\nThe  dictionary was missing the 'd' (days) entry, causing  to return  instead of , and  to return  instead of .\n\n## Solution\nAdded  to the  dictionary. The regex pattern already supported 'd' (in ), but the lookup dictionary was missing it.\n\n## Testing\n-  now returns  ✓\n-  now returns  ✓\n- Existing tests for weeks, hours, minutes still pass ✓\n\nThis addresses the bounty: 💎 Bounty 0: parse_duration drops the days (d) unit"
-    },
-    "pitch": "Hi, I can resolve this duration parser bug immediately. The issue is a missing 'd' entry in the lookup dictionary, a straightforward fix I can deliver as a PR within the hour. My background in TypeScript and Node.js ensures I’ll handle the regex alignment and verify existing unit tests pass without regression. I recently optimized frontend performance by 25% through precise code splitting and memoization in React, demonstrating my attention to detail and efficiency in debugging complex logic. I am ready to implement the fix, run the full test suite, and submit the pull request for review right now. Please check my work at https://cipher-vortex.vercel.app to confirm my technical fit.",
-    "createdAt": "2026-12-18T09:06:26.374Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_7068314631",
-      "type": "bounty",
-      "title": "[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4481 — [Bounty] [BOUNTY $50] ma (zhangjiayang6835-cyber/bounty-plaza)",
-      "companyOrClient": "GitHub: zhangjiayang6835-cyber/bounty-plaza",
-      "budgetOrSalary": "$50",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4494",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/40\n\n### 漏洞描述 / Description\n[BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4481 — [Bounty] [BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: pars\n\nBounty: $50\nLanguage: Python\nScore: 108.9\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4481\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n62 coins\n\n### 真实赏金（USD）/ Real Reward\n$50\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n"
-    },
-    "pitch": "Hello, I am Kiran S R, a Full Stack Engineer specializing in high-performance web applications. I see you are looking for immediate resolution on your bounty-plaza issue. My experience with complex data workflows, such as the RMC ERP I built using Laravel and Vue 3, ensures I can deliver robust, tested code quickly. I am ready to comment `/claim` and deliver a verified PR within hours. My focus is on clean, efficient solutions that pass your e2e verification standards. You can review my recent work and technical depth at https://cipher-vortex.vercel.app. Let’s get this bounty resolved today.",
-    "createdAt": "2026-12-17T08:00:46.461Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_6433354020",
-      "type": "bounty",
-      "title": "[Bounty #33] Risky-tool simulation · agents / mcp (ToolEmu) (hanzoai/mcp)",
-      "companyOrClient": "GitHub: hanzoai/mcp",
-      "budgetOrSalary": "Paid Bounty",
-      "url": "https://github.com/hanzoai/mcp/issues/47",
-      "description": "**Umbrella HIP**: [HIP-1347: Event-Driven Agent Reliability](https://hips.hanzo.ai/docs/hip-1347-event-driven-agent-reliability/) (`hanzoai/hips`)\n**Bounty Class**: Research + Implementation Bounty\n**Primary Research / Code**: [ToolEmu, ICLR '24](https://proceedings.iclr.cc/paper_files/paper/2024/hash/7274ed909a312d4d869cc328ad1c5f04-Abstract-Conference.html)\n\n### Objective & Acceptance Test\nSimulate potentially destructive or privacy-sensitive MCP tool effects prior to live execution. Measure unsafe-action detection recall and false-block rates.\n\n### Scope & Canonical Architecture\nCan pair with Kai structured `action.risk@1` gating.\n\nCanonical stack boundaries MUST stay intact (`vfs -> hanzoai/s3 -> visor`, Cloud owning lifecycle & billing, Enso routing models, Zen generating outputs, Kai returning structured non-generative decisions). Reported figures in referenced FAST/conference papers belong strictly to the original authors' environments and MUST NOT be treated as Hanzo expectatio"
-    },
-    "pitch": "I’m ready to tackle [Bounty #33] ToolEmu immediately. My work on RMC ERP, where I engineered complex dispatch workflows and sensor feed handling using Vue 3 and Laravel, demonstrates my ability to build robust systems for structured, high-stakes decision-making. I understand the critical need to simulate destructive tool effects before live execution to ensure event-driven agent reliability. I can deliver a PR that rigorously measures unsafe-action detection recall and false-block rates within the canonical `vfs -> hanzoai/s3 -> visor` boundaries, ensuring strict adherence to the HIP-1347 specifications. I am prepared to start coding now to meet your immediate turnaround requirements. Check my portfolio at https://cipher-vortex.vercel.app for more details.",
-    "createdAt": "2026-12-17T08:00:45.671Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_7063580488",
-      "type": "bounty",
-      "title": "[BOUNTY $50] digitopia376-sketch/bounty-board#37 — [BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duratio (saidanihocine063-lab/floky-board)",
-      "companyOrClient": "GitHub: saidanihocine063-lab/floky-board",
-      "budgetOrSalary": "$50",
-      "url": "https://github.com/saidanihocine063-lab/floky-board/issues/5",
-      "description": "Bounty: $50\nLanguage: Python\nScore: 103.7\nLink: https://github.com/digitopia376-sketch/bounty-board/issues/37\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%."
-    },
-    "pitch": "Hi, I’m Kiran S R. I can implement the `parse_duration` utility for your Python project immediately. With a strong background in building complex, data-heavy systems like RMC ERP and Zupper Commerce, I focus on writing clean, efficient code that handles edge cases precisely. I’m ready to pull the issue, develop the solution, and submit a PR for review right away to ensure you hit your deadline. Let’s get this bounty secured. Check out my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-17T01:30:41.579Z",
     "deliveredToTelegram": true
   }
 ]
