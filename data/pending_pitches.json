@@ -1,6 +1,20 @@
 [
   {
     "opportunity": {
+      "id": "gh_bounty_7438423604",
+      "type": "bounty",
+      "title": "[radar] SN open bounty 2027-01-01T22:39 (relayhop/sn-monetization-runtime)",
+      "companyOrClient": "GitHub: relayhop/sn-monetization-runtime",
+      "budgetOrSalary": "Paid Bounty",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1521",
+      "description": "New SN OPEN_BOUNTY detected:\n\n```\n1639587\tStacker_Stocks\t2\t417\t250000\t27\t35.6\t9274\t31284\trecent@Stacker_Stocks\tOPEN_BOUNTY\tDaily Stock Discussion: Guess 2027’s Best Performing Stock\n```"
+    },
+    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in high-performance web applications. I see your open bounty for the sn-monetization-runtime, and I’m ready to deliver a clean, functional implementation immediately. My background includes building complex, real-time systems like the Yeshu Tours & Travels booking engine, where I integrated Redis caching and robust REST APIs to handle dynamic data flows efficiently. I leverage Next.js, TypeScript, and Node.js to ensure scalable, maintainable code that meets strict performance benchmarks. I can commit to a rapid turnaround, submitting a working PR for this stock discussion feature quickly. Check my recent work at https://cipher-vortex.vercel.app, and let’s get this bounty resolved.",
+    "createdAt": "2027-01-02T01:26:01.466Z",
+    "deliveredToTelegram": true
+  },
+  {
+    "opportunity": {
       "id": "rok_1139621",
       "type": "remote_job",
       "title": "Senior Perception Software Engineer",
@@ -1505,20 +1519,6 @@
     },
     "pitch": "Hi, I’m Kiran S R. I can implement the `parse_duration` utility for your Python project immediately. With a strong background in building complex, data-heavy systems like RMC ERP and Zupper Commerce, I focus on writing clean, efficient code that handles edge cases precisely. I’m ready to pull the issue, develop the solution, and submit a PR for review right away to ensure you hit your deadline. Let’s get this bounty secured. Check out my work at https://cipher-vortex.vercel.app.",
     "createdAt": "2026-12-17T01:30:41.579Z",
-    "deliveredToTelegram": true
-  },
-  {
-    "opportunity": {
-      "id": "gh_bounty_7063595845",
-      "type": "bounty",
-      "title": "[BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duration drops the days (d) unit (saidanihocine063-lab/floky-board)",
-      "companyOrClient": "GitHub: saidanihocine063-lab/floky-board",
-      "budgetOrSalary": "$50",
-      "url": "https://github.com/saidanihocine063-lab/floky-board/issues/34",
-      "description": "Bounty: $50\nLanguage: Python\nScore: 1.9\nLink: https://github.com/madin-ll/bounty-pipeline-e2e-verify/issues/1\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%."
-    },
-    "pitch": "Hi, I’m Kiran S R, a Full Stack Engineer specializing in building robust, maintainable systems. I can immediately resolve the `parse_duration` bug in floky-board to ensure the days unit is correctly parsed. My experience building complex logic for the RMC ERP, including handling intricate sensor feeds and dispatch workflows, ensures I can deliver a clean, tested fix with high confidence. I prioritize code quality and reliability, mirroring the standards I applied when optimizing performance for Zupper Commerce. I am ready to claim this issue and submit a verified pull request today. Let’s get this resolved efficiently. View my work at https://cipher-vortex.vercel.app.",
-    "createdAt": "2026-12-17T01:30:40.249Z",
     "deliveredToTelegram": true
   }
 ]
